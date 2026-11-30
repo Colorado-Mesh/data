@@ -94,8 +94,8 @@
     "role": 0,
     "latitude": 38.9808128,
     "longitude": -104.6216704,
-    "altitude": 2183.0,
-    "precision": 13,
+    "altitude": null,
+    "precision": null,
     "hardware_model": "T_ECHO_PLUS"
   },
   {
@@ -127,6 +127,17 @@
     "role": -1,
     "latitude": 28.1739264,
     "longitude": -82.6998784,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "1812737479",
+    "long_name": "1812737479",
+    "short_name": "2dc7",
+    "role": -1,
+    "latitude": 39.714816,
+    "longitude": -105.51296,
     "altitude": null,
     "precision": null,
     "hardware_model": null
@@ -231,6 +242,28 @@
     "hardware_model": null
   },
   {
+    "id": "2003254372",
+    "long_name": "Meshtastic 3c64",
+    "short_name": "3c64",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "THINKNODE_M7"
+  },
+  {
+    "id": "2795715783",
+    "long_name": "2795715783",
+    "short_name": "3cc7",
+    "role": -1,
+    "latitude": 39.3609216,
+    "longitude": -104.792064,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
     "id": "2003254796",
     "long_name": "Meshtastic 3e0c",
     "short_name": "3e0c",
@@ -306,17 +339,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "4071837924",
-    "long_name": "Meshtastic 50e4",
-    "short_name": "50e4",
-    "role": 0,
-    "latitude": 38.8759552,
-    "longitude": -104.6216704,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_WIO_TRACKER_L1"
   },
   {
     "id": "2658554164",
@@ -429,6 +451,17 @@
     "hardware_model": null
   },
   {
+    "id": "1128103388",
+    "long_name": "Meshtastic 7ddc",
+    "short_name": "7ddc",
+    "role": 0,
+    "latitude": 39.5575296,
+    "longitude": -104.8838144,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_WIRELESS_TRACKER"
+  },
+  {
     "id": "471684676",
     "long_name": "8194 edc",
     "short_name": "8194",
@@ -468,7 +501,7 @@
     "role": 0,
     "latitude": 38.928384,
     "longitude": -104.7789568,
-    "altitude": 2040.0,
+    "altitude": 2050.0,
     "precision": 13,
     "hardware_model": "T_DECK"
   },
@@ -479,8 +512,8 @@
     "role": 0,
     "latitude": 39.8983168,
     "longitude": -105.0148864,
-    "altitude": 1619.0,
-    "precision": 12,
+    "altitude": null,
+    "precision": null,
     "hardware_model": "HELTEC_V4"
   },
   {
@@ -495,26 +528,26 @@
     "hardware_model": "RAK4631"
   },
   {
-    "id": "1970246720",
-    "long_name": "Meshtastic 9440",
-    "short_name": "9440",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK3312"
-  },
-  {
     "id": "2536925685",
     "long_name": "Mark3748 mobile node",
     "short_name": "9COS",
     "role": 1,
-    "latitude": 38.8235264,
-    "longitude": -104.8313856,
+    "latitude": 38.7710976,
+    "longitude": -104.7789568,
     "altitude": null,
-    "precision": 13,
+    "precision": null,
     "hardware_model": "HELTEC_MESH_NODE_T114"
+  },
+  {
+    "id": "49126024",
+    "long_name": "49126024",
+    "short_name": "9a88",
+    "role": -1,
+    "latitude": 39.6623872,
+    "longitude": -104.988672,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
   },
   {
     "id": "2715328284",
@@ -697,10 +730,10 @@
     "long_name": "bdwy adsb-pi",
     "short_name": "BDWY",
     "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
+    "latitude": 38.8497408,
+    "longitude": -104.8051712,
+    "altitude": 1850.0,
+    "precision": 12,
     "hardware_model": "HELTEC_V4"
   },
   {
@@ -776,7 +809,7 @@
     "role": 0,
     "latitude": 38.8759552,
     "longitude": -104.6740992,
-    "altitude": 2006.0,
+    "altitude": 2005.0,
     "precision": 13,
     "hardware_model": "TRACKER_T1000_E"
   },
@@ -831,7 +864,7 @@
     "role": 0,
     "latitude": 40.1342464,
     "longitude": -104.8838144,
-    "altitude": 1526.0,
+    "altitude": 1517.0,
     "precision": 13,
     "hardware_model": "HELTEC_V4"
   },
@@ -842,7 +875,7 @@
     "role": 0,
     "latitude": 39.9638528,
     "longitude": -104.8707072,
-    "altitude": 1568.0,
+    "altitude": 1543.0,
     "precision": 14,
     "hardware_model": "LILYGO_TBEAM_S3_CORE"
   },
@@ -875,7 +908,7 @@
     "role": 1,
     "latitude": 40.4094976,
     "longitude": -105.054208,
-    "altitude": 1516.0,
+    "altitude": 1521.0,
     "precision": 14,
     "hardware_model": "RAK4631"
   },
@@ -897,6 +930,17 @@
     "role": 0,
     "latitude": 39.8196736,
     "longitude": -105.0935296,
+    "altitude": null,
+    "precision": 13,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "3703628871",
+    "long_name": "W1DDR - Southmoor Park",
+    "short_name": "DDR",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
     "altitude": null,
     "precision": null,
     "hardware_model": "RAK4631"
@@ -939,10 +983,10 @@
     "long_name": "Dublin & Powers",
     "short_name": "DUBP",
     "role": 0,
-    "latitude": 38.928384,
-    "longitude": -104.726528,
-    "altitude": 2081.0,
-    "precision": 13,
+    "latitude": 38.9545984,
+    "longitude": -104.7003136,
+    "altitude": 2059.0,
+    "precision": 12,
     "hardware_model": "SEEED_SOLAR_NODE"
   },
   {
@@ -1084,7 +1128,7 @@
     "role": 0,
     "latitude": 38.8104192,
     "longitude": -105.3949952,
-    "altitude": 2650.0,
+    "altitude": 2600.0,
     "precision": 14,
     "hardware_model": "LILYGO_TBEAM_S3_CORE"
   },
@@ -1260,8 +1304,8 @@
     "role": 1,
     "latitude": 40.501248,
     "longitude": -104.8838144,
-    "altitude": 1487.0,
-    "precision": 13,
+    "altitude": null,
+    "precision": null,
     "hardware_model": "HELTEC_MESH_NODE_T114"
   },
   {
@@ -1315,8 +1359,19 @@
     "role": 0,
     "latitude": 40.173568,
     "longitude": -105.1066368,
-    "altitude": 1610.0,
-    "precision": 14,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "1302053572",
+    "long_name": "KrazyMojo1_c2c4",
+    "short_name": "Krz1",
+    "role": 1,
+    "latitude": 39.5575296,
+    "longitude": -105.0411008,
+    "altitude": null,
+    "precision": null,
     "hardware_model": "RAK4631"
   },
   {
@@ -1590,8 +1645,8 @@
     "role": 0,
     "latitude": 39.452672,
     "longitude": -104.726528,
-    "altitude": 17.0,
-    "precision": 13,
+    "altitude": null,
+    "precision": null,
     "hardware_model": "HELTEC_V4"
   },
   {
@@ -1604,6 +1659,17 @@
     "altitude": 1515.0,
     "precision": 13,
     "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "3291120025",
+    "long_name": "NV0N V4 Coloradomesh.org",
+    "short_name": "NV4",
+    "role": 0,
+    "latitude": 40.1997824,
+    "longitude": -105.054208,
+    "altitude": null,
+    "precision": 14,
+    "hardware_model": "HELTEC_V4"
   },
   {
     "id": "4020235635",
@@ -1700,7 +1766,7 @@
     "role": 0,
     "latitude": 39.5051008,
     "longitude": -106.037248,
-    "altitude": 2962.0,
+    "altitude": 2991.0,
     "precision": 13,
     "hardware_model": "RAK3401"
   },
@@ -1733,7 +1799,7 @@
     "role": 12,
     "latitude": 39.6623872,
     "longitude": -105.0935296,
-    "altitude": 1729.0,
+    "altitude": 1721.0,
     "precision": 13,
     "hardware_model": "HELTEC_V4"
   },
@@ -1744,7 +1810,7 @@
     "role": 0,
     "latitude": 39.6623872,
     "longitude": -105.0935296,
-    "altitude": 1731.0,
+    "altitude": 1711.0,
     "precision": 13,
     "hardware_model": "HELTEC_V4"
   },
@@ -1753,8 +1819,8 @@
     "long_name": "RandMK00 🌌",
     "short_name": "RK00",
     "role": 0,
-    "latitude": 40.763392,
-    "longitude": -105.0411008,
+    "latitude": 40.1342464,
+    "longitude": -104.9362432,
     "altitude": null,
     "precision": null,
     "hardware_model": "SEEED_WIO_TRACKER_L1"
@@ -1821,8 +1887,8 @@
     "role": 11,
     "latitude": 39.8688256,
     "longitude": -104.8346624,
-    "altitude": null,
-    "precision": null,
+    "altitude": 1576.0,
+    "precision": 16,
     "hardware_model": "SEEED_SOLAR_NODE"
   },
   {
@@ -1953,7 +2019,7 @@
     "role": 0,
     "latitude": 39.6099584,
     "longitude": -104.6740992,
-    "altitude": 1855.0,
+    "altitude": 1872.0,
     "precision": 13,
     "hardware_model": "T_ECHO_PLUS"
   },
@@ -1962,8 +2028,8 @@
     "long_name": "TheOmegaKira-01M",
     "short_name": "TOK1",
     "role": 0,
-    "latitude": 38.7710976,
-    "longitude": -104.7789568,
+    "latitude": 38.8759552,
+    "longitude": -104.6740992,
     "altitude": null,
     "precision": null,
     "hardware_model": "HELTEC_V4"
@@ -2046,6 +2112,17 @@
     "hardware_model": "SEEED_SOLAR_NODE"
   },
   {
+    "id": "793439626",
+    "long_name": "Upset Elk Solar 01",
+    "short_name": "UES1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
     "id": "3068149271",
     "long_name": "Node UR2",
     "short_name": "UR2",
@@ -2066,6 +2143,17 @@
     "altitude": null,
     "precision": null,
     "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "1771777744",
+    "long_name": "Meshtastic wslr",
+    "short_name": "WSLR",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
   },
   {
     "id": "1128176168",
@@ -2140,8 +2228,8 @@
     "role": 0,
     "latitude": 38.8235264,
     "longitude": -104.726528,
-    "altitude": null,
-    "precision": null,
+    "altitude": 1851.0,
+    "precision": 13,
     "hardware_model": "HELTEC_V3"
   },
   {
@@ -2165,6 +2253,17 @@
     "altitude": null,
     "precision": null,
     "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "80062796",
+    "long_name": "80062796",
+    "short_name": "a94c",
+    "role": -1,
+    "latitude": 39.5575296,
+    "longitude": -105.1459584,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
   },
   {
     "id": "4201361108",
@@ -2299,17 +2398,6 @@
     "hardware_model": null
   },
   {
-    "id": "446809094",
-    "long_name": "Mission Solar Node ",
-    "short_name": "c406",
-    "role": 0,
-    "latitude": 39.6623872,
-    "longitude": -104.7789568,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
     "id": "290571820",
     "long_name": "290571820",
     "short_name": "c62c",
@@ -2322,14 +2410,14 @@
   },
   {
     "id": "2086324232",
-    "long_name": "2086324232",
+    "long_name": "Meshtastic c808",
     "short_name": "c808",
-    "role": -1,
-    "latitude": 40.1342464,
-    "longitude": -104.988672,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
+    "role": 1,
+    "latitude": 40.1211392,
+    "longitude": -104.9755648,
+    "altitude": 1502.0,
+    "precision": 14,
+    "hardware_model": "HELTEC_WSL_V3"
   },
   {
     "id": "4121872815",
@@ -2404,8 +2492,8 @@
     "role": 0,
     "latitude": 39.9245312,
     "longitude": -105.1459584,
-    "altitude": 1626.0,
-    "precision": 13,
+    "altitude": null,
+    "precision": null,
     "hardware_model": "HELTEC_V4"
   },
   {
@@ -2525,7 +2613,7 @@
     "role": 0,
     "latitude": 39.6623872,
     "longitude": -104.8838144,
-    "altitude": 1679.0,
+    "altitude": 1681.0,
     "precision": 13,
     "hardware_model": "HELTEC_WIRELESS_TRACKER_V2"
   },
@@ -2602,8 +2690,8 @@
     "role": 12,
     "latitude": 39.8196736,
     "longitude": -104.726528,
-    "altitude": null,
-    "precision": null,
+    "altitude": 1658.0,
+    "precision": 13,
     "hardware_model": "HELTEC_MESH_NODE_T114"
   },
   {
@@ -2629,8 +2717,19 @@
     "hardware_model": "HELTEC_V3"
   },
   {
-    "id": "3502377651",
-    "long_name": "oto city3",
+    "id": "1762510012",
+    "long_name": "Nettle (coloradomesh.org)",
+    "short_name": "ntle",
+    "role": 1,
+    "latitude": 40.4488192,
+    "longitude": -105.0935296,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_WIO_TRACKER_L1"
+  },
+  {
+    "id": "3121373265",
+    "long_name": "oto tree",
     "short_name": "oto",
     "role": 2,
     "latitude": 40.1866752,
@@ -2640,12 +2739,12 @@
     "hardware_model": "RAK4631"
   },
   {
-    "id": "3121373265",
-    "long_name": "oto tree",
+    "id": "3502377651",
+    "long_name": "oto city3",
     "short_name": "oto",
     "role": 2,
     "latitude": 40.1866752,
-    "longitude": -105.0935296,
+    "longitude": -105.1459584,
     "altitude": null,
     "precision": null,
     "hardware_model": "RAK4631"
@@ -2663,13 +2762,13 @@
   },
   {
     "id": "2732702952",
-    "long_name": "PRA Experiment",
+    "long_name": "PRA Experiment ",
     "short_name": "pra1",
     "role": 11,
     "latitude": 39.56736,
     "longitude": -104.8150016,
     "altitude": null,
-    "precision": null,
+    "precision": 16,
     "hardware_model": "STATION_G2"
   },
   {
@@ -2701,7 +2800,7 @@
     "role": 0,
     "latitude": 39.452672,
     "longitude": -104.8838144,
-    "altitude": 1986.0,
+    "altitude": 1985.0,
     "precision": 13,
     "hardware_model": "T_DECK"
   },
@@ -2739,26 +2838,26 @@
     "hardware_model": "UNSET"
   },
   {
-    "id": "3291120025",
-    "long_name": "NV0N V4 Coloradomesh.org",
-    "short_name": "NV4",
+    "id": "3844340555",
+    "long_name": "unknown name",
+    "short_name": "unknown name",
     "role": 0,
-    "latitude": 40.1997824,
-    "longitude": -105.054208,
-    "altitude": null,
-    "precision": 14,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "3896510436",
-    "long_name": "W2CPT-1 https://coloradomesh.org",
-    "short_name": "w2cp",
-    "role": 0,
-    "latitude": 40.0293888,
-    "longitude": -105.3032448,
+    "latitude": 40.4488192,
+    "longitude": -105.0935296,
     "altitude": null,
     "precision": null,
-    "hardware_model": "TRACKER_T1000_E"
+    "hardware_model": "UNSET"
+  },
+  {
+    "id": "1970246720",
+    "long_name": "unknown name",
+    "short_name": "unknown name",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "UNSET"
   },
   {
     "id": "1064284528",
@@ -2767,7 +2866,7 @@
     "role": 0,
     "latitude": 39.6623872,
     "longitude": -104.8313856,
-    "altitude": 1731.0,
+    "altitude": 1723.0,
     "precision": 13,
     "hardware_model": "M5STACK_CARDPUTER_ADV"
   },
@@ -2888,7 +2987,7 @@
     "role": 0,
     "latitude": 40.0818176,
     "longitude": -105.0411008,
-    "altitude": 1514.0,
+    "altitude": 1495.0,
     "precision": 13,
     "hardware_model": "NRF52_UNKNOWN"
   },
@@ -2902,6 +3001,17 @@
     "altitude": null,
     "precision": null,
     "hardware_model": "RAK4631"
+  },
+  {
+    "id": "1127943848",
+    "long_name": "www.slovakia.travel 🇸🇰",
+    "short_name": "👾",
+    "role": 0,
+    "latitude": 40.5018,
+    "longitude": -105.0266,
+    "altitude": 1502.0,
+    "precision": 32,
+    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "2666336352",
@@ -2932,7 +3042,7 @@
     "role": 12,
     "latitude": 39.8196736,
     "longitude": -105.1459584,
-    "altitude": 1684.0,
+    "altitude": 1623.0,
     "precision": 13,
     "hardware_model": "HELTEC_V4"
   },
@@ -3036,6 +3146,17 @@
     "hardware_model": "STATION_G2"
   },
   {
+    "id": "1665321762",
+    "long_name": "RamblinPancreas_KQ4CEA_01",
+    "short_name": "🛶",
+    "role": 0,
+    "latitude": 40.4488192,
+    "longitude": -105.0935296,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_WIO_TRACKER_L1"
+  },
+  {
     "id": "2412636348",
     "long_name": "AC5OR (Mobile)",
     "short_name": "🥃",
@@ -3119,20 +3240,9 @@
     "role": 0,
     "latitude": 39.7344768,
     "longitude": -104.955904,
-    "altitude": 1621.0,
+    "altitude": 1630.0,
     "precision": 15,
     "hardware_model": "STATION_G2"
-  },
-  {
-    "id": "1127943848",
-    "long_name": "www.slovakia.travel 🇸🇰",
-    "short_name": "👾",
-    "role": 0,
-    "latitude": 40.5018,
-    "longitude": -105.0266,
-    "altitude": 1502.0,
-    "precision": 32,
-    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "1128123736",
@@ -3141,7 +3251,7 @@
     "role": 12,
     "latitude": 38.1943808,
     "longitude": -105.3032448,
-    "altitude": 2700.0,
+    "altitude": 2776.0,
     "precision": 13,
     "hardware_model": "HELTEC_V3"
   },
@@ -3155,17 +3265,6 @@
     "altitude": 950.0,
     "precision": 13,
     "hardware_model": "HELTEC_VISION_MASTER_E290"
-  },
-  {
-    "id": "463562820",
-    "long_name": "MountainCat🇺🇸",
-    "short_name": "MTC1",
-    "role": 0,
-    "latitude": 38.928384,
-    "longitude": -104.8313856,
-    "altitude": 1903.0,
-    "precision": 13,
-    "hardware_model": "HELTEC_V4"
   },
   {
     "id": "465486264",
@@ -3201,94 +3300,6 @@
     "hardware_model": "RAK4631"
   },
   {
-    "id": "!da657960",
-    "long_name": "FeedTheMonkey",
-    "short_name": "FEED",
-    "role": 8,
-    "latitude": 39.7672448,
-    "longitude": -104.988672,
-    "altitude": 1777.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!69844e58",
-    "long_name": "Briargate 2 - v4",
-    "short_name": "BGT2",
-    "role": 0,
-    "latitude": 38.9808,
-    "longitude": -104.779,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!82173bd8",
-    "long_name": "Nurb4b",
-    "short_name": "Nu4b",
-    "role": 8,
-    "latitude": 39.714816,
-    "longitude": -105.1983872,
-    "altitude": 1835.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!433eec60",
-    "long_name": "LFR Base",
-    "short_name": "LFRB",
-    "role": 8,
-    "latitude": 39.0463488,
-    "longitude": -104.7396352,
-    "altitude": 2278.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2c9ba98f",
-    "long_name": "Hurricane Echo 1",
-    "short_name": "HE1",
-    "role": 0,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 1970.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!c1ede964",
-    "long_name": "Base e964",
-    "short_name": "e964",
-    "role": 8,
-    "latitude": 39.7672448,
-    "longitude": -105.0411008,
-    "altitude": 1623.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0eb74c35",
-    "long_name": "baphomet",
-    "short_name": "baph",
-    "role": 8,
-    "latitude": 38.8235264,
-    "longitude": -104.8313856,
-    "altitude": 1896.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!72a0f3eb",
-    "long_name": "Meshtastic f3eb",
-    "short_name": "TRAK",
-    "role": 0,
-    "latitude": 39.1381,
-    "longitude": -104.779,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_WIO_TRACKER_L1"
-  },
-  {
     "id": "!e0f1c83e",
     "long_name": "(☀️) BLKOutCOmm (Solar Node 4)",
     "short_name": "BKS4",
@@ -3300,42 +3311,64 @@
     "hardware_model": null
   },
   {
-    "id": "!455560c8",
-    "long_name": "BoBo 🪬",
-    "short_name": "Bo",
+    "id": "!da657960",
+    "long_name": "FeedTheMonkey",
+    "short_name": "FEED",
     "role": 0,
-    "latitude": 40.197013,
-    "longitude": -105.182656,
-    "altitude": 1643.0,
+    "latitude": 39.7672448,
+    "longitude": -104.988672,
+    "altitude": 1787.0,
     "precision": null,
     "hardware_model": null
   },
   {
-    "id": "!a94f8844",
-    "long_name": "Base RT",
-    "short_name": "8844",
-    "role": 2,
+    "id": "!1e6723fe",
+    "long_name": "Meshtastic 23fe",
+    "short_name": "23fe",
+    "role": 0,
+    "latitude": 39.5575296,
+    "longitude": -104.8838144,
+    "altitude": 1759.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a3464725",
+    "long_name": "Hurricane Echo Base",
+    "short_name": "HEB",
+    "role": 12,
     "latitude": 38.8759552,
-    "longitude": -104.7789568,
-    "altitude": 1959.0,
+    "longitude": -104.726528,
+    "altitude": 1988.0,
     "precision": null,
     "hardware_model": null
   },
   {
-    "id": "!40132673",
-    "long_name": "John - KA8TNA",
-    "short_name": "🐧",
-    "role": 0,
-    "latitude": 40.0818,
-    "longitude": -105.0411,
+    "id": "!1b14f118",
+    "long_name": "Meshtastic f118",
+    "short_name": "f118",
+    "role": 12,
+    "latitude": 39.8196736,
+    "longitude": -105.1459584,
+    "altitude": 1674.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a2e9dfec",
+    "long_name": "POSTAL REPEATER",
+    "short_name": "💌",
+    "role": 8,
+    "latitude": 40.42131,
+    "longitude": -105.07,
     "altitude": null,
     "precision": null,
-    "hardware_model": "NRF52_UNKNOWN"
+    "hardware_model": null
   },
   {
-    "id": "!f4a8bd04",
-    "long_name": "Lilly_Nocker",
-    "short_name": "LIL",
+    "id": "!433adec0",
+    "long_name": "Meshtastic dec0",
+    "short_name": "dec0",
     "role": 0,
     "latitude": null,
     "longitude": null,
@@ -3344,35 +3377,233 @@
     "hardware_model": null
   },
   {
-    "id": "!eeb71d18",
-    "long_name": "BunHomeBase",
-    "short_name": "BHB1",
+    "id": "!a6d7c69b",
+    "long_name": "Styxking",
+    "short_name": "D10B",
+    "role": 1,
+    "latitude": 40.4095,
+    "longitude": -105.0542,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!ef525bc9",
+    "long_name": "Meshtastic 5bc9",
+    "short_name": "5bc9",
+    "role": 8,
+    "latitude": 38.928384,
+    "longitude": -104.726528,
+    "altitude": 2055.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!700fca9d",
+    "long_name": "TAI-CA9D",
+    "short_name": "TAI4",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da63e670",
+    "long_name": "MeshGuild Desktop Client 2",
+    "short_name": "MGd2",
+    "role": 0,
+    "latitude": 38.8990225,
+    "longitude": -104.792868,
+    "altitude": 2037.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da0dc60a",
+    "long_name": "RFB Pocket c60a",
+    "short_name": "c60a",
+    "role": 0,
+    "latitude": 39.6623872,
+    "longitude": -105.0935296,
+    "altitude": 1744.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!45e7bc66",
+    "long_name": "Old&poorAF",
+    "short_name": "Old1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1340cf19",
+    "long_name": "Meshtastic CF19",
+    "short_name": "CF19",
     "role": 8,
     "latitude": 38.8759552,
-    "longitude": -104.6740992,
-    "altitude": 1985.0,
+    "longitude": -104.8313856,
+    "altitude": 1907.0,
     "precision": null,
     "hardware_model": null
   },
   {
-    "id": "!092d6a7b",
-    "long_name": "Mudd Slide ",
-    "short_name": "🚽",
-    "role": 2,
-    "latitude": 40.2915328,
-    "longitude": -105.3032448,
-    "altitude": 1680.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a35b4048",
-    "long_name": "bdwy adsb-pi",
-    "short_name": "BDWY",
+    "id": "!c1f3b744",
+    "long_name": "SM Station G3 ",
+    "short_name": "🫪",
     "role": 0,
-    "latitude": 38.8034306,
-    "longitude": -104.7764082,
-    "altitude": 1850.0,
+    "latitude": 39.7345,
+    "longitude": -104.9559,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "STATION_G2"
+  },
+  {
+    "id": "!a35a6ad0",
+    "long_name": "Mobile RT",
+    "short_name": "MoRT",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.7789568,
+    "altitude": 1947.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!433eec60",
+    "long_name": "LFR Base",
+    "short_name": "LFRB",
+    "role": 0,
+    "latitude": 39.0463488,
+    "longitude": -104.7396352,
+    "altitude": 2278.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!fec3bb9a",
+    "long_name": "Analogue Wag",
+    "short_name": "🏕",
+    "role": 8,
+    "latitude": 39.6886016,
+    "longitude": -104.9100288,
+    "altitude": 1643.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!8fc4360c",
+    "long_name": "TOK-S01",
+    "short_name": "360c",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!43b70c54",
+    "long_name": "TwoTowers",
+    "short_name": "2Tws",
+    "role": 8,
+    "latitude": 39.0332416,
+    "longitude": -104.8313856,
+    "altitude": 2193.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b4d84886",
+    "long_name": "Spacestation-13",
+    "short_name": "SS13",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d45ba102",
+    "long_name": "ONIX",
+    "short_name": "ONIX",
+    "role": 12,
+    "latitude": 41.1828224,
+    "longitude": -104.8313856,
+    "altitude": 1881.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4d9bc2c4",
+    "long_name": "KrazyMojo1_c2c4",
+    "short_name": "Krz1",
+    "role": 1,
+    "latitude": 39.5575296,
+    "longitude": -105.0411008,
+    "altitude": 1742.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a571ccc8",
+    "long_name": "Meshtastic CCC8",
+    "short_name": "CCC8",
+    "role": 8,
+    "latitude": 39.1380992,
+    "longitude": -104.8313856,
+    "altitude": 2281.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!7aa33fc6",
+    "long_name": "Fire Watch",
+    "short_name": "🔥",
+    "role": 2,
+    "latitude": 40.1342464,
+    "longitude": -105.1983872,
+    "altitude": 2042.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!09d3fd90",
+    "long_name": "Meshtastic fd90",
+    "short_name": "Bob",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!02ed8584",
+    "long_name": "MakiNero",
+    "short_name": "🐼",
+    "role": 0,
+    "latitude": 39.6623872,
+    "longitude": -104.988672,
+    "altitude": 1637.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!2884f315",
+    "long_name": "Briargate Solar Router",
+    "short_name": "BG-R",
+    "role": 0,
+    "latitude": 38.9496832,
+    "longitude": -104.7379968,
+    "altitude": 2100.0,
     "precision": null,
     "hardware_model": null
   },
@@ -3388,9 +3619,2209 @@
     "hardware_model": null
   },
   {
-    "id": "!a2e9d2d4",
-    "long_name": "Roadie-Station",
-    "short_name": "BBS1",
+    "id": "!b2a7ecf8",
+    "long_name": "Watchtower North ecf8",
+    "short_name": "RFBN",
+    "role": 12,
+    "latitude": 39.6624,
+    "longitude": -105.0935,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!02e59698",
+    "long_name": "Meshtastic 9698",
+    "short_name": "9698",
+    "role": 8,
+    "latitude": 38.141952,
+    "longitude": -104.726528,
+    "altitude": 1566.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da56eb2c",
+    "long_name": "Moon Zero Two East",
+    "short_name": "MZ2E",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.8313856,
+    "altitude": 0.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d39aeb9b",
+    "long_name": "Meshtastic eb9b",
+    "short_name": "eb9b",
+    "role": 8,
+    "latitude": 38.2468096,
+    "longitude": -104.6216704,
+    "altitude": 1448.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!455560c8",
+    "long_name": "BoBo 🪬",
+    "short_name": "Bo",
+    "role": 0,
+    "latitude": 40.197013,
+    "longitude": -105.182656,
+    "altitude": 1643.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!8487d8ec",
+    "long_name": "CFWg T-Beam",
+    "short_name": "CFWg",
+    "role": 0,
+    "latitude": 38.7319228,
+    "longitude": -104.6875645,
+    "altitude": 1802.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b48492e8",
+    "long_name": "3028587240",
+    "short_name": "92e8",
+    "role": 12,
+    "latitude": 38.9284,
+    "longitude": -104.6741,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!eeb71d18",
+    "long_name": "BunHomeBase",
+    "short_name": "BHB1",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.6740992,
+    "altitude": 2014.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!130ac403",
+    "long_name": "K5NWZ.com T002",
+    "short_name": "T002",
+    "role": 5,
+    "latitude": 40.417,
+    "longitude": -105.062,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "T_ECHO"
+  },
+  {
+    "id": "!0c725678",
+    "long_name": "Twist n Route",
+    "short_name": "TnR",
+    "role": 11,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 2055.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!69ca80db",
+    "long_name": "Meshtastic 80db",
+    "short_name": "80db",
+    "role": 8,
+    "latitude": 38.8235264,
+    "longitude": -104.8313856,
+    "altitude": 1849.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!0d936ec1",
+    "long_name": "Meshtastic 6ec1",
+    "short_name": "6ec1",
+    "role": 1,
+    "latitude": 39.0332416,
+    "longitude": -104.8313856,
+    "altitude": 2147.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b88df3f0",
+    "long_name": "Briargate",
+    "short_name": "BRGT",
+    "role": 8,
+    "latitude": 38.9808128,
+    "longitude": -104.7789568,
+    "altitude": 2051.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!ef9d7480",
+    "long_name": "W0WLA solar",
+    "short_name": "w0w2",
+    "role": 12,
+    "latitude": 38.1943808,
+    "longitude": -104.6216704,
+    "altitude": 1487.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!11c4b514",
+    "long_name": "The Engineer Dad-T1000",
+    "short_name": "TED2",
+    "role": 0,
+    "latitude": 39.714816,
+    "longitude": -105.1983872,
+    "altitude": 1878.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!f4a8bd04",
+    "long_name": "Lilly_Nocker",
+    "short_name": "LIL",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!954b53e7",
+    "long_name": "JD-WizardsRule-https://denvermesh.org",
+    "short_name": "🖖",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!99bc8844",
+    "long_name": "Meshtastic 8844",
+    "short_name": "8844",
+    "role": 0,
+    "latitude": 38.9284,
+    "longitude": -104.779,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "T_DECK"
+  },
+  {
+    "id": "!ea8fd7b8",
+    "long_name": "lindo node",
+    "short_name": "hrn",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!72fc1e8c",
+    "long_name": "dad's place 1e8c",
+    "short_name": "1e8c",
+    "role": 0,
+    "latitude": 38.928384,
+    "longitude": -104.6216704,
+    "altitude": 2107.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!c1ede964",
+    "long_name": "Base e964",
+    "short_name": "e964",
+    "role": 0,
+    "latitude": 39.7672448,
+    "longitude": -105.0411008,
+    "altitude": 1623.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!7c0da1e7",
+    "long_name": "2081268199",
+    "short_name": "a1e7",
+    "role": 0,
+    "latitude": 39.61,
+    "longitude": -104.6741,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "T_ECHO_PLUS"
+  },
+  {
+    "id": "!33665480",
+    "long_name": "HANK: Go Team Venture ✌️!",
+    "short_name": "HANK",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!ba0c6051",
+    "long_name": "oto tree",
+    "short_name": "oto",
+    "role": 2,
+    "latitude": 40.1866752,
+    "longitude": -105.1459584,
+    "altitude": 1553.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a08e4ac3",
+    "long_name": "Meshtastic 4ac3",
+    "short_name": "4ac3",
+    "role": 0,
+    "latitude": 39.6623872,
+    "longitude": -104.8838144,
+    "altitude": 1660.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1fafdb49",
+    "long_name": "Zmobile277",
+    "short_name": "ZMob",
+    "role": 0,
+    "latitude": 38.83008,
+    "longitude": -104.8117248,
+    "altitude": 1831.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!f6f8f5b4",
+    "long_name": "Meshtastic f5b4",
+    "short_name": "f5b4",
+    "role": 0,
+    "latitude": 39.6624,
+    "longitude": -104.8838,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_WIRELESS_TRACKER_V2"
+  },
+  {
+    "id": "!ba17f7f5",
+    "long_name": "3122132981",
+    "short_name": "f7f5",
+    "role": 0,
+    "latitude": 38.876,
+    "longitude": -104.6741,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "TRACKER_T1000_E"
+  },
+  {
+    "id": "!26960204",
+    "long_name": "Meshtastic 0204",
+    "short_name": "0204",
+    "role": 8,
+    "latitude": 38.7186688,
+    "longitude": -104.726528,
+    "altitude": 1584.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!ba18940e",
+    "long_name": "R3N3R Solar Fixed",
+    "short_name": "SOLR",
+    "role": 12,
+    "latitude": 39.61,
+    "longitude": -104.6741,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_SOLAR_NODE"
+  },
+  {
+    "id": "!a71b7356",
+    "long_name": "EMU SOLAR RAK1 7356",
+    "short_name": "ESR7",
+    "role": 1,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!048541c8",
+    "long_name": "☀️ 41c8 [ROUTER LATE]",
+    "short_name": "41c8",
+    "role": 11,
+    "latitude": 39.6886016,
+    "longitude": -105.119744,
+    "altitude": 1681.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a57a7d22",
+    "long_name": "OCC Solar",
+    "short_name": "OCCS",
+    "role": 12,
+    "latitude": 38.8235264,
+    "longitude": -104.8313856,
+    "altitude": 0.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!04096f30",
+    "long_name": "STP-6f30🌄",
+    "short_name": "STP",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da621e50",
+    "long_name": "⛺️Camping",
+    "short_name": "Cmpn",
+    "role": 0,
+    "latitude": 39.6623872,
+    "longitude": -105.0935296,
+    "altitude": 1732.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4272ad26",
+    "long_name": "bpp",
+    "short_name": "ad26",
+    "role": 8,
+    "latitude": 39.6623872,
+    "longitude": -104.9362432,
+    "altitude": 1660.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!435b0f78",
+    "long_name": "Nettle_Base",
+    "short_name": "0f78",
+    "role": 12,
+    "latitude": 40.4488192,
+    "longitude": -105.0935296,
+    "altitude": 1554.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!0202d2a6",
+    "long_name": "Sunhaus",
+    "short_name": "Snhs",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!fd5e7202",
+    "long_name": "Rocky Tactical",
+    "short_name": "RKtl",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 1963.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1ba6388c",
+    "long_name": "Watchtower-S-388c",
+    "short_name": "RFBS",
+    "role": 0,
+    "latitude": 39.6624,
+    "longitude": -105.0935,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!958a2197",
+    "long_name": "Meshtastic 2197",
+    "short_name": "2197",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!05cbc680",
+    "long_name": "AckNewsBot DM and say hi",
+    "short_name": "AkNB",
+    "role": 0,
+    "latitude": 39.61,
+    "longitude": -104.7265,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK3401"
+  },
+  {
+    "id": "!63d9c2f9",
+    "long_name": "Rocky solar",
+    "short_name": "RKsr",
+    "role": 8,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 1971.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!e523fb4b",
+    "long_name": "Meshtastic FB4B",
+    "short_name": "FB4B",
+    "role": 0,
+    "latitude": 40.4488192,
+    "longitude": -105.0935296,
+    "altitude": 1535.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!ce287841",
+    "long_name": "BeMesh1",
+    "short_name": "Be1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!23a25048",
+    "long_name": "Rocky Mobile ",
+    "short_name": "RKmb",
+    "role": 8,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 1970.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!04c5a94c",
+    "long_name": "Meshtastic a94c",
+    "short_name": "a94c",
+    "role": 0,
+    "latitude": 39.5575296,
+    "longitude": -105.1459584,
+    "altitude": 1861.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1e75b5c3",
+    "long_name": "Cedar",
+    "short_name": "CEDR",
+    "role": 12,
+    "latitude": 38.7334144,
+    "longitude": -104.7937024,
+    "altitude": 1791.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!2ee64da0",
+    "long_name": "Pioneer Village",
+    "short_name": "PVML",
+    "role": 0,
+    "latitude": 38.5613824,
+    "longitude": -104.726528,
+    "altitude": 1699.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!bcbc3af4",
+    "long_name": "Meshtastic 3af4",
+    "short_name": "3af4",
+    "role": 0,
+    "latitude": 38.928384,
+    "longitude": -104.726528,
+    "altitude": 2089.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!17a33a41",
+    "long_name": "DTCOS Solar",
+    "short_name": "RTR",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!214e7e28",
+    "long_name": "Taco Bender ",
+    "short_name": "🌮",
+    "role": 1,
+    "latitude": 40.218478,
+    "longitude": -105.255125,
+    "altitude": 1643.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!02ed5e44",
+    "long_name": "RealNumbers5e44",
+    "short_name": "RLNM",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!69823c18",
+    "long_name": "JBRAK v4 SF Server",
+    "short_name": "JSFS",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!756bea54",
+    "long_name": "MudRoof",
+    "short_name": "mudr",
+    "role": 0,
+    "latitude": 39.9425536,
+    "longitude": -105.0198016,
+    "altitude": 1603.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!f59dc5fa",
+    "long_name": "Meshtastic c5fa",
+    "short_name": "c5fa",
+    "role": 0,
+    "latitude": 39.714816,
+    "longitude": -105.1459584,
+    "altitude": 1838.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a7868e08",
+    "long_name": "RainbowOps",
+    "short_name": "RO25",
+    "role": 0,
+    "latitude": 38.7710976,
+    "longitude": -104.7789568,
+    "altitude": 0.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b2a73b14",
+    "long_name": "Meshtastic 3b14",
+    "short_name": "3b14",
+    "role": 0,
+    "latitude": 40.3963904,
+    "longitude": -104.726528,
+    "altitude": 1466.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!433b0ea8",
+    "long_name": "www.slovakia.travel 🇸🇰",
+    "short_name": "👾",
+    "role": 0,
+    "latitude": 40.5018,
+    "longitude": -105.0266,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!8b01eeb5",
+    "long_name": "RRSolarNode-1",
+    "short_name": "RRS1",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!50f64fa0",
+    "long_name": "Gamora Base",
+    "short_name": "GB",
+    "role": 12,
+    "latitude": 38.6793472,
+    "longitude": -104.6872064,
+    "altitude": 1724.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!82173bd8",
+    "long_name": "Nurb4b",
+    "short_name": "Nu4b",
+    "role": 8,
+    "latitude": 39.714816,
+    "longitude": -105.1983872,
+    "altitude": 1835.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!6c0c2dc7",
+    "long_name": "Meshtastic 2DC7",
+    "short_name": "2DC7",
+    "role": 8,
+    "latitude": 39.1380992,
+    "longitude": -104.8313856,
+    "altitude": 10806.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1bbebec8",
+    "long_name": "Homestead Actual Base",
+    "short_name": "HAB",
+    "role": 12,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 1988.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!5da44a82",
+    "long_name": "Big Horn Trail Solar Station",
+    "short_name": "BHSS",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a35b4048",
+    "long_name": "bdwy adsb-pi",
+    "short_name": "BDWY",
+    "role": 0,
+    "latitude": 38.8497,
+    "longitude": -104.8052,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!469c9845",
+    "long_name": "Solar light 9845",
+    "short_name": "sol",
+    "role": 12,
+    "latitude": 38.8235264,
+    "longitude": -104.8313856,
+    "altitude": 1838.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!6c523894",
+    "long_name": "Meshtastic 2307",
+    "short_name": "2307",
+    "role": 8,
+    "latitude": 38.9808128,
+    "longitude": -104.6216704,
+    "altitude": 2186.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!04328a48",
+    "long_name": "Send nodes",
+    "short_name": "8a48",
+    "role": 8,
+    "latitude": 38.9808128,
+    "longitude": -104.6216704,
+    "altitude": 2217.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!828b9f83",
+    "long_name": "Meshtastic 9f83",
+    "short_name": "9f83",
+    "role": 8,
+    "latitude": 38.928384,
+    "longitude": -104.726528,
+    "altitude": 2009.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!306aa7cc",
+    "long_name": "Dublin & Powers",
+    "short_name": "DUBP",
+    "role": 0,
+    "latitude": 38.9546,
+    "longitude": -104.7003,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_SOLAR_NODE"
+  },
+  {
+    "id": "!699c8c14",
+    "long_name": "Meshtastic 8c14",
+    "short_name": "📟",
+    "role": 12,
+    "latitude": 39.8197,
+    "longitude": -105.146,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!2b4362fc",
+    "long_name": "Meshtastic 62fc",
+    "short_name": "62fc",
+    "role": 0,
+    "latitude": 39.0857,
+    "longitude": -104.8314,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!0407d364",
+    "long_name": "Lauren/Josh",
+    "short_name": "LJ",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!dd75ac1e",
+    "long_name": "KD0FDX",
+    "short_name": "KD0F",
+    "role": 0,
+    "latitude": 38.7710976,
+    "longitude": -104.8313856,
+    "altitude": 1808.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!27189542",
+    "long_name": "Satsang-Commerce-City-96-Potomac",
+    "short_name": "SC96",
+    "role": 11,
+    "latitude": 39.8688,
+    "longitude": -104.8347,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_SOLAR_NODE"
+  },
+  {
+    "id": "!5d12f6e8",
+    "long_name": "WU2L - Solar",
+    "short_name": "WU2L",
+    "role": 3,
+    "latitude": 39.6327983,
+    "longitude": -104.7320899,
+    "altitude": 1771.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!e3c2a732",
+    "long_name": "n0d3",
+    "short_name": "📡",
+    "role": 0,
+    "latitude": 38.9808128,
+    "longitude": -104.7789568,
+    "altitude": 2065.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!04c54440",
+    "long_name": "BlitzBear Client",
+    "short_name": "BCL1",
+    "role": 8,
+    "latitude": 38.9070848,
+    "longitude": -104.718336,
+    "altitude": 2052.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!e9fa0ec6",
+    "long_name": "Green Mtn East Solar Base",
+    "short_name": "GMEB",
+    "role": 11,
+    "latitude": 39.7148,
+    "longitude": -105.146,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!b2a7c1a4",
+    "long_name": "MacWinBase",
+    "short_name": "Mac5",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!fd2dc4a4",
+    "long_name": "static node denvermesh.org",
+    "short_name": "void",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!7a6047a4",
+    "long_name": "JayHome",
+    "short_name": "Jay",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!07088d80",
+    "long_name": "Meshtastic 8d80",
+    "short_name": "8d80",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.6740992,
+    "altitude": 1988.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!664b2aea",
+    "long_name": "Meshtastic 2aea",
+    "short_name": "2aea",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 1995.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!95aef342",
+    "long_name": "Arcadia_Mobile",
+    "short_name": "0462",
+    "role": 8,
+    "latitude": 38.928384,
+    "longitude": -104.7789568,
+    "altitude": 2048.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!f6621a54",
+    "long_name": "Satsang MQTT Gateway",
+    "short_name": "SMQT",
+    "role": 12,
+    "latitude": 39.8688,
+    "longitude": -104.8347,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!2b622775",
+    "long_name": "domMesh 2775",
+    "short_name": "dom2",
+    "role": 8,
+    "latitude": 39.8721024,
+    "longitude": -104.9362432,
+    "altitude": 1593.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!3e33d302",
+    "long_name": "Mao Haus",
+    "short_name": "🐈",
+    "role": 0,
+    "latitude": 39.6623872,
+    "longitude": -105.1459584,
+    "altitude": 1717.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!fda74bb5",
+    "long_name": "centi",
+    "short_name": "c",
+    "role": 0,
+    "latitude": 40.4095,
+    "longitude": -104.6348,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_SOLAR_NODE"
+  },
+  {
+    "id": "!17ca198b",
+    "long_name": "BGB Fixed",
+    "short_name": "BGB2",
+    "role": 8,
+    "latitude": 39.5575296,
+    "longitude": -104.8838144,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a2e1bce8",
+    "long_name": "PRA Experiment",
+    "short_name": "pra1",
+    "role": 11,
+    "latitude": 39.5674,
+    "longitude": -104.815,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "STATION_G2"
+  },
+  {
+    "id": "!2c9ba98f",
+    "long_name": "Hurricane Echo 1",
+    "short_name": "HE1",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 1993.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!63cde9a9",
+    "long_name": "Meshtastic e9a9",
+    "short_name": "e9a9",
+    "role": 0,
+    "latitude": 39.6361728,
+    "longitude": -104.6478848,
+    "altitude": 1762.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!fd944fa0",
+    "long_name": "DoubleCSolar1",
+    "short_name": "DCS1",
+    "role": 0,
+    "latitude": 39.8197,
+    "longitude": -105.0935,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!9fb88b40",
+    "long_name": "Ares_DiamondMW1",
+    "short_name": "AMW1",
+    "role": 0,
+    "latitude": 39.5575296,
+    "longitude": -105.0411008,
+    "altitude": 1657.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b96817de",
+    "long_name": "bds_home",
+    "short_name": "🦦",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!0220c978",
+    "long_name": "Lightfighter01",
+    "short_name": "mrw1",
+    "role": 12,
+    "latitude": 39.8197,
+    "longitude": -104.7265,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_MESH_NODE_T114"
+  },
+  {
+    "id": "!72a0f3eb",
+    "long_name": "Meshtastic f3eb",
+    "short_name": "TRAK",
+    "role": 0,
+    "latitude": 39.1381,
+    "longitude": -104.779,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_WIO_TRACKER_L1"
+  },
+  {
+    "id": "!433e5b3c",
+    "long_name": "LnO Base Station",
+    "short_name": "LOBS",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!ec8931b4",
+    "long_name": "mert_31b4",
+    "short_name": "31b4",
+    "role": 8,
+    "latitude": 39.5575296,
+    "longitude": -105.1459584,
+    "altitude": 1734.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!e6a9f5a4",
+    "long_name": "Moon Zero Two Tracker",
+    "short_name": "MZ2T",
+    "role": 8,
+    "latitude": 38.8759552,
+    "longitude": -104.8313856,
+    "altitude": 1873.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a2ebd974",
+    "long_name": "Bear Creek G2 test",
+    "short_name": "BCGt",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a8e76215",
+    "long_name": "TheOmegaKira-Base",
+    "short_name": "TKOB",
+    "role": 12,
+    "latitude": 38.8759552,
+    "longitude": -104.6740992,
+    "altitude": 1956.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4ed9667a",
+    "long_name": "Terry Bison Ranch Repeater",
+    "short_name": "TBRR",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b7350482",
+    "long_name": "Cherry Creek Tower2",
+    "short_name": "cct",
+    "role": 11,
+    "latitude": 39.66143,
+    "longitude": -104.860328,
+    "altitude": 1752.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!49b6893c",
+    "long_name": "SpringGulchBase",
+    "short_name": "SGBS",
+    "role": 12,
+    "latitude": 39.5309,
+    "longitude": -105.0201,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!2cfc29df",
+    "long_name": "BR01 Cyberman (Base Station)",
+    "short_name": "BR01",
+    "role": 0,
+    "latitude": 39.9245,
+    "longitude": -105.0411,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!9e9ca470",
+    "long_name": "Meshtastic a470",
+    "short_name": "a470",
+    "role": 0,
+    "latitude": 38.8235,
+    "longitude": -104.7265,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!e0abc6c6",
+    "long_name": "Meshtastic c6c6",
+    "short_name": "c6c6",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4b9803d5",
+    "long_name": "craftsman3",
+    "short_name": "cra3",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!6c045a9d",
+    "long_name": "1812224669",
+    "short_name": "5a9d",
+    "role": -1,
+    "latitude": 39.9245,
+    "longitude": -104.9887,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!9e71af32",
+    "long_name": "Meshtastic QT78",
+    "short_name": "QT78",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!8b69411c",
+    "long_name": "roof 232",
+    "short_name": "R232",
+    "role": 0,
+    "latitude": 38.8235264,
+    "longitude": -104.726528,
+    "altitude": 1845.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!9253a2e0",
+    "long_name": "Sabzavote",
+    "short_name": "Sabz",
+    "role": 0,
+    "latitude": 39.8196736,
+    "longitude": -105.0411008,
+    "altitude": 1754.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!433c3ab8",
+    "long_name": "Black Forest",
+    "short_name": "Lee",
+    "role": 0,
+    "latitude": 38.998,
+    "longitude": -104.6419,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!dce19e6e",
+    "long_name": "Meshtastic 9E6E",
+    "short_name": "9E6E",
+    "role": 8,
+    "latitude": 38.8235264,
+    "longitude": -104.8313856,
+    "altitude": 1825.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!54e111e2",
+    "long_name": "Meshtastic 11e2",
+    "short_name": "11e2",
+    "role": 8,
+    "latitude": 39.6623872,
+    "longitude": -105.0935296,
+    "altitude": 1690.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1b9f1d12",
+    "long_name": "AltComs Solar Node",
+    "short_name": "ALC0",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4355fa3c",
+    "long_name": "Meshtastic fa3c",
+    "short_name": "fa3c",
+    "role": 0,
+    "latitude": 40.1342464,
+    "longitude": -104.9362432,
+    "altitude": 1520.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!16821538",
+    "long_name": "RacoonKing 1W",
+    "short_name": "RAKN",
+    "role": 12,
+    "latitude": 40.501248,
+    "longitude": -104.8838144,
+    "altitude": 0.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!09773ab3",
+    "long_name": "ATLAVOX ",
+    "short_name": "ATLA",
+    "role": 12,
+    "latitude": 38.9169152,
+    "longitude": -104.7805952,
+    "altitude": 1988.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!16cd801c",
+    "long_name": "Prestastic",
+    "short_name": "📡",
+    "role": 0,
+    "latitude": 38.2468096,
+    "longitude": -104.5168128,
+    "altitude": 4723.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!33691818",
+    "long_name": "N0AD 1818",
+    "short_name": "1818",
+    "role": 0,
+    "latitude": 39.5575296,
+    "longitude": -104.8838144,
+    "altitude": 1784.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!69844e58",
+    "long_name": "Briargate 2 - v4",
+    "short_name": "BGT2",
+    "role": 0,
+    "latitude": 38.9808,
+    "longitude": -104.779,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!325715d0",
+    "long_name": "Meshtastic 15d0",
+    "short_name": "15d0",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!db2b279c",
+    "long_name": "Wireless Channel Node",
+    "short_name": "WiCh",
+    "role": 8,
+    "latitude": 38.8759552,
+    "longitude": -104.8313856,
+    "altitude": 1953.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!75d00cd0",
+    "long_name": "Meshtastic 0cd0",
+    "short_name": "0cd0",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a35a5a38",
+    "long_name": "K5NWZ.com APF1",
+    "short_name": "APF1",
+    "role": 12,
+    "latitude": 40.417,
+    "longitude": -105.062,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!102d5660",
+    "long_name": "MacBird",
+    "short_name": "Mac8",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!547da4b1",
+    "long_name": "MTDGO-JG",
+    "short_name": "MTJG",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d5f10f73",
+    "long_name": "Meshtastic 0F73",
+    "short_name": "0F73",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!f66af668",
+    "long_name": "Meshtastic f668",
+    "short_name": "f668",
+    "role": 8,
+    "latitude": 38.928384,
+    "longitude": -104.6740992,
+    "altitude": 2067.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a93c9714",
+    "long_name": "Palmer Park South roof",
+    "short_name": "🦅",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.7789568,
+    "altitude": 1921.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!c1526452",
+    "long_name": "Meshtastic 6452",
+    "short_name": "6452",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!5f26db71",
+    "long_name": "drpjw-3",
+    "short_name": "db71",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a6960afc",
+    "long_name": "TheOmegaKira-01M",
+    "short_name": "TOK1",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.6740992,
+    "altitude": 1940.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!2245933f",
+    "long_name": "Air Tactical Awareness K",
+    "short_name": "ATAK",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "LILYGO_TBEAM_S3_CORE"
+  },
+  {
+    "id": "!ef9fed73",
+    "long_name": "K5NWZ.com HA",
+    "short_name": "NWZ1",
+    "role": 12,
+    "latitude": 40.417,
+    "longitude": -105.062,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!c05b995d",
+    "long_name": "GECC0 T114",
+    "short_name": "T114",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!168bb30e",
+    "long_name": "Sole's Solar b30e",
+    "short_name": "b30e",
+    "role": 8,
+    "latitude": 39.714816,
+    "longitude": -105.0935296,
+    "altitude": 1688.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d676b533",
+    "long_name": "Meshtastic b533",
+    "short_name": "b533",
+    "role": 8,
+    "latitude": 39.6099584,
+    "longitude": -105.1459584,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1151c62c",
+    "long_name": "Meshtastic c62c",
+    "short_name": "c62c",
+    "role": 8,
+    "latitude": 39.5575296,
+    "longitude": -104.7789568,
+    "altitude": 1743.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!58686137",
+    "long_name": "Meshtastic 5f94",
+    "short_name": "5f94",
+    "role": 8,
+    "latitude": 38.8497408,
+    "longitude": -104.8051712,
+    "altitude": 1949.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!efe7912b",
+    "long_name": "RJF 912b",
+    "short_name": "912b",
+    "role": 0,
+    "latitude": 39.5575,
+    "longitude": -104.779,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!be1f4697",
+    "long_name": "Bottle_https://coloradomesh.org",
+    "short_name": "Botl",
+    "role": 8,
+    "latitude": 39.8196736,
+    "longitude": -105.1459584,
+    "altitude": 1682.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!43b7c3a8",
+    "long_name": "DR",
+    "short_name": "🦀",
+    "role": 0,
+    "latitude": 39.5051,
+    "longitude": -104.7265,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!2a3631ec",
+    "long_name": "The Monster Mesh denvermesh.org",
+    "short_name": "Kn3",
+    "role": 0,
+    "latitude": 40.1736,
+    "longitude": -105.1066,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!ab27fa89",
+    "long_name": "Raven (attic)",
+    "short_name": "Rave",
+    "role": 12,
+    "latitude": 40.5012,
+    "longitude": -104.8838,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!9eecb6d0",
+    "long_name": "Mars Home b6d0",
+    "short_name": "MHME",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!e9d869b1",
+    "long_name": "Fairfax Base",
+    "short_name": "FAIR",
+    "role": 8,
+    "latitude": 38.9484544,
+    "longitude": -104.740864,
+    "altitude": 2084.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!02edae7c",
+    "long_name": "rez.kiwi/bravo",
+    "short_name": "rezB",
+    "role": 0,
+    "latitude": 39.61,
+    "longitude": -104.7265,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!eeec22fc",
+    "long_name": "Fast900Trepeater",
+    "short_name": "F9Tr",
+    "role": 0,
+    "latitude": 39.6099584,
+    "longitude": -105.1459584,
+    "altitude": 1736.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!870a614f",
+    "long_name": "KODHY",
+    "short_name": "614f",
+    "role": 8,
+    "latitude": 38.9808128,
+    "longitude": -104.5692416,
+    "altitude": 2182.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!528f5d2a",
+    "long_name": "Meshtastic 5d2a",
+    "short_name": "5d2a",
+    "role": 8,
+    "latitude": 38.404096,
+    "longitude": -104.6740992,
+    "altitude": 1531.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a1cc2c7c",
+    "long_name": "craftsmanMOB2",
+    "short_name": "crM2",
+    "role": 0,
+    "latitude": 39.8979072,
+    "longitude": -104.97024,
+    "altitude": 1612.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!088c2cdc",
+    "long_name": "Clinton Cigar Lounge",
+    "short_name": "DVN1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!9ea03d5c",
+    "long_name": "Pumpkin Office",
+    "short_name": "PUMO",
+    "role": 1,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d1a7eb0d",
+    "long_name": "Roam",
+    "short_name": "ROAM",
+    "role": 5,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a69638a4",
+    "long_name": "Meshtastic 38a4",
+    "short_name": "38a4",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!68093609",
+    "long_name": "Tosche Station",
+    "short_name": "Tshe",
+    "role": 12,
+    "latitude": 39.9245312,
+    "longitude": -105.0411008,
+    "altitude": 1624.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!12576bd3",
+    "long_name": "W0SUN Solar Node",
+    "short_name": "🌞",
+    "role": 8,
+    "latitude": 39.5575296,
+    "longitude": -104.8838144,
+    "altitude": 1760.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!433adb28",
+    "long_name": "3760Inspiration",
+    "short_name": "3760",
+    "role": 0,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 2041.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a2ea1980",
+    "long_name": "Meshtastic 1980",
+    "short_name": "1980",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "STATION_G2"
+  },
+  {
+    "id": "!39dcb053",
+    "long_name": " bee ",
+    "short_name": "🐝",
+    "role": 8,
+    "latitude": 39.9245312,
+    "longitude": -104.988672,
+    "altitude": 1680.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!6a05d636",
+    "long_name": "Meshtastic d636",
+    "short_name": "d636",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b511c5e8",
+    "long_name": "Meshtastic c5e8",
+    "short_name": "c5e8",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!f3f3f6b5",
+    "long_name": "Maydayray-https:/denvermesh.org",
+    "short_name": "👾",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!aca37236",
+    "long_name": "Wads Eye",
+    "short_name": "👁",
+    "role": 8,
+    "latitude": 39.8721024,
+    "longitude": -105.0935296,
+    "altitude": 1660.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!0406413c",
+    "long_name": "Marthinwurer Walkie",
+    "short_name": "MthW",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!db291ffc",
+    "long_name": "Montana Man Base",
+    "short_name": "MMB",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!8fbe3469",
+    "long_name": "Meshtastic 3469",
+    "short_name": "3469",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!58ab3dee",
+    "long_name": "DrakWis ",
+    "short_name": "DRAK",
+    "role": 8,
+    "latitude": 40.1866752,
+    "longitude": -104.9362432,
+    "altitude": 1485.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!87b4368b",
+    "long_name": "Nicki Manaj",
+    "short_name": "🐮",
+    "role": 8,
+    "latitude": 39.8481066,
+    "longitude": -105.058195,
+    "altitude": 1654.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!dde771d5",
+    "long_name": "TOR-Card",
+    "short_name": "TORC",
+    "role": 1,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!919cd40c",
+    "long_name": "Ace Tomato Company",
+    "short_name": "ATC",
+    "role": 2,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK6421"
+  },
+  {
+    "id": "!43b59808",
+    "long_name": "Meshtastic 9808",
+    "short_name": "9808",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!49b77718",
+    "long_name": "BrightTempo9-RPT",
+    "short_name": "BtT9",
+    "role": 0,
+    "latitude": 40.1342,
+    "longitude": -104.8838,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!8386a682",
+    "long_name": "Meshtastic A682",
+    "short_name": "A682",
+    "role": 8,
+    "latitude": 39.6099584,
+    "longitude": -105.0935296,
+    "altitude": 1725.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a5e0fb55",
+    "long_name": "MAGtastic",
+    "short_name": "MAG1",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!785169f0",
+    "long_name": "Meshtastic 69f0",
+    "short_name": "69f0",
+    "role": 8,
+    "latitude": 38.7186688,
+    "longitude": -104.726528,
+    "altitude": 1720.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!423bfa83",
+    "long_name": "Meshtastic fa83",
+    "short_name": "ESM3",
+    "role": 0,
+    "latitude": 38.862848,
+    "longitude": -104.8182784,
+    "altitude": 1843.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!ebb1d677",
+    "long_name": "CW D677",
+    "short_name": "CW77",
+    "role": 0,
+    "latitude": 39.7672,
+    "longitude": -105.146,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "PORTDUINO"
+  },
+  {
+    "id": "!7785cb90",
+    "long_name": "HomeTastic",
+    "short_name": "HMRK",
+    "role": 7,
+    "latitude": 39.6623872,
+    "longitude": -104.8313856,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a0b62103",
+    "long_name": "GyrocopterSolar ",
+    "short_name": "GyrS",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!433e1ec4",
+    "long_name": "Mobile Taco",
+    "short_name": "MTAC",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!6c9800a4",
+    "long_name": "Meshtastic 00a4",
+    "short_name": "00a4",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!04f49550",
+    "long_name": "Mestastic 9550",
+    "short_name": "9550",
+    "role": 12,
+    "latitude": 39.714816,
+    "longitude": -104.9362432,
+    "altitude": 1646.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da622b00",
+    "long_name": "KA0GBG",
+    "short_name": "K0GB",
+    "role": 0,
+    "latitude": 39.6775173,
+    "longitude": -105.1188218,
+    "altitude": 1728.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!326ecc6f",
+    "long_name": "Meshtastic cc6f",
+    "short_name": "cc6f",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!433aebdc",
+    "long_name": "Meshtastic ebdc",
+    "short_name": "GRR1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!40132673",
+    "long_name": "John - KA8TNA",
+    "short_name": "🐧",
+    "role": 0,
+    "latitude": 40.0818,
+    "longitude": -105.0411,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "NRF52_UNKNOWN"
+  },
+  {
+    "id": "!1814290f",
+    "long_name": "OmegaMW2",
+    "short_name": "OMW2",
+    "role": 0,
+    "latitude": 39.6588173,
+    "longitude": -105.0933616,
+    "altitude": 1676.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!e1092449",
+    "long_name": "Hot Soup",
+    "short_name": "Soup",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!880bac60",
+    "long_name": "Meshtastic AC60",
+    "short_name": "AC60",
+    "role": 8,
+    "latitude": 38.928384,
+    "longitude": -104.6740992,
+    "altitude": 2134.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!fbd325cf",
+    "long_name": "m25n",
+    "short_name": "m25n",
+    "role": 0,
+    "latitude": 39.8983,
+    "longitude": -105.1197,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "T_ECHO"
+  },
+  {
+    "id": "!a94f8844",
+    "long_name": "Base RT",
+    "short_name": "8844",
+    "role": 2,
+    "latitude": 38.8759552,
+    "longitude": -104.7789568,
+    "altitude": 1959.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1c17d9bd",
+    "long_name": "Meshtastic b884",
+    "short_name": "b884",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a5c19f91",
+    "long_name": "K5NWZ.com T001",
+    "short_name": "T001",
+    "role": 5,
+    "latitude": 40.417,
+    "longitude": -105.062,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "T_ECHO"
+  },
+  {
+    "id": "!52b72220",
+    "long_name": "Meshtastic 2220",
+    "short_name": "2220",
+    "role": 8,
+    "latitude": 39.1380992,
+    "longitude": -104.8838144,
+    "altitude": 2220.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!093c099b",
+    "long_name": "Fierro_Home",
+    "short_name": "FiHm",
     "role": 0,
     "latitude": null,
     "longitude": null,
@@ -3410,53 +5841,207 @@
     "hardware_model": null
   },
   {
-    "id": "!ebb1d677",
-    "long_name": "CW D677",
-    "short_name": "CW77",
-    "role": 0,
-    "latitude": 39.7672,
-    "longitude": -105.146,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "PORTDUINO"
-  },
-  {
-    "id": "!da622b00",
-    "long_name": "KA0GBG",
-    "short_name": "K0GB",
-    "role": 0,
-    "latitude": 39.6775173,
-    "longitude": -105.1188218,
-    "altitude": 1728.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!16cd801c",
-    "long_name": "Prestastic",
-    "short_name": "📡",
-    "role": 0,
-    "latitude": 38.2468096,
-    "longitude": -104.5168128,
-    "altitude": 4723.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0d936ec1",
-    "long_name": "Meshtastic 6ec1",
-    "short_name": "6ec1",
+    "id": "!690dc4bc",
+    "long_name": "Nettle (coloradomesh.org)",
+    "short_name": "ntle",
     "role": 1,
-    "latitude": 39.0332416,
-    "longitude": -104.8313856,
-    "altitude": 2144.0,
+    "latitude": 40.4488192,
+    "longitude": -105.0935296,
+    "altitude": 1563.0,
     "precision": null,
     "hardware_model": null
   },
   {
-    "id": "!433adec0",
-    "long_name": "Meshtastic dec0",
-    "short_name": "dec0",
+    "id": "!c820947c",
+    "long_name": "Governor Solar",
+    "short_name": "GovS",
+    "role": 8,
+    "latitude": 39.714816,
+    "longitude": -105.1459584,
+    "altitude": 1714.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1bbec1b8",
+    "long_name": "GS_Mesh_BASE 00gs",
+    "short_name": "00gs",
+    "role": 12,
+    "latitude": 38.758,
+    "longitude": -104.8445,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!ad04d17c",
+    "long_name": "4 Winds Base",
+    "short_name": "4WB",
+    "role": 12,
+    "latitude": 38.8759552,
+    "longitude": -104.726528,
+    "altitude": 1988.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!0400d39c",
+    "long_name": "BroncosCountry",
+    "short_name": "d39c",
+    "role": 0,
+    "latitude": 39.61,
+    "longitude": -104.7265,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!1da2bf5e",
+    "long_name": "Pumpkin",
+    "short_name": "PUMP",
+    "role": 11,
+    "latitude": 38.928384,
+    "longitude": -104.726528,
+    "altitude": 2125.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d13727e9",
+    "long_name": "Julian Portable",
+    "short_name": "JPtb",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!62c06f23",
+    "long_name": "WnQ Temp",
+    "short_name": "WNQT",
+    "role": 1,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4e20ca18",
+    "long_name": "CPCR",
+    "short_name": "CPCR",
+    "role": 12,
+    "latitude": 38.7710976,
+    "longitude": -104.8838144,
+    "altitude": 2860.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!9e9d174c",
+    "long_name": "Meshtastic 174c",
+    "short_name": "174c",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!092d6a7b",
+    "long_name": "Mudd Slide ",
+    "short_name": "🚽",
+    "role": 2,
+    "latitude": 40.2915328,
+    "longitude": -105.3032448,
+    "altitude": 1680.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!2f4aed8a",
+    "long_name": "Upset Elk Solar 01",
+    "short_name": "UES1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!8fc4228c",
+    "long_name": "l@k86",
+    "short_name": "l@k",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!e3c7a7fa",
+    "long_name": "Styxking 1 watt",
+    "short_name": "D12B",
+    "role": 12,
+    "latitude": 40.4095,
+    "longitude": -105.0542,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK3401"
+  },
+  {
+    "id": "!d7562287",
+    "long_name": "Bacony Base",
+    "short_name": "BACN",
+    "role": 12,
+    "latitude": 39.8721024,
+    "longitude": -104.988672,
+    "altitude": 1604.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!432fb6d4",
+    "long_name": "drpjw2",
+    "short_name": "pjw2",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!433d7ddc",
+    "long_name": "Meshtastic 7ddc",
+    "short_name": "7ddc",
+    "role": 0,
+    "latitude": 39.5575296,
+    "longitude": -104.8838144,
+    "altitude": 1717.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!043b376c",
+    "long_name": "0Ld&Po0rAF",
+    "short_name": "OLD3",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!71dc2053",
+    "long_name": "Hilltop Station 001",
+    "short_name": "HS01",
     "role": 8,
     "latitude": null,
     "longitude": null,
@@ -3465,9 +6050,86 @@
     "hardware_model": null
   },
   {
-    "id": "!33665480",
-    "long_name": "HANK: Go Team Venture ✌️!",
-    "short_name": "HANK",
+    "id": "!3f6fb170",
+    "long_name": "watersnake",
+    "short_name": "wrsk",
+    "role": 0,
+    "latitude": 39.6624,
+    "longitude": -104.8314,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "M5STACK_CARDPUTER_ADV"
+  },
+  {
+    "id": "!26e31bce",
+    "long_name": "Epsilon_Base6 ",
+    "short_name": "EP_6",
+    "role": 12,
+    "latitude": 39.6587921,
+    "longitude": -105.0933641,
+    "altitude": 1643.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a35a7378",
+    "long_name": "K5NWZ.com APM1",
+    "short_name": "APM1",
+    "role": 12,
+    "latitude": 40.417,
+    "longitude": -105.062,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!075b6464",
+    "long_name": "Solstice",
+    "short_name": "Sol",
+    "role": 8,
+    "latitude": 39.5575296,
+    "longitude": -105.1459584,
+    "altitude": 1845.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!811d837f",
+    "long_name": "TR Base 2",
+    "short_name": "TRB2",
+    "role": 1,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!3d0c9f3e",
+    "long_name": "Meshenger Solar Base",
+    "short_name": "☀",
+    "role": 0,
+    "latitude": 38.2271488,
+    "longitude": -104.5364736,
+    "altitude": 1440.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da63ea24",
+    "long_name": "Meshtastic ea24",
+    "short_name": "ea24",
+    "role": 8,
+    "latitude": 38.9808128,
+    "longitude": -104.5692416,
+    "altitude": 2174.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!719a2087",
+    "long_name": "G Mobile",
+    "short_name": "GMBL",
     "role": 8,
     "latitude": null,
     "longitude": null,
@@ -3476,24 +6138,662 @@
     "hardware_model": null
   },
   {
-    "id": "!1fafdb49",
-    "long_name": "Zmobile277",
-    "short_name": "ZMob",
+    "id": "!3819c11b",
+    "long_name": "JP Solar Wis",
+    "short_name": "JPSW",
     "role": 8,
-    "latitude": 38.83008,
-    "longitude": -104.8117248,
-    "altitude": 1837.0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
     "precision": null,
     "hardware_model": null
   },
   {
-    "id": "!aca37236",
-    "long_name": "Wads Eye",
-    "short_name": "👁",
+    "id": "!2c9bd999",
+    "long_name": "SteHome",
+    "short_name": "SH27",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!10b6aba6",
+    "long_name": "MoorePower aba6",
+    "short_name": "MPa6",
+    "role": 0,
+    "latitude": 39.6099584,
+    "longitude": -104.6740992,
+    "altitude": 1856.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4355f9d0",
+    "long_name": "MudFlap",
+    "short_name": "MdFl",
+    "role": 0,
+    "latitude": 38.50035,
+    "longitude": -105.10016,
+    "altitude": 1857.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!2b16bd53",
+    "long_name": "Kite",
+    "short_name": "KITE",
+    "role": 5,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!dcc0e447",
+    "long_name": "W1DDR - Southmoor Park",
+    "short_name": "DDR",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!113cb174",
+    "long_name": "PikeNFbase",
+    "short_name": "pike",
+    "role": 12,
+    "latitude": 39.0595,
+    "longitude": -104.91,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!16ced38c",
+    "long_name": "RRStationG2c-CavFilter",
+    "short_name": "RG2c",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!deb613a6",
+    "long_name": "Westfield_base",
+    "short_name": "WFBS",
+    "role": 12,
+    "latitude": 40.5291008,
+    "longitude": -105.1017216,
+    "altitude": 1542.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a2e9fdc0",
+    "long_name": "Kitchen",
+    "short_name": "KTCH",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!54946d87",
+    "long_name": "w0wla-solar2",
+    "short_name": "w0w3",
+    "role": 8,
+    "latitude": 38.2468096,
+    "longitude": -104.6740992,
+    "altitude": 1505.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!7dea2f9f",
+    "long_name": "BeaconofHope ",
+    "short_name": "BeHo",
     "role": 8,
     "latitude": 39.8721024,
+    "longitude": -105.1459584,
+    "altitude": 1739.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d624ee84",
+    "long_name": "Meshtastic ee84",
+    "short_name": "MARK",
+    "role": 8,
+    "latitude": 39.12396,
+    "longitude": -104.75968,
+    "altitude": 2231.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!28a4fb2d",
+    "long_name": "MoorePower fb2d",
+    "short_name": "MP2d",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
+    "id": "!94be3c64",
+    "long_name": "AE0GQ-2",
+    "short_name": "AEG2",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!02ed5bac",
+    "long_name": "RealNumbers5bac",
+    "short_name": "RLNM",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!daa8a37e",
+    "long_name": "RandMK Home",
+    "short_name": "RMKH",
+    "role": 12,
+    "latitude": 40.1342,
+    "longitude": -104.9362,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_SOLAR_NODE"
+  },
+  {
+    "id": "!2727b18a",
+    "long_name": "MoorePower b18a",
+    "short_name": "b18a",
+    "role": 1,
+    "latitude": 39.6066816,
+    "longitude": -104.6904832,
+    "altitude": 1855.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a2e9d2d4",
+    "long_name": "Roadie-Station",
+    "short_name": "BBS1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!981de498",
+    "long_name": "Denver Base Mac",
+    "short_name": "🏠",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!435baa74",
+    "long_name": "Meshtastic aa74",
+    "short_name": "aa74",
+    "role": 0,
+    "latitude": 39.5575296,
     "longitude": -105.0935296,
-    "altitude": 1660.0,
+    "altitude": 1693.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da63e3fc",
+    "long_name": "Meshtastic E3FC",
+    "short_name": "E3FC",
+    "role": 8,
+    "latitude": 38.9808128,
+    "longitude": -104.6216704,
+    "altitude": 2176.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!7571219d",
+    "long_name": "Meshtastic 219d",
+    "short_name": "219D",
+    "role": 8,
+    "latitude": 39.5575296,
+    "longitude": -104.7789568,
+    "altitude": 1746.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a1d3ddb0",
+    "long_name": "Meshtastic ddb0",
+    "short_name": "ddb0",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!2e524e77",
+    "long_name": "GoldenBiker72",
+    "short_name": "GB72",
+    "role": 8,
+    "latitude": 39.7672448,
+    "longitude": -105.1983872,
+    "altitude": 1770.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!da5772f0",
+    "long_name": "SubMonkey 72f0",
+    "short_name": "72f0",
+    "role": 12,
+    "latitude": 39.5575296,
+    "longitude": -104.7789568,
+    "altitude": 1748.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!32912176",
+    "long_name": "JEC Car Node",
+    "short_name": "JECC",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!47063eae",
+    "long_name": "Moon Zero Two West",
+    "short_name": "MZ2W",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!43b78cfc",
+    "long_name": "Rainbow Goldfish",
+    "short_name": "RG",
+    "role": 12,
+    "latitude": 39.5051008,
+    "longitude": -104.9362432,
+    "altitude": 1835.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!ea3123b6",
+    "long_name": "Afterlife Actual",
+    "short_name": "A6",
+    "role": 7,
+    "latitude": 38.7186688,
+    "longitude": -104.726528,
+    "altitude": 0.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!69851c00",
+    "long_name": "erie_gooding_common_node",
+    "short_name": "GOOD",
+    "role": 0,
+    "latitude": 40.0294,
+    "longitude": -105.0411,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
+  },
+  {
+    "id": "!53fa24c2",
+    "long_name": "Mack",
+    "short_name": "Mack",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!a3e11cf9",
+    "long_name": "Marthinwurer Solar coloradomesh.org",
+    "short_name": "MrtS",
+    "role": 11,
+    "latitude": 39.61,
+    "longitude": -104.9362,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "SEEED_SOLAR_NODE"
+  },
+  {
+    "id": "!27e6282c",
+    "long_name": "Solar 282c",
+    "short_name": "282c",
+    "role": 12,
+    "latitude": 39.5444224,
+    "longitude": -105.0804224,
+    "altitude": 1753.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!acaaaec4",
+    "long_name": "NLO",
+    "short_name": "NLO",
+    "role": 0,
+    "latitude": 40.1539,
+    "longitude": -105.0739,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V3"
+  },
+  {
+    "id": "!a02b340d",
+    "long_name": "ConwaysGlider Base",
+    "short_name": "🏠",
+    "role": 12,
+    "latitude": 39.714816,
+    "longitude": -105.1459584,
+    "altitude": 1780.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!62503a96",
+    "long_name": "TR Base 1",
+    "short_name": "TRB1",
+    "role": 1,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!7ed3eae4",
+    "long_name": "Meshtastic eae4",
+    "short_name": "eae4",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b15df874",
+    "long_name": "Meshtastic f874",
+    "short_name": "f874",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!9253a2c8",
+    "long_name": "JanRan",
+    "short_name": "JaRa",
+    "role": 8,
+    "latitude": 39.6099584,
+    "longitude": -104.988672,
+    "altitude": 1675.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!7c5ad810",
+    "long_name": "Tactical Satellite 🎖️",
+    "short_name": "TSXO",
+    "role": 7,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_WIRELESS_PAPER"
+  },
+  {
+    "id": "!1ba58224",
+    "long_name": "GRAY_8224",
+    "short_name": "GR24",
+    "role": 8,
+    "latitude": 39.8688256,
+    "longitude": -104.8346624,
+    "altitude": 1576.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!877e01ac",
+    "long_name": "Meshtastic 01AC",
+    "short_name": "01AC",
+    "role": 8,
+    "latitude": 38.9873664,
+    "longitude": -104.8117248,
+    "altitude": 1979.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!c27afd21",
+    "long_name": "W1AMS-3",
+    "short_name": "AMS3",
+    "role": 8,
+    "latitude": 39.714816,
+    "longitude": -105.1983872,
+    "altitude": 1836.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!462f6c7a",
+    "long_name": "PIPPS Mobile",
+    "short_name": "PIP0",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!0e99b5a2",
+    "long_name": "Meshtastic B5A2",
+    "short_name": "B5A2",
+    "role": 8,
+    "latitude": 39.7213696,
+    "longitude": -104.955904,
+    "altitude": 1675.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!6342cb22",
+    "long_name": "RamblinPancreas_KQ4CEA_01",
+    "short_name": "RP01",
+    "role": 8,
+    "latitude": 40.4488192,
+    "longitude": -105.0935296,
+    "altitude": 1533.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!666c8a55",
+    "long_name": "Trash Panda",
+    "short_name": "🦝",
+    "role": 8,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!72fc24d8",
+    "long_name": "Popsicle",
+    "short_name": "Pop",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!d45aa2b0",
+    "long_name": "Meshtastic a2b0",
+    "short_name": "a2b0",
+    "role": 8,
+    "latitude": 39.5051008,
+    "longitude": -104.7789568,
+    "altitude": 1794.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!780a9d50",
+    "long_name": "9d50 Base",
+    "short_name": "9d50",
+    "role": 12,
+    "latitude": 39.714816,
+    "longitude": -105.1459584,
+    "altitude": 1693.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!5f8d9b40",
+    "long_name": "KNAXMoodswing",
+    "short_name": "KNAX",
+    "role": 12,
+    "latitude": 39.7840384,
+    "longitude": -104.9440256,
+    "altitude": 1593.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!9e9ed918",
+    "long_name": "Echo Charlie Kilo Two ",
+    "short_name": "ECK2",
+    "role": 8,
+    "latitude": 38.2468096,
+    "longitude": -104.6216704,
+    "altitude": 1450.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!1308bfa7",
+    "long_name": "C35C0WB01",
+    "short_name": "C3W1",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!9fb73f6c",
+    "long_name": "LocoPavoBase",
+    "short_name": "🦃",
+    "role": 12,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!4829c50f",
+    "long_name": "TED Base",
+    "short_name": "M6",
+    "role": 12,
+    "latitude": 39.714816,
+    "longitude": -105.1983872,
+    "altitude": 1884.0,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!b978f2f6",
+    "long_name": "LIBRARY",
+    "short_name": "LIBR",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!f71e982c",
+    "long_name": "DeMeche Node",
+    "short_name": "DmN",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!db106ebf",
+    "long_name": "Meshtastic 6ebf",
+    "short_name": "6ebf",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": null
+  },
+  {
+    "id": "!0eb74c35",
+    "long_name": "baphomet",
+    "short_name": "baph",
+    "role": 8,
+    "latitude": 38.8235264,
+    "longitude": -104.8313856,
+    "altitude": 1896.0,
     "precision": null,
     "hardware_model": null
   },
@@ -3502,50 +6802,6 @@
     "long_name": "Meshtastic 1164",
     "short_name": "1164",
     "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!43b70c54",
-    "long_name": "Meshtastic 0C54",
-    "short_name": "0C54",
-    "role": 8,
-    "latitude": 39.0332416,
-    "longitude": -104.8313856,
-    "altitude": 2193.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!63d9c2f9",
-    "long_name": "Rocky solar",
-    "short_name": "RKsr",
-    "role": 8,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 1971.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!50f64fa0",
-    "long_name": "Gamora Base",
-    "short_name": "GB",
-    "role": 12,
-    "latitude": 38.6793472,
-    "longitude": -104.6872064,
-    "altitude": 1724.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!6a05d636",
-    "long_name": "Meshtastic d636",
-    "short_name": "d636",
-    "role": 8,
     "latitude": null,
     "longitude": null,
     "altitude": null,
@@ -3564,116 +6820,6 @@
     "hardware_model": null
   },
   {
-    "id": "!2b16bd53",
-    "long_name": "Kite",
-    "short_name": "KITE",
-    "role": 5,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a57a7d22",
-    "long_name": "OCC Solar",
-    "short_name": "OCCS",
-    "role": 12,
-    "latitude": 38.8235264,
-    "longitude": -104.8313856,
-    "altitude": 0.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!02edae7c",
-    "long_name": "rez.kiwi/bravo",
-    "short_name": "rezB",
-    "role": 0,
-    "latitude": 39.61,
-    "longitude": -104.7265,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!1e75b5c3",
-    "long_name": "Cedar",
-    "short_name": "CEDR",
-    "role": 12,
-    "latitude": 38.7334144,
-    "longitude": -104.7937024,
-    "altitude": 1791.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a35a5a38",
-    "long_name": "K5NWZ.com APF1",
-    "short_name": "APF1",
-    "role": 12,
-    "latitude": 40.417,
-    "longitude": -105.062,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!bcbc3af4",
-    "long_name": "Meshtastic 3af4",
-    "short_name": "3af4",
-    "role": 0,
-    "latitude": 38.928384,
-    "longitude": -104.726528,
-    "altitude": 2089.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2a3631ec",
-    "long_name": "The Monster Mesh denvermesh.org",
-    "short_name": "Kn3",
-    "role": 0,
-    "latitude": 40.1736,
-    "longitude": -105.1066,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
-    "id": "!432fb6d4",
-    "long_name": "drpjw2",
-    "short_name": "pjw2",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!d13727e9",
-    "long_name": "Julian Portable",
-    "short_name": "JPtb",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!02ed5e44",
-    "long_name": "RealNumbers5e44",
-    "short_name": "RLNM",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!435acd80",
     "long_name": "Meshtastic cd80",
     "short_name": "cd80",
@@ -3685,39 +6831,6 @@
     "hardware_model": null
   },
   {
-    "id": "!17a33a41",
-    "long_name": "DTCOS Solar",
-    "short_name": "RTR",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!fd944fa0",
-    "long_name": "DoubleCSolar1",
-    "short_name": "DCS1",
-    "role": 0,
-    "latitude": 39.8197,
-    "longitude": -105.0935,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
-    "id": "!05cbc680",
-    "long_name": "AckNewsBot DM and say hi",
-    "short_name": "AkNB",
-    "role": 0,
-    "latitude": 39.61,
-    "longitude": -104.7265,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK3401"
-  },
-  {
     "id": "!f66b7d80",
     "long_name": "dunderMax",
     "short_name": "dmax",
@@ -3727,39 +6840,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!95aef342",
-    "long_name": "Arcadia_Mobile",
-    "short_name": "0462",
-    "role": 8,
-    "latitude": 38.928384,
-    "longitude": -104.7789568,
-    "altitude": 2048.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!756bea54",
-    "long_name": "MudRoof",
-    "short_name": "mudr",
-    "role": 8,
-    "latitude": 39.9425536,
-    "longitude": -105.0198016,
-    "altitude": 1603.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!ba17f7f5",
-    "long_name": "3122132981",
-    "short_name": "f7f5",
-    "role": 0,
-    "latitude": 38.876,
-    "longitude": -104.6741,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "TRACKER_T1000_E"
   },
   {
     "id": "!02e6ff50",
@@ -3784,215 +6864,6 @@
     "hardware_model": null
   },
   {
-    "id": "!664b2aea",
-    "long_name": "Meshtastic 2aea",
-    "short_name": "2aea",
-    "role": 0,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 2014.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!5f8d9b40",
-    "long_name": "KNAXMoodswing",
-    "short_name": "KNAX",
-    "role": 12,
-    "latitude": 39.7840384,
-    "longitude": -104.9440256,
-    "altitude": 1593.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a1d3ddb0",
-    "long_name": "Meshtastic ddb0",
-    "short_name": "ddb0",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!04328a48",
-    "long_name": "Send nodes",
-    "short_name": "8a48",
-    "role": 8,
-    "latitude": 38.9808128,
-    "longitude": -104.6216704,
-    "altitude": 2217.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!b88df3f0",
-    "long_name": "Briargate",
-    "short_name": "BRGT",
-    "role": 8,
-    "latitude": 38.9808128,
-    "longitude": -104.7789568,
-    "altitude": 2041.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!1b14f118",
-    "long_name": "Meshtastic f118",
-    "short_name": "f118",
-    "role": 12,
-    "latitude": 39.8196736,
-    "longitude": -105.1459584,
-    "altitude": 1674.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!04c5a94c",
-    "long_name": "Meshtastic a94c",
-    "short_name": "a94c",
-    "role": 0,
-    "latitude": 39.5575296,
-    "longitude": -105.1459584,
-    "altitude": 1727.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!fec3bb9a",
-    "long_name": "Analogue Wag",
-    "short_name": "🏕",
-    "role": 8,
-    "latitude": 39.6886016,
-    "longitude": -104.9100288,
-    "altitude": 1637.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!1e6723fe",
-    "long_name": "Meshtastic 23fe",
-    "short_name": "23fe",
-    "role": 0,
-    "latitude": 39.5575296,
-    "longitude": -104.8838144,
-    "altitude": 1759.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!69ca80db",
-    "long_name": "Meshtastic 80db",
-    "short_name": "80db",
-    "role": 8,
-    "latitude": 38.8235264,
-    "longitude": -104.8313856,
-    "altitude": 1849.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!b4d84886",
-    "long_name": "Spacestation-13",
-    "short_name": "SS13",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2ee64da0",
-    "long_name": "Pioneer Village",
-    "short_name": "PVML",
-    "role": 8,
-    "latitude": 38.5613824,
-    "longitude": -104.726528,
-    "altitude": 1699.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!99bc8844",
-    "long_name": "Meshtastic 8844",
-    "short_name": "8844",
-    "role": 0,
-    "latitude": 38.9284,
-    "longitude": -104.779,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "T_DECK"
-  },
-  {
-    "id": "!fd5e7202",
-    "long_name": "Rocky Tactical",
-    "short_name": "RKtl",
-    "role": 8,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 1995.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!da56eb2c",
-    "long_name": "Moon Zero Two East",
-    "short_name": "MZ2E",
-    "role": 0,
-    "latitude": 38.8759552,
-    "longitude": -104.8313856,
-    "altitude": 0.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!5f26db71",
-    "long_name": "drpjw-3",
-    "short_name": "db71",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2884f315",
-    "long_name": "Briargate Solar Router",
-    "short_name": "BG-R",
-    "role": 8,
-    "latitude": 38.9496832,
-    "longitude": -104.7379968,
-    "altitude": 2100.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a2e1bce8",
-    "long_name": "PRA Experiment",
-    "short_name": "pra1",
-    "role": 11,
-    "latitude": 39.5674,
-    "longitude": -104.815,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "STATION_G2"
-  },
-  {
-    "id": "!71dc2053",
-    "long_name": "Hilltop Station 001",
-    "short_name": "HS01",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!0d07112b",
     "long_name": "Union Street Trail",
     "short_name": "UST",
@@ -4000,138 +6871,6 @@
     "latitude": null,
     "longitude": null,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!09773ab3",
-    "long_name": "ATLAVOX ",
-    "short_name": "ATLA",
-    "role": 12,
-    "latitude": 38.9169152,
-    "longitude": -104.7805952,
-    "altitude": 1988.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!27189542",
-    "long_name": "Satsang-Commerce-City-96-Potomac",
-    "short_name": "SC96",
-    "role": 11,
-    "latitude": 39.8688,
-    "longitude": -104.8347,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_SOLAR_NODE"
-  },
-  {
-    "id": "!a6d7c69b",
-    "long_name": "Styxking",
-    "short_name": "D10B",
-    "role": 1,
-    "latitude": 40.4095,
-    "longitude": -105.0542,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
-    "id": "!b15df874",
-    "long_name": "Meshtastic f874",
-    "short_name": "f874",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!306aa7cc",
-    "long_name": "Dublin & Powers",
-    "short_name": "DUBP",
-    "role": 0,
-    "latitude": 38.9284,
-    "longitude": -104.7265,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_SOLAR_NODE"
-  },
-  {
-    "id": "!b48492e8",
-    "long_name": "3028587240",
-    "short_name": "92e8",
-    "role": 12,
-    "latitude": 38.9284,
-    "longitude": -104.6741,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
-    "id": "!26960204",
-    "long_name": "Meshtastic 0204",
-    "short_name": "0204",
-    "role": 8,
-    "latitude": 38.7186688,
-    "longitude": -104.726528,
-    "altitude": 1584.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!da0dc60a",
-    "long_name": "RFB Pocket c60a",
-    "short_name": "c60a",
-    "role": 8,
-    "latitude": 39.6623872,
-    "longitude": -105.0935296,
-    "altitude": 1744.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!5da44a82",
-    "long_name": "Big Horn Trail Solar Station",
-    "short_name": "BHSS",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!07088d80",
-    "long_name": "Meshtastic 8d80",
-    "short_name": "8d80",
-    "role": 0,
-    "latitude": 38.8759552,
-    "longitude": -104.6740992,
-    "altitude": 1971.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0c725678",
-    "long_name": "Twist n Route",
-    "short_name": "TnR",
-    "role": 11,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 2055.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!3e33d302",
-    "long_name": "Mao Haus",
-    "short_name": "🐈",
-    "role": 8,
-    "latitude": 39.6623872,
-    "longitude": -105.1459584,
-    "altitude": 1717.0,
     "precision": null,
     "hardware_model": null
   },
@@ -4147,284 +6886,9 @@
     "hardware_model": null
   },
   {
-    "id": "!28a4fb2d",
-    "long_name": "MoorePower fb2d",
-    "short_name": "MP2d",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
-    "id": "!ba18940e",
-    "long_name": "R3N3R Solar Fixed",
-    "short_name": "SOLR",
-    "role": 12,
-    "latitude": 39.61,
-    "longitude": -104.6741,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_SOLAR_NODE"
-  },
-  {
-    "id": "!1ba58224",
-    "long_name": "GRAY_8224",
-    "short_name": "GR24",
-    "role": 8,
-    "latitude": 39.8688256,
-    "longitude": -104.8346624,
-    "altitude": 1576.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!f71e982c",
-    "long_name": "DeMeche Node",
-    "short_name": "DmN",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a6960afc",
-    "long_name": "TheOmegaKira-01M",
-    "short_name": "TOK1",
-    "role": 0,
-    "latitude": 38.8759552,
-    "longitude": -104.6740992,
-    "altitude": 1913.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!8fc4360c",
-    "long_name": "TOK-S01",
-    "short_name": "360c",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!acaaaec4",
-    "long_name": "NLO",
-    "short_name": "NLO",
-    "role": 0,
-    "latitude": 40.1539,
-    "longitude": -105.0739,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!04c54440",
-    "long_name": "BlitzBear Client",
-    "short_name": "BCL1",
-    "role": 8,
-    "latitude": 38.9070848,
-    "longitude": -104.718336,
-    "altitude": 2052.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!1b9f1d12",
-    "long_name": "AltComs Solar Node",
-    "short_name": "ALC0",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2e524e77",
-    "long_name": "GoldenBiker72",
-    "short_name": "GB72",
-    "role": 8,
-    "latitude": 39.7672448,
-    "longitude": -105.1983872,
-    "altitude": 1770.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!828b9f83",
-    "long_name": "Meshtastic 9f83",
-    "short_name": "9f83",
-    "role": 8,
-    "latitude": 38.928384,
-    "longitude": -104.726528,
-    "altitude": 2048.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!d1a7eb0d",
-    "long_name": "Roam",
-    "short_name": "ROAM",
-    "role": 5,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0407d364",
-    "long_name": "Lauren/Josh",
-    "short_name": "LJ",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a2e9dfec",
-    "long_name": "POSTAL REPEATER",
-    "short_name": "💌",
-    "role": 8,
-    "latitude": 40.42131,
-    "longitude": -105.07,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!db2b279c",
-    "long_name": "Wireless Channel Node",
-    "short_name": "WiCh",
-    "role": 8,
-    "latitude": 38.8759552,
-    "longitude": -104.8313856,
-    "altitude": 1953.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!b96817de",
-    "long_name": "bds_home",
-    "short_name": "🦦",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!a2e972e4",
     "long_name": "Tick G2",
     "short_name": "TICK",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a8e76215",
-    "long_name": "TheOmegaKira-Base",
-    "short_name": "TKOB",
-    "role": 12,
-    "latitude": 38.8759552,
-    "longitude": -104.6740992,
-    "altitude": 1956.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2b622775",
-    "long_name": "domMesh 2775",
-    "short_name": "dom2",
-    "role": 8,
-    "latitude": 39.8721024,
-    "longitude": -104.9362432,
-    "altitude": 1593.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!d39aeb9b",
-    "long_name": "Meshtastic eb9b",
-    "short_name": "eb9b",
-    "role": 8,
-    "latitude": 38.2468096,
-    "longitude": -104.6216704,
-    "altitude": 1448.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!da63e3fc",
-    "long_name": "Meshtastic E3FC",
-    "short_name": "E3FC",
-    "role": 8,
-    "latitude": 38.9808128,
-    "longitude": -104.6216704,
-    "altitude": 2178.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!b7350482",
-    "long_name": "Cherry Creek Tower2",
-    "short_name": "cct",
-    "role": 11,
-    "latitude": 39.66143,
-    "longitude": -104.860328,
-    "altitude": 1752.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!f6621a54",
-    "long_name": "Satsang MQTT Gateway",
-    "short_name": "SMQT",
-    "role": 12,
-    "latitude": 39.8688,
-    "longitude": -104.8347,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!9e71af32",
-    "long_name": "Meshtastic QT78",
-    "short_name": "QT78",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!4b9803d5",
-    "long_name": "craftsman3",
-    "short_name": "cra3",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!e0abc6c6",
-    "long_name": "Meshtastic c6c6",
-    "short_name": "c6c6",
     "role": 0,
     "latitude": null,
     "longitude": null,
@@ -4444,39 +6908,6 @@
     "hardware_model": null
   },
   {
-    "id": "!7c0da1e7",
-    "long_name": "2081268199",
-    "short_name": "a1e7",
-    "role": 0,
-    "latitude": 39.61,
-    "longitude": -104.6741,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "T_ECHO_PLUS"
-  },
-  {
-    "id": "!3f6fb170",
-    "long_name": "watersnake",
-    "short_name": "wrsk",
-    "role": 0,
-    "latitude": 39.6624,
-    "longitude": -104.8314,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "M5STACK_CARDPUTER_ADV"
-  },
-  {
-    "id": "!e6a9f5a4",
-    "long_name": "Moon Zero Two Tracker",
-    "short_name": "MZ2T",
-    "role": 8,
-    "latitude": 38.8759552,
-    "longitude": -104.8313856,
-    "altitude": 1855.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!d8f1a22f",
     "long_name": "Meshtastic a22f",
     "short_name": "a22f",
@@ -4488,98 +6919,10 @@
     "hardware_model": null
   },
   {
-    "id": "!49b77718",
-    "long_name": "BrightTempo9-RPT",
-    "short_name": "BtT9",
-    "role": 0,
-    "latitude": 40.1342,
-    "longitude": -104.8838,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!1ba6388c",
-    "long_name": "Watchtower-S-388c",
-    "short_name": "RFBS",
-    "role": 0,
-    "latitude": 39.6624,
-    "longitude": -105.0935,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!423bfa83",
-    "long_name": "Meshtastic fa83",
-    "short_name": "ESM3",
-    "role": 0,
-    "latitude": 38.862848,
-    "longitude": -104.8182784,
-    "altitude": 1843.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!870a614f",
-    "long_name": "KODHY",
-    "short_name": "614f",
-    "role": 8,
-    "latitude": 38.9808128,
-    "longitude": -104.5692416,
-    "altitude": 2168.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!7444621c",
     "long_name": "621c-jer1",
     "short_name": "Jer1",
     "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!f59dc5fa",
-    "long_name": "Meshtastic c5fa",
-    "short_name": "c5fa",
-    "role": 0,
-    "latitude": 39.714816,
-    "longitude": -105.1459584,
-    "altitude": 1837.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!c1f3b744",
-    "long_name": "SM Station G3 ",
-    "short_name": "🫪",
-    "role": 0,
-    "latitude": 39.7345,
-    "longitude": -104.9559,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "STATION_G2"
-  },
-  {
-    "id": "!a2ea1980",
-    "long_name": "Meshtastic 1980",
-    "short_name": "1980",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "STATION_G2"
-  },
-  {
-    "id": "!a2ebd974",
-    "long_name": "Bear Creek G2 test",
-    "short_name": "BCGt",
-    "role": 8,
     "latitude": null,
     "longitude": null,
     "altitude": null,
@@ -4598,298 +6941,12 @@
     "hardware_model": null
   },
   {
-    "id": "!7571219d",
-    "long_name": "Meshtastic 219D",
-    "short_name": "219D",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -104.7789568,
-    "altitude": 1746.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a93c9714",
-    "long_name": "Palmer Park South roof",
-    "short_name": "🦅",
-    "role": 8,
-    "latitude": 38.8759552,
-    "longitude": -104.7789568,
-    "altitude": 1921.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!58ab3dee",
-    "long_name": "DrakWis ",
-    "short_name": "DRAK",
-    "role": 8,
-    "latitude": 40.1866752,
-    "longitude": -104.9362432,
-    "altitude": 1485.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2b4362fc",
-    "long_name": "Meshtastic 62fc",
-    "short_name": "62fc",
-    "role": 0,
-    "latitude": 39.0857,
-    "longitude": -104.8314,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
-    "id": "!da63e670",
-    "long_name": "MeshGuild Desktop Client 2",
-    "short_name": "MGd2",
-    "role": 0,
-    "latitude": 38.8990235,
-    "longitude": -104.7931521,
-    "altitude": 2027.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!58686137",
-    "long_name": "Meshtastic 5f94",
-    "short_name": "5f94",
-    "role": 8,
-    "latitude": 38.8497408,
-    "longitude": -104.8051712,
-    "altitude": 1949.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!325715d0",
-    "long_name": "Meshtastic 15d0",
-    "short_name": "15d0",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!ea8fd7b8",
-    "long_name": "lindo node",
-    "short_name": "hrn",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!6c045a9d",
-    "long_name": "1812224669",
-    "short_name": "5a9d",
-    "role": -1,
-    "latitude": 39.9245,
-    "longitude": -104.9887,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!dd75ac1e",
-    "long_name": "KD0FDX",
-    "short_name": "KD0F",
-    "role": 0,
-    "latitude": 38.7710976,
-    "longitude": -104.8313856,
-    "altitude": 1809.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a71b7356",
-    "long_name": "EMU SOLAR RAK1 7356",
-    "short_name": "ESR7",
-    "role": 1,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!981de498",
-    "long_name": "Denver Base Mac",
-    "short_name": "🏠",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2727b18a",
-    "long_name": "MoorePower b18a",
-    "short_name": "b18a",
-    "role": 1,
-    "latitude": 39.6066816,
-    "longitude": -104.6904832,
-    "altitude": 1855.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!433c3ab8",
-    "long_name": "Black Forest",
-    "short_name": "Lee",
-    "role": 0,
-    "latitude": 38.998,
-    "longitude": -104.6419,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!72fc1e8c",
-    "long_name": "dad's place 1e8c",
-    "short_name": "1e8c",
-    "role": 0,
-    "latitude": 38.928384,
-    "longitude": -104.6216704,
-    "altitude": 2107.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!1ba58ba8",
     "long_name": "Meshtastic 8ba8",
     "short_name": "8ba8",
     "role": 0,
     "latitude": 39.8983,
     "longitude": -105.0149,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!1bbebec8",
-    "long_name": "Homestead Actual Base",
-    "short_name": "HAB",
-    "role": 12,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 1988.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!ef525bc9",
-    "long_name": "Meshtastic 5bc9",
-    "short_name": "5bc9",
-    "role": 8,
-    "latitude": 38.928384,
-    "longitude": -104.726528,
-    "altitude": 2021.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!54e111e2",
-    "long_name": "Meshtastic 11e2",
-    "short_name": "11e2",
-    "role": 8,
-    "latitude": 39.6623872,
-    "longitude": -105.0935296,
-    "altitude": 1690.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!12576bd3",
-    "long_name": "W0SUN Solar Node",
-    "short_name": "🌞",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -104.8838144,
-    "altitude": 1760.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!16ced38c",
-    "long_name": "RRStationG2c-CavFilter",
-    "short_name": "RG2c",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!102d5660",
-    "long_name": "MacBird",
-    "short_name": "Mac8",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!699c8c14",
-    "long_name": "Meshtastic 8c14",
-    "short_name": "📟",
-    "role": 12,
-    "latitude": 39.8197,
-    "longitude": -105.146,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!6c9800a4",
-    "long_name": "Meshtastic 00a4",
-    "short_name": "00a4",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!27e6282c",
-    "long_name": "Solar 282c",
-    "short_name": "282c",
-    "role": 12,
-    "latitude": 39.5444224,
-    "longitude": -105.0804224,
-    "altitude": 1753.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!d624ee84",
-    "long_name": "Meshtastic ee84",
-    "short_name": "MARK",
-    "role": 8,
-    "latitude": 39.12396,
-    "longitude": -104.75968,
-    "altitude": 2231.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!ef9fed73",
-    "long_name": "K5NWZ.com HA",
-    "short_name": "NWZ1",
-    "role": 12,
-    "latitude": 40.417,
-    "longitude": -105.062,
     "altitude": null,
     "precision": null,
     "hardware_model": "HELTEC_V4"
@@ -4902,127 +6959,6 @@
     "latitude": 40.435712,
     "longitude": -105.0017792,
     "altitude": 1542.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!c05b995d",
-    "long_name": "GECC0 T114",
-    "short_name": "T114",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!da5772f0",
-    "long_name": "SubMonkey 72f0",
-    "short_name": "72f0",
-    "role": 12,
-    "latitude": 39.5575296,
-    "longitude": -104.7789568,
-    "altitude": 1748.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!47063eae",
-    "long_name": "Moon Zero Two West",
-    "short_name": "MZ2W",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!f6f8f5b4",
-    "long_name": "Meshtastic f5b4",
-    "short_name": "f5b4",
-    "role": 0,
-    "latitude": 39.6624,
-    "longitude": -104.8838,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_WIRELESS_TRACKER_V2"
-  },
-  {
-    "id": "!9e9ca470",
-    "long_name": "Meshtastic a470",
-    "short_name": "a470",
-    "role": 8,
-    "latitude": 38.8235264,
-    "longitude": -104.726528,
-    "altitude": 1851.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!433aebdc",
-    "long_name": "Meshtastic ebdc",
-    "short_name": "GRR1",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!435baa74",
-    "long_name": "Meshtastic aa74",
-    "short_name": "aa74",
-    "role": 0,
-    "latitude": 39.5575296,
-    "longitude": -105.0935296,
-    "altitude": 1693.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!1151c62c",
-    "long_name": "Meshtastic c62c",
-    "short_name": "c62c",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -104.7789568,
-    "altitude": 1743.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!e9d869b1",
-    "long_name": "Fairfax Base",
-    "short_name": "FAIR",
-    "role": 8,
-    "latitude": 38.9484544,
-    "longitude": -104.740864,
-    "altitude": 2084.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!9ea03d5c",
-    "long_name": "Pumpkin Office",
-    "short_name": "PUMO",
-    "role": 1,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!1308bfa7",
-    "long_name": "C35C0WB01",
-    "short_name": "C3W1",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
     "precision": null,
     "hardware_model": null
   },
@@ -5049,61 +6985,6 @@
     "hardware_model": "HELTEC_V4"
   },
   {
-    "id": "!17ca198b",
-    "long_name": "BGB Fixed",
-    "short_name": "BGB2",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -104.8838144,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!d676b533",
-    "long_name": "Meshtastic b533",
-    "short_name": "b533",
-    "role": 8,
-    "latitude": 39.6099584,
-    "longitude": -105.1459584,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!462f6c7a",
-    "long_name": "PIPPS Mobile",
-    "short_name": "PIP0",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!23a25048",
-    "long_name": "Rocky Mobile ",
-    "short_name": "RKmb",
-    "role": 8,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 1975.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!7c5ad810",
-    "long_name": "Tactical Satellite 🎖️",
-    "short_name": "TSXO",
-    "role": 7,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_WIRELESS_PAPER"
-  },
-  {
     "id": "!69faa5f2",
     "long_name": "wrt main",
     "short_name": "wrt",
@@ -5115,28 +6996,6 @@
     "hardware_model": null
   },
   {
-    "id": "!168bb30e",
-    "long_name": "Sole's Solar b30e",
-    "short_name": "b30e",
-    "role": 8,
-    "latitude": 39.714816,
-    "longitude": -105.0935296,
-    "altitude": 1688.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0406413c",
-    "long_name": "Marthinwurer Walkie",
-    "short_name": "MthW",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
     "id": "!137badd8",
     "long_name": "Rookery Roamer",
     "short_name": "RkRm",
@@ -5144,39 +7003,6 @@
     "latitude": 39.1380992,
     "longitude": -104.8838144,
     "altitude": 2231.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!919cd40c",
-    "long_name": "Ace Tomato Company",
-    "short_name": "ATC",
-    "role": 2,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK6421"
-  },
-  {
-    "id": "!0202d2a6",
-    "long_name": "Sunhaus",
-    "short_name": "Snhs",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a02b340d",
-    "long_name": "ConwaysGlider Base",
-    "short_name": "🏠",
-    "role": 12,
-    "latitude": 39.714816,
-    "longitude": -105.1459584,
-    "altitude": 1770.0,
     "precision": null,
     "hardware_model": null
   },
@@ -5203,116 +7029,6 @@
     "hardware_model": null
   },
   {
-    "id": "!a5e0fb55",
-    "long_name": "MAGtastic",
-    "short_name": "MAG1",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!4272ad26",
-    "long_name": "bpp",
-    "short_name": "ad26",
-    "role": 8,
-    "latitude": 39.6623872,
-    "longitude": -104.9362432,
-    "altitude": 1645.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!958a2197",
-    "long_name": "Meshtastic 2197",
-    "short_name": "2197",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!780a9d50",
-    "long_name": "9d50 Base",
-    "short_name": "9d50",
-    "role": 12,
-    "latitude": 39.714816,
-    "longitude": -105.1459584,
-    "altitude": 1693.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!4d9bc2c4",
-    "long_name": "KrazyMojo1_c2c4",
-    "short_name": "Krz1",
-    "role": 1,
-    "latitude": 39.5575296,
-    "longitude": -105.0411008,
-    "altitude": 1742.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!f3f3f6b5",
-    "long_name": "Maydayray-https:/denvermesh.org",
-    "short_name": "👾",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!7785cb90",
-    "long_name": "HomeTastic",
-    "short_name": "HMRK",
-    "role": 7,
-    "latitude": 39.6623872,
-    "longitude": -104.8313856,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!5d12f6e8",
-    "long_name": "WU2L - Solar",
-    "short_name": "WU2L",
-    "role": 3,
-    "latitude": 39.6327983,
-    "longitude": -104.7320899,
-    "altitude": 1771.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!433e1ec4",
-    "long_name": "Mobile Taco",
-    "short_name": "MTAC",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!075b6464",
-    "long_name": "Solstice",
-    "short_name": "Sol",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -105.1459584,
-    "altitude": 1866.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!72fc19d4",
     "long_name": "Druid",
     "short_name": "DDCD",
@@ -5335,17 +7051,6 @@
     "hardware_model": null
   },
   {
-    "id": "!49b6893c",
-    "long_name": "SpringGulchBase",
-    "short_name": "SGBS",
-    "role": 12,
-    "latitude": 39.5309,
-    "longitude": -105.0201,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
     "id": "!db2985a4",
     "long_name": "Meshtastic 85a4",
     "short_name": "85a4",
@@ -5353,50 +7058,6 @@
     "latitude": null,
     "longitude": null,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!9253a2e0",
-    "long_name": "Sabzavote",
-    "short_name": "Sabz",
-    "role": 0,
-    "latitude": 39.8721024,
-    "longitude": -105.0411008,
-    "altitude": 1662.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!469c9845",
-    "long_name": "Solar light 9845",
-    "short_name": "sol",
-    "role": 12,
-    "latitude": 38.8235264,
-    "longitude": -104.8313856,
-    "altitude": 1838.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a3464725",
-    "long_name": "Hurricane Echo Base",
-    "short_name": "HEB",
-    "role": 12,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 1988.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!048541c8",
-    "long_name": "☀️ 41c8 [ROUTER LATE]",
-    "short_name": "41c8",
-    "role": 11,
-    "latitude": 39.6886016,
-    "longitude": -105.119744,
-    "altitude": 1681.0,
     "precision": null,
     "hardware_model": null
   },
@@ -5412,17 +7073,6 @@
     "hardware_model": null
   },
   {
-    "id": "!4829c50f",
-    "long_name": "TED Base",
-    "short_name": "M6",
-    "role": 12,
-    "latitude": 39.714816,
-    "longitude": -105.1983872,
-    "altitude": 1884.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!75db34be",
     "long_name": "TeleBroadCaster",
     "short_name": "TBC",
@@ -5430,39 +7080,6 @@
     "latitude": null,
     "longitude": null,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a35a6ad0",
-    "long_name": "Mobile RT",
-    "short_name": "MoRT",
-    "role": 8,
-    "latitude": 38.8759552,
-    "longitude": -104.7789568,
-    "altitude": 1947.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a35a7378",
-    "long_name": "K5NWZ.com APM1",
-    "short_name": "APM1",
-    "role": 12,
-    "latitude": 40.417,
-    "longitude": -105.062,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!02e59698",
-    "long_name": "Meshtastic 9698",
-    "short_name": "9698",
-    "role": 8,
-    "latitude": 38.141952,
-    "longitude": -104.726528,
-    "altitude": 1566.0,
     "precision": null,
     "hardware_model": null
   },
@@ -5478,17 +7095,6 @@
     "hardware_model": "T_DECK"
   },
   {
-    "id": "!088c2cdc",
-    "long_name": "Clinton Cigar Lounge",
-    "short_name": "DVN1",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!433ce018",
     "long_name": "Meshtastic E018",
     "short_name": "E018",
@@ -5500,39 +7106,6 @@
     "hardware_model": null
   },
   {
-    "id": "!62c06f23",
-    "long_name": "WnQ Temp",
-    "short_name": "WNQT",
-    "role": 1,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!e3c7a7fa",
-    "long_name": "Styxking 1 watt",
-    "short_name": "D12B",
-    "role": 12,
-    "latitude": 40.4095,
-    "longitude": -105.0542,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK3401"
-  },
-  {
-    "id": "!7aa33fc6",
-    "long_name": "Fire Watch",
-    "short_name": "🔥",
-    "role": 2,
-    "latitude": 40.1342464,
-    "longitude": -105.1983872,
-    "altitude": 2042.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!cec1fba0",
     "long_name": "Meshtastic FBA0",
     "short_name": "FBA0",
@@ -5540,28 +7113,6 @@
     "latitude": 39.7672448,
     "longitude": -105.0935296,
     "altitude": 1705.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!8b69411c",
-    "long_name": "roof 232",
-    "short_name": "R232",
-    "role": 0,
-    "latitude": 38.8235264,
-    "longitude": -104.726528,
-    "altitude": 1843.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!880bac60",
-    "long_name": "Meshtastic AC60",
-    "short_name": "AC60",
-    "role": 8,
-    "latitude": 38.928384,
-    "longitude": -104.6740992,
-    "altitude": 2105.0,
     "precision": null,
     "hardware_model": null
   },
@@ -5588,28 +7139,6 @@
     "hardware_model": null
   },
   {
-    "id": "!04096f30",
-    "long_name": "STP-6f30🌄",
-    "short_name": "STP",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!b2a73b14",
-    "long_name": "Meshtastic 3b14",
-    "short_name": "3b14",
-    "role": 0,
-    "latitude": 40.3963904,
-    "longitude": -104.726528,
-    "altitude": 1466.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!851e54d4",
     "long_name": "K0AUN-Mob-1",
     "short_name": "aun1",
@@ -5624,61 +7153,6 @@
     "id": "!1a3da47e",
     "long_name": "Nuvo HomeBase",
     "short_name": "HoBa",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!63cde9a9",
-    "long_name": "Meshtastic e9a9",
-    "short_name": "e9a9",
-    "role": 0,
-    "latitude": 39.6361728,
-    "longitude": -104.6478848,
-    "altitude": 1762.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!433d7ddc",
-    "long_name": "Meshtastic 7ddc",
-    "short_name": "7ddc",
-    "role": 0,
-    "latitude": 39.5575296,
-    "longitude": -104.8838144,
-    "altitude": 1717.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a2e9fdc0",
-    "long_name": "Kitchen",
-    "short_name": "KTCH",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!43b78cfc",
-    "long_name": "Rainbow Goldfish",
-    "short_name": "RG",
-    "role": 12,
-    "latitude": 39.5051008,
-    "longitude": -104.9362432,
-    "altitude": 1835.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!e1092449",
-    "long_name": "Hot Soup",
-    "short_name": "Soup",
     "role": 0,
     "latitude": null,
     "longitude": null,
@@ -5709,50 +7183,6 @@
     "hardware_model": null
   },
   {
-    "id": "!da621e50",
-    "long_name": "⛺️Camping",
-    "short_name": "Cmpn",
-    "role": 0,
-    "latitude": 39.6623872,
-    "longitude": -105.0935296,
-    "altitude": 1732.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!d45aa2b0",
-    "long_name": "Meshtastic a2b0",
-    "short_name": "a2b0",
-    "role": 8,
-    "latitude": 39.5051008,
-    "longitude": -104.7789568,
-    "altitude": 1794.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!b511c5e8",
-    "long_name": "Meshtastic c5e8",
-    "short_name": "c5e8",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!a7868e08",
-    "long_name": "RainbowOps",
-    "short_name": "RO25",
-    "role": 0,
-    "latitude": 38.7710976,
-    "longitude": -104.7789568,
-    "altitude": 0.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!1c8d2a58",
     "long_name": "🐿KF0FEI-MT Base",
     "short_name": "JROC",
@@ -5764,35 +7194,13 @@
     "hardware_model": null
   },
   {
-    "id": "!16821538",
-    "long_name": "RacoonKing 1W",
-    "short_name": "RAKN",
-    "role": 12,
-    "latitude": 40.501248,
-    "longitude": -104.8838144,
-    "altitude": 0.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!973669f5",
     "long_name": "Mark3748 mobile node",
     "short_name": "9COS",
     "role": 1,
-    "latitude": 38.8235,
-    "longitude": -104.8314,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_MESH_NODE_T114"
-  },
-  {
-    "id": "!4e20ca18",
-    "long_name": "CPCR",
-    "short_name": "CPCR",
-    "role": 12,
     "latitude": 38.7710976,
-    "longitude": -104.8838144,
-    "altitude": 2860.0,
+    "longitude": -104.7789568,
+    "altitude": 0.0,
     "precision": null,
     "hardware_model": null
   },
@@ -5808,28 +7216,6 @@
     "hardware_model": null
   },
   {
-    "id": "!1da2bf5e",
-    "long_name": "Pumpkin",
-    "short_name": "PUMP",
-    "role": 11,
-    "latitude": 38.928384,
-    "longitude": -104.726528,
-    "altitude": 2125.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!e9fa0ec6",
-    "long_name": "Green Mtn East Solar Base",
-    "short_name": "GMEB",
-    "role": 11,
-    "latitude": 39.7148,
-    "longitude": -105.146,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
     "id": "!09d68530",
     "long_name": "Meshtastic 8530",
     "short_name": "8530",
@@ -5841,17 +7227,6 @@
     "hardware_model": null
   },
   {
-    "id": "!b2a7ecf8",
-    "long_name": "Watchtower North ecf8",
-    "short_name": "RFBN",
-    "role": 12,
-    "latitude": 39.6624,
-    "longitude": -105.0935,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
     "id": "!e6d2a5d1",
     "long_name": "BFE+",
     "short_name": "BFE+",
@@ -5859,17 +7234,6 @@
     "latitude": null,
     "longitude": null,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!4355fa3c",
-    "long_name": "Meshtastic fa3c",
-    "short_name": "fa3c",
-    "role": 8,
-    "latitude": 40.1342464,
-    "longitude": -104.9362432,
-    "altitude": 1520.0,
     "precision": null,
     "hardware_model": null
   },
@@ -5896,17 +7260,6 @@
     "hardware_model": null
   },
   {
-    "id": "!433adb28",
-    "long_name": "3760Inspiration",
-    "short_name": "3760",
-    "role": 0,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 2041.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!6983201c",
     "long_name": "Springfield 🏠",
     "short_name": "🥸",
@@ -5918,17 +7271,6 @@
     "hardware_model": null
   },
   {
-    "id": "!2245933f",
-    "long_name": "Air Tactical Awareness K",
-    "short_name": "ATAK",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "LILYGO_TBEAM_S3_CORE"
-  },
-  {
     "id": "!ccddee01",
     "long_name": "Kiptastic",
     "short_name": "Kip",
@@ -5938,61 +7280,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!2c9bd999",
-    "long_name": "SteHome",
-    "short_name": "SH27",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!94be3c64",
-    "long_name": "AE0GQ-2",
-    "short_name": "AEG2",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!9eecb6d0",
-    "long_name": "Mars Home b6d0",
-    "short_name": "MHME",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!433e5b3c",
-    "long_name": "LnO Base Station",
-    "short_name": "LOBS",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!113cb174",
-    "long_name": "PikeNFbase",
-    "short_name": "pike",
-    "role": 12,
-    "latitude": 39.0595,
-    "longitude": -104.91,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
   },
   {
     "id": "!320e8c17",
@@ -6015,17 +7302,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!2cfc29df",
-    "long_name": "BR01 Cyberman (Base Station)",
-    "short_name": "BR01",
-    "role": 0,
-    "latitude": 39.9245,
-    "longitude": -105.0411,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
   },
   {
     "id": "!308e307e",
@@ -6083,39 +7359,6 @@
     "hardware_model": "RAK4631"
   },
   {
-    "id": "!7dea2f9f",
-    "long_name": "BeaconofHope ",
-    "short_name": "BeHo",
-    "role": 8,
-    "latitude": 39.8721024,
-    "longitude": -105.1459584,
-    "altitude": 1739.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!ba0c6051",
-    "long_name": "oto tree",
-    "short_name": "oto",
-    "role": 2,
-    "latitude": 40.1866752,
-    "longitude": -105.0935296,
-    "altitude": 1661.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!785169f0",
-    "long_name": "Meshtastic 69F0",
-    "short_name": "69F0",
-    "role": 8,
-    "latitude": 38.7186688,
-    "longitude": -104.726528,
-    "altitude": 1732.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!4573b510",
     "long_name": "Mission Node",
     "short_name": "b510",
@@ -6160,17 +7403,6 @@
     "hardware_model": null
   },
   {
-    "id": "!ec8931b4",
-    "long_name": "mert_31b4",
-    "short_name": "31b4",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -105.1459584,
-    "altitude": 1745.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!b724836a",
     "long_name": "3072623466",
     "short_name": "836a",
@@ -6180,39 +7412,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!954b53e7",
-    "long_name": "JD-WizardsRule-https://denvermesh.org",
-    "short_name": "🖖",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0220c978",
-    "long_name": "Lightfighter01",
-    "short_name": "mrw1",
-    "role": 12,
-    "latitude": 39.8196736,
-    "longitude": -104.726528,
-    "altitude": 1658.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!daa8a37e",
-    "long_name": "RandMK Home",
-    "short_name": "RMKH",
-    "role": 12,
-    "latitude": 40.1342,
-    "longitude": -104.9362,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_SOLAR_NODE"
   },
   {
     "id": "!0bc1a5ec",
@@ -6237,61 +7436,6 @@
     "hardware_model": null
   },
   {
-    "id": "!75d00cd0",
-    "long_name": "Meshtastic 0cd0",
-    "short_name": "0cd0",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!43b7c3a8",
-    "long_name": "DR",
-    "short_name": "🦀",
-    "role": 0,
-    "latitude": 39.5051,
-    "longitude": -104.7265,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!435b0f78",
-    "long_name": "Nettle_Base",
-    "short_name": "0f78",
-    "role": 12,
-    "latitude": 40.4488192,
-    "longitude": -105.0935296,
-    "altitude": 1574.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!11c4b514",
-    "long_name": "The Engineer Dad-T1000",
-    "short_name": "TED2",
-    "role": 8,
-    "latitude": 39.714816,
-    "longitude": -105.1983872,
-    "altitude": 1878.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!02ed5bac",
-    "long_name": "RealNumbers5bac",
-    "short_name": "RLNM",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
     "id": "!a2e50d9c",
     "long_name": "Hack the Planet",
     "short_name": "hack",
@@ -6314,53 +7458,9 @@
     "hardware_model": null
   },
   {
-    "id": "!1c17d9bd",
-    "long_name": "Meshtastic b884",
-    "short_name": "b884",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!04f49550",
-    "long_name": "Mestastic 9550",
-    "short_name": "9550",
-    "role": 12,
-    "latitude": 39.714816,
-    "longitude": -104.9362432,
-    "altitude": 1646.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!2f4aed8a",
-    "long_name": "Upset Elk Solar 01",
-    "short_name": "UES1",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!2f71c964",
     "long_name": "Rr",
     "short_name": "Rr",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!093c099b",
-    "long_name": "Fierro_Home",
-    "short_name": "FiHm",
     "role": 0,
     "latitude": null,
     "longitude": null,
@@ -6378,17 +7478,6 @@
     "altitude": 1446.0,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!ab27fa89",
-    "long_name": "Raven (attic)",
-    "short_name": "Rave",
-    "role": 12,
-    "latitude": 40.5012,
-    "longitude": -104.8838,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
   },
   {
     "id": "!787f5d35",
@@ -6424,28 +7513,6 @@
     "hardware_model": null
   },
   {
-    "id": "!c820947c",
-    "long_name": "Governor Solar",
-    "short_name": "GovS",
-    "role": 8,
-    "latitude": 39.714816,
-    "longitude": -105.1459584,
-    "altitude": 1714.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!1bbec1b8",
-    "long_name": "GS_Mesh_BASE 00gs",
-    "short_name": "00gs",
-    "role": 12,
-    "latitude": 38.758,
-    "longitude": -104.8445,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
     "id": "!e54d71aa",
     "long_name": "Meshtastic 71AA",
     "short_name": "71AA",
@@ -6468,39 +7535,6 @@
     "hardware_model": null
   },
   {
-    "id": "!9e9ed918",
-    "long_name": "Echo Charlie Kilo Two ",
-    "short_name": "ECK2",
-    "role": 8,
-    "latitude": 38.2468096,
-    "longitude": -104.6216704,
-    "altitude": 1450.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!e3c2a732",
-    "long_name": "n0d3",
-    "short_name": "📡",
-    "role": 8,
-    "latitude": 38.9808128,
-    "longitude": -104.7789568,
-    "altitude": 2070.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!33691818",
-    "long_name": "N0AD 1818",
-    "short_name": "1818",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -104.8838144,
-    "altitude": 1784.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!1ba69900",
     "long_name": "Meshtastic 9900",
     "short_name": "9900",
@@ -6508,17 +7542,6 @@
     "latitude": null,
     "longitude": null,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!68093609",
-    "long_name": "Tosche Station",
-    "short_name": "Tshe",
-    "role": 12,
-    "latitude": 39.9245312,
-    "longitude": -105.0411008,
-    "altitude": 1620.0,
     "precision": null,
     "hardware_model": null
   },
@@ -6589,17 +7612,6 @@
     "hardware_model": null
   },
   {
-    "id": "!a5c19f91",
-    "long_name": "K5NWZ.com T001",
-    "short_name": "T001",
-    "role": 5,
-    "latitude": 40.417,
-    "longitude": -105.062,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "T_ECHO"
-  },
-  {
     "id": "!24e4694f",
     "long_name": "🄰🅁🄼🄾🅁🄽🄴🅃☣",
     "short_name": "ANET",
@@ -6609,28 +7621,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!7ed3eae4",
-    "long_name": "Meshtastic eae4",
-    "short_name": "eae4",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!6c523894",
-    "long_name": "Meshtastic 2307",
-    "short_name": "2307",
-    "role": 0,
-    "latitude": 38.9808,
-    "longitude": -104.6217,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "T_ECHO_PLUS"
   },
   {
     "id": "!27ca91c7",
@@ -6644,17 +7634,6 @@
     "hardware_model": null
   },
   {
-    "id": "!8487d8ec",
-    "long_name": "CFWg T-Beam",
-    "short_name": "CFWg",
-    "role": 8,
-    "latitude": 38.7304955,
-    "longitude": -104.6880618,
-    "altitude": 1782.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!6a248695",
     "long_name": "WaywardMonkey8695",
     "short_name": "8695",
@@ -6664,17 +7643,6 @@
     "altitude": 1743.0,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!433b0ea8",
-    "long_name": "www.slovakia.travel 🇸🇰",
-    "short_name": "👾",
-    "role": 0,
-    "latitude": 40.5018,
-    "longitude": -105.0266,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "!7084a3a8",
@@ -6699,28 +7667,6 @@
     "hardware_model": null
   },
   {
-    "id": "!a1cc2c7c",
-    "long_name": "craftsmanMOB2",
-    "short_name": "crM2",
-    "role": 0,
-    "latitude": 39.8979072,
-    "longitude": -104.97024,
-    "altitude": 1612.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!69851c00",
-    "long_name": "erie_gooding_common_node",
-    "short_name": "GOOD",
-    "role": 0,
-    "latitude": 40.0294,
-    "longitude": -105.0411,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
     "id": "!a6964030",
     "long_name": "GRG1",
     "short_name": "4030",
@@ -6743,31 +7689,9 @@
     "hardware_model": "RAK3312"
   },
   {
-    "id": "!ea3123b6",
-    "long_name": "Afterlife Actual",
-    "short_name": "A6",
-    "role": 7,
-    "latitude": 38.7186688,
-    "longitude": -104.726528,
-    "altitude": 0.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!8f4b6bb8",
     "long_name": "KesslerHomeMesh",
     "short_name": "🏠",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!43b59808",
-    "long_name": "Meshtastic 9808",
-    "short_name": "9808",
     "role": 0,
     "latitude": null,
     "longitude": null,
@@ -6780,28 +7704,6 @@
     "long_name": "Meshtastic 9b9c",
     "short_name": "9b9c",
     "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!f66af668",
-    "long_name": "Meshtastic f668",
-    "short_name": "f668",
-    "role": 8,
-    "latitude": 38.928384,
-    "longitude": -104.6740992,
-    "altitude": 2067.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!ce287841",
-    "long_name": "BeMesh1",
-    "short_name": "Be1",
-    "role": 8,
     "latitude": null,
     "longitude": null,
     "altitude": null,
@@ -6827,39 +7729,6 @@
     "latitude": 39.91572,
     "longitude": -105.0291099,
     "altitude": 1602.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!72fc24d8",
-    "long_name": "Popsicle",
-    "short_name": "Pop",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!4ed9667a",
-    "long_name": "Terry Bison Ranch Repeater",
-    "short_name": "TBRR",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!10b6aba6",
-    "long_name": "MoorePower aba6",
-    "short_name": "MPa6",
-    "role": 0,
-    "latitude": 39.6099584,
-    "longitude": -104.6740992,
-    "altitude": 1856.0,
     "precision": null,
     "hardware_model": null
   },
@@ -6908,28 +7777,6 @@
     "hardware_model": null
   },
   {
-    "id": "!130ac403",
-    "long_name": "K5NWZ.com T002",
-    "short_name": "T002",
-    "role": 5,
-    "latitude": 40.417,
-    "longitude": -105.062,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "T_ECHO"
-  },
-  {
-    "id": "!ad04d17c",
-    "long_name": "4 Winds Base",
-    "short_name": "4WB",
-    "role": 12,
-    "latitude": 38.8759552,
-    "longitude": -104.726528,
-    "altitude": 1988.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!1de92c88",
     "long_name": "Meshtastic 2C88",
     "short_name": "2C88",
@@ -6963,17 +7810,6 @@
     "hardware_model": null
   },
   {
-    "id": "!da63ea24",
-    "long_name": "Meshtastic ea24",
-    "short_name": "ea24",
-    "role": 8,
-    "latitude": 38.9808128,
-    "longitude": -104.5692416,
-    "altitude": 2165.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!04c6765c",
     "long_name": "NerdHerder01",
     "short_name": "NH01",
@@ -6983,17 +7819,6 @@
     "altitude": 1721.0,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!a3e11cf9",
-    "long_name": "Marthinwurer Solar coloradomesh.org",
-    "short_name": "MrtS",
-    "role": 11,
-    "latitude": 39.61,
-    "longitude": -104.9362,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_SOLAR_NODE"
   },
   {
     "id": "!b3918996",
@@ -7018,17 +7843,6 @@
     "hardware_model": null
   },
   {
-    "id": "!fbd325cf",
-    "long_name": "m25n",
-    "short_name": "m25n",
-    "role": 0,
-    "latitude": 39.8983,
-    "longitude": -105.1197,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "T_ECHO"
-  },
-  {
     "id": "!b9a263a4",
     "long_name": "MESH POTATO ",
     "short_name": "🥔",
@@ -7036,17 +7850,6 @@
     "latitude": 40.1654346,
     "longitude": -105.0706469,
     "altitude": 1539.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!6342cb22",
-    "long_name": "RamblinPancreas_KQ4CEA_01",
-    "short_name": "RP01",
-    "role": 8,
-    "latitude": 40.4488192,
-    "longitude": -105.0935296,
-    "altitude": 1540.0,
     "precision": null,
     "hardware_model": null
   },
@@ -7117,17 +7920,6 @@
     "hardware_model": null
   },
   {
-    "id": "!fd2dc4a4",
-    "long_name": "static node denvermesh.org",
-    "short_name": "void",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!a35b3a60",
     "long_name": "GS_Mesh_TRV1 01gs",
     "short_name": "01gs",
@@ -7146,17 +7938,6 @@
     "latitude": 40.3963904,
     "longitude": -105.1459584,
     "altitude": 1649.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!54946d87",
-    "long_name": "w0wla-solar2",
-    "short_name": "w0w3",
-    "role": 8,
-    "latitude": 38.2468096,
-    "longitude": -104.6740992,
-    "altitude": 1500.0,
     "precision": null,
     "hardware_model": null
   },
@@ -7194,28 +7975,6 @@
     "hardware_model": null
   },
   {
-    "id": "!be1f4697",
-    "long_name": "Bottle_https://coloradomesh.org",
-    "short_name": "Botl",
-    "role": 8,
-    "latitude": 39.8196736,
-    "longitude": -105.1459584,
-    "altitude": 1697.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!eeec22fc",
-    "long_name": "Fast900Trepeater",
-    "short_name": "F9Tr",
-    "role": 0,
-    "latitude": 39.6099584,
-    "longitude": -105.1459584,
-    "altitude": 1736.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!32165be3",
     "long_name": "ArvPrcNullToad",
     "short_name": "nulT",
@@ -7223,17 +7982,6 @@
     "latitude": 39.8721024,
     "longitude": -105.0935296,
     "altitude": 1684.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!dce19e6e",
-    "long_name": "Meshtastic 9E6E",
-    "short_name": "9E6E",
-    "role": 8,
-    "latitude": 38.8235264,
-    "longitude": -104.8313856,
-    "altitude": 1830.0,
     "precision": null,
     "hardware_model": null
   },
@@ -7247,17 +7995,6 @@
     "altitude": 1555.0,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!fda74bb5",
-    "long_name": "centi",
-    "short_name": "c",
-    "role": 0,
-    "latitude": 40.4095,
-    "longitude": -104.6348,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "SEEED_SOLAR_NODE"
   },
   {
     "id": "!c6b95779",
@@ -7278,50 +8015,6 @@
     "latitude": 39.5640832,
     "longitude": -104.8772608,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!62503a96",
-    "long_name": "TR Base 1",
-    "short_name": "TRB1",
-    "role": 1,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!45e7bc66",
-    "long_name": "Old&poorAF",
-    "short_name": "Old1",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!547da4b1",
-    "long_name": "MTDGO-JG",
-    "short_name": "MTJG",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!d7562287",
-    "long_name": "Bacony Base",
-    "short_name": "BACN",
-    "role": 12,
-    "latitude": 39.8721024,
-    "longitude": -104.988672,
-    "altitude": 1634.0,
     "precision": null,
     "hardware_model": null
   },
@@ -7436,17 +8129,6 @@
     "hardware_model": "HELTEC_MESH_NODE_T114"
   },
   {
-    "id": "!e523fb4b",
-    "long_name": "Meshtastic FB4B",
-    "short_name": "FB4B",
-    "role": 8,
-    "latitude": 40.4488192,
-    "longitude": -105.0935296,
-    "altitude": 1535.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!092b168f",
     "long_name": "Meshtastic 7508",
     "short_name": "7508",
@@ -7458,78 +8140,12 @@
     "hardware_model": null
   },
   {
-    "id": "!db291ffc",
-    "long_name": "Montana Man Base",
-    "short_name": "MMB",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!26e31bce",
-    "long_name": "Epsilon_Base6 ",
-    "short_name": "EP_6",
-    "role": 12,
-    "latitude": 39.6587921,
-    "longitude": -105.0933641,
-    "altitude": 1643.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!214e7e28",
-    "long_name": "Taco Bender ",
-    "short_name": "🌮",
-    "role": 1,
-    "latitude": 40.218478,
-    "longitude": -105.255125,
-    "altitude": 1643.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!9e9d174c",
-    "long_name": "Meshtastic 174c",
-    "short_name": "174c",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!ef9d7480",
-    "long_name": "W0WLA solar",
-    "short_name": "w0w2",
-    "role": 12,
-    "latitude": 38.1943808,
-    "longitude": -104.6216704,
-    "altitude": 1487.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!af186bfb",
     "long_name": "2937613307",
     "short_name": "6bfb",
     "role": -1,
     "latitude": 40.1342,
     "longitude": -105.0935,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!700fca9d",
-    "long_name": "TAI-CA9D",
-    "short_name": "TAI4",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
     "altitude": null,
     "precision": null,
     "hardware_model": null
@@ -7546,42 +8162,9 @@
     "hardware_model": null
   },
   {
-    "id": "!a571ccc8",
-    "long_name": "Meshtastic CCC8",
-    "short_name": "CCC8",
-    "role": 8,
-    "latitude": 39.1380992,
-    "longitude": -104.8313856,
-    "altitude": 2280.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!39dcb053",
-    "long_name": " bee ",
-    "short_name": "🐝",
-    "role": 8,
-    "latitude": 39.9245312,
-    "longitude": -104.988672,
-    "altitude": 1534.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!128685e3",
     "long_name": "W0MLP Base",
     "short_name": "WB",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!7a6047a4",
-    "long_name": "JayHome",
-    "short_name": "Jay",
     "role": 0,
     "latitude": null,
     "longitude": null,
@@ -7616,22 +8199,11 @@
     "long_name": "Meshtastic cc19",
     "short_name": "cc19",
     "role": 0,
-    "latitude": 39.9962,
+    "latitude": 39.9963,
     "longitude": -105.1002,
     "altitude": null,
     "precision": null,
     "hardware_model": "SEEED_WIO_TRACKER_L1"
-  },
-  {
-    "id": "!c1526452",
-    "long_name": "Meshtastic 6452",
-    "short_name": "6452",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
   },
   {
     "id": "!02ee442c",
@@ -7652,17 +8224,6 @@
     "latitude": 39.714816,
     "longitude": -105.1459584,
     "altitude": 1789.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!3819c11b",
-    "long_name": "JP Solar Wis",
-    "short_name": "JPSW",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
     "precision": null,
     "hardware_model": null
   },
@@ -7700,28 +8261,6 @@
     "hardware_model": null
   },
   {
-    "id": "!690dc4bc",
-    "long_name": "Nettle (coloradomesh.org)",
-    "short_name": "ntle",
-    "role": 1,
-    "latitude": 40.4488192,
-    "longitude": -105.0935296,
-    "altitude": 1554.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!dde771d5",
-    "long_name": "TOR-Card",
-    "short_name": "TORC",
-    "role": 1,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!756f9434",
     "long_name": "KC9WBD Base",
     "short_name": "9434",
@@ -7737,17 +8276,6 @@
     "long_name": "Node UR2",
     "short_name": "UR2",
     "role": 5,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!666c8a55",
-    "long_name": "Trash Panda",
-    "short_name": "🦝",
-    "role": 8,
     "latitude": null,
     "longitude": null,
     "altitude": null,
@@ -7792,17 +8320,6 @@
     "long_name": "ADHDtastic",
     "short_name": "ADHD",
     "role": 1,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!53fa24c2",
-    "long_name": "Mack",
-    "short_name": "Mack",
-    "role": 0,
     "latitude": null,
     "longitude": null,
     "altitude": null,
@@ -7964,17 +8481,6 @@
     "hardware_model": null
   },
   {
-    "id": "!326ecc6f",
-    "long_name": "Meshtastic cc6f",
-    "short_name": "cc6f",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!d0c20ab3",
     "long_name": "oto city3",
     "short_name": "oto",
@@ -8129,17 +8635,6 @@
     "hardware_model": null
   },
   {
-    "id": "!8b01eeb5",
-    "long_name": "RRSolarNode-1",
-    "short_name": "RRS1",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!433c3b34",
     "long_name": "Bearsnake Solar denvermesh.org",
     "short_name": "BSSO",
@@ -8184,17 +8679,6 @@
     "hardware_model": null
   },
   {
-    "id": "!b2a7c1a4",
-    "long_name": "MacWinBase",
-    "short_name": "Mac5",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!7a9105bf",
     "long_name": "W1DDR-1",
     "short_name": "DDR1",
@@ -8209,17 +8693,6 @@
     "id": "!33544931",
     "long_name": "TR Solar 1 Stanley Canyon",
     "short_name": "TRS1",
-    "role": 12,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!dcc0e447",
-    "long_name": "W1DDR - Southmoor Park",
-    "short_name": "DDR",
     "role": 12,
     "latitude": null,
     "longitude": null,
@@ -8246,17 +8719,6 @@
     "latitude": null,
     "longitude": null,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0e99b5a2",
-    "long_name": "Meshtastic B5A2",
-    "short_name": "B5A2",
-    "role": 8,
-    "latitude": 38.7776512,
-    "longitude": -104.7855104,
-    "altitude": 1774.0,
     "precision": null,
     "hardware_model": null
   },
@@ -8360,17 +8822,6 @@
     "hardware_model": null
   },
   {
-    "id": "!043b376c",
-    "long_name": "0Ld&Po0rAF",
-    "short_name": "OLD3",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!79056fe6",
     "long_name": "Meshtastic 6fe6",
     "short_name": "6fe6",
@@ -8402,28 +8853,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!efe7912b",
-    "long_name": "RJF 912b",
-    "short_name": "912b",
-    "role": 0,
-    "latitude": 39.5575,
-    "longitude": -104.779,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK4631"
-  },
-  {
-    "id": "!9253a2c8",
-    "long_name": "JanRan",
-    "short_name": "JaRa",
-    "role": 8,
-    "latitude": 39.6099584,
-    "longitude": -104.988672,
-    "altitude": 1686.0,
-    "precision": null,
-    "hardware_model": null
   },
   {
     "id": "!9e771f28",
@@ -8479,28 +8908,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": null
-  },
-  {
-    "id": "!02ed8584",
-    "long_name": "MakiNero",
-    "short_name": "🐼",
-    "role": 0,
-    "latitude": 39.6623872,
-    "longitude": -104.988672,
-    "altitude": 1637.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0400d39c",
-    "long_name": "BroncosCountry",
-    "short_name": "d39c",
-    "role": 0,
-    "latitude": 39.61,
-    "longitude": -104.7265,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "!92f0aac2",
@@ -8646,17 +9053,6 @@
     "hardware_model": null
   },
   {
-    "id": "!a08e4ac3",
-    "long_name": "Meshtastic 4ac3",
-    "short_name": "4ac3",
-    "role": 8,
-    "latitude": 39.6623872,
-    "longitude": -104.8838144,
-    "altitude": 1660.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!ebc7efea",
     "long_name": "Meshtastic d8fd",
     "short_name": "d8fd",
@@ -8752,17 +9148,6 @@
     "latitude": 39.6623872,
     "longitude": -104.988672,
     "altitude": 1644.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!1814290f",
-    "long_name": "OmegaMW2",
-    "short_name": "OMW2",
-    "role": 0,
-    "latitude": 39.6588173,
-    "longitude": -105.0933616,
-    "altitude": 1676.0,
     "precision": null,
     "hardware_model": null
   },
@@ -9016,17 +9401,6 @@
     "latitude": null,
     "longitude": null,
     "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!deb613a6",
-    "long_name": "Westfield_base",
-    "short_name": "WFBS",
-    "role": 12,
-    "latitude": 40.5291008,
-    "longitude": -105.1017216,
-    "altitude": 1542.0,
     "precision": null,
     "hardware_model": null
   },
@@ -9332,8 +9706,8 @@
     "long_name": "JBrackmag mobile",
     "short_name": "RAKM",
     "role": 0,
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.0911,
+    "longitude": -104.7921,
     "altitude": null,
     "precision": null,
     "hardware_model": "RAK4631"
@@ -9988,17 +10362,6 @@
     "hardware_model": null
   },
   {
-    "id": "!69823c18",
-    "long_name": "JBRAK v4 SF Server",
-    "short_name": "JSFS",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
     "id": "!1ba22818",
     "long_name": "Meshtastic 2818",
     "short_name": "2818",
@@ -10153,17 +10516,6 @@
     "hardware_model": "RAK4631"
   },
   {
-    "id": "!9fb88b40",
-    "long_name": "Ares_DiamondMW1",
-    "short_name": "AMW1",
-    "role": 0,
-    "latitude": 39.5575296,
-    "longitude": -105.0411008,
-    "altitude": 1657.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
     "id": "!b2a6fb28",
     "long_name": "PBR Streetgang",
     "short_name": "PBR",
@@ -10307,92 +10659,37 @@
     "hardware_model": null
   },
   {
-    "id": "!046cf9b4",
-    "long_name": "Meshtastic f9b4",
-    "short_name": "f9b4",
-    "role": 0,
-    "latitude": 39.8196736,
-    "longitude": -105.1459584,
-    "altitude": 1684.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!99c51612",
-    "long_name": "DJI Test",
-    "short_name": "FLY",
-    "role": 0,
-    "latitude": 39.714816,
-    "longitude": -105.0411008,
-    "altitude": 1630.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!433e2134",
-    "long_name": "Nabla_Operator",
-    "short_name": "2134",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
+    "id": "k5:NV0N V4 Coloradomesh.org",
+    "long_name": "NV0N V4 Coloradomesh.org",
+    "short_name": "XXXX",
+    "role": -1,
+    "latitude": 40.2,
+    "longitude": -105.054,
     "altitude": null,
     "precision": null,
     "hardware_model": null
   },
   {
-    "id": "!1f9ff7b8",
-    "long_name": "Meshtastic f7b8",
-    "short_name": "f7b8",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
+    "id": "!7c5ac808",
+    "long_name": "Meshtastic c808",
+    "short_name": "c808",
+    "role": 1,
+    "latitude": 40.1211,
+    "longitude": -104.9756,
     "altitude": null,
     "precision": null,
-    "hardware_model": null
+    "hardware_model": "HELTEC_WSL_V3"
   },
   {
-    "id": "!db516bc8",
-    "long_name": "Meshtastic 6bc8",
-    "short_name": "Ursb",
+    "id": "!9e9d6658",
+    "long_name": "LindenRidge1",
+    "short_name": "LR1",
     "role": 0,
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.6061,
+    "longitude": -104.9887,
     "altitude": null,
     "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!849c4b30",
-    "long_name": "Meshtastic 4b30",
-    "short_name": "4b30",
-    "role": 8,
-    "latitude": 39.5575296,
-    "longitude": -104.9362432,
-    "altitude": 1804.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!0eb830f2",
-    "long_name": "Mnt Mobile ",
-    "short_name": "OTM",
-    "role": 8,
-    "latitude": 39.714816,
-    "longitude": -105.3032448,
-    "altitude": 2313.0,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!302235c7",
-    "long_name": "Meshtastic 35C7",
-    "short_name": "35C7",
-    "role": 8,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
+    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "!df2a6743",
@@ -10406,26 +10703,15 @@
     "hardware_model": "RAK4631"
   },
   {
-    "id": "!433dcd58",
-    "long_name": "KF5WOR Base",
-    "short_name": "k5",
-    "role": 12,
-    "latitude": 38.1944,
-    "longitude": -105.3032,
+    "id": "!433d3ee8",
+    "long_name": "W5JAK 3ee8",
+    "short_name": "3ee8",
+    "role": 0,
+    "latitude": 40.1342,
+    "longitude": -103.9925,
     "altitude": null,
     "precision": null,
     "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!3f44a024",
-    "long_name": "Rubicon392",
-    "short_name": "R392",
-    "role": 0,
-    "latitude": 39.5051,
-    "longitude": -106.0372,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "RAK3401"
   },
   {
     "id": "!43c0f994",
@@ -10456,17 +10742,6 @@
     "role": 0,
     "latitude": 37.3817,
     "longitude": -105.644,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
-  },
-  {
-    "id": "!9e9d6658",
-    "long_name": "LindenRidge1",
-    "short_name": "LR1",
-    "role": 0,
-    "latitude": 40.6061,
-    "longitude": -104.9887,
     "altitude": null,
     "precision": null,
     "hardware_model": "HELTEC_V3"
@@ -10505,37 +10780,15 @@
     "hardware_model": "PORTDUINO"
   },
   {
-    "id": "!db29d840",
-    "long_name": "Angrath d840 https://denvermesh.org",
-    "short_name": "d840",
-    "role": 0,
-    "latitude": 39.9245,
-    "longitude": -105.146,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "k5:NV0N V4 Coloradomesh.org",
-    "long_name": "NV0N V4 Coloradomesh.org",
-    "short_name": "XXXX",
-    "role": -1,
-    "latitude": 40.2,
-    "longitude": -105.054,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": null
-  },
-  {
-    "id": "!25c2679d",
-    "long_name": "Yamz",
-    "short_name": "YZHQ",
+    "id": "!433dcd58",
+    "long_name": "KF5WOR Base",
+    "short_name": "k5",
     "role": 12,
-    "latitude": 40.4226,
-    "longitude": -104.7003,
+    "latitude": 38.1944,
+    "longitude": -105.3032,
     "altitude": null,
     "precision": null,
-    "hardware_model": "RAK4631"
+    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "!45a35d8c",
@@ -10549,15 +10802,48 @@
     "hardware_model": "HELTEC_VISION_MASTER_E290"
   },
   {
+    "id": "!3f44a024",
+    "long_name": "Rubicon392",
+    "short_name": "R392",
+    "role": 0,
+    "latitude": 39.5051,
+    "longitude": -106.0372,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK3401"
+  },
+  {
+    "id": "!25c2679d",
+    "long_name": "Yamz",
+    "short_name": "YZHQ",
+    "role": 12,
+    "latitude": 40.4226,
+    "longitude": -104.7003,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "RAK4631"
+  },
+  {
     "id": "!8bfce0f7",
     "long_name": "RandMK00 🌌",
     "short_name": "RK00",
     "role": 0,
-    "latitude": 40.7634,
-    "longitude": -105.0411,
+    "latitude": 40.1342,
+    "longitude": -104.9362,
     "altitude": null,
     "precision": null,
     "hardware_model": "SEEED_WIO_TRACKER_L1"
+  },
+  {
+    "id": "!a443363a",
+    "long_name": "Squirrel Ratatoskr",
+    "short_name": "363a",
+    "role": 0,
+    "latitude": null,
+    "longitude": null,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_MESH_NODE_T114"
   },
   {
     "id": "!98c2b876",
@@ -10569,39 +10855,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": "TRACKER_T1000_E"
-  },
-  {
-    "id": "!1ba16844",
-    "long_name": "MountainCat🇺🇸",
-    "short_name": "MTC1",
-    "role": 0,
-    "latitude": 38.9284,
-    "longitude": -104.8314,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!6984f790",
-    "long_name": "NS-f790",
-    "short_name": "NS",
-    "role": 0,
-    "latitude": 39.4527,
-    "longitude": -104.7265,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V4"
-  },
-  {
-    "id": "!433d3ee8",
-    "long_name": "W5JAK 3ee8",
-    "short_name": "3ee8",
-    "role": 0,
-    "latitude": 40.1342,
-    "longitude": -103.9925,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "!bca9bf7c",
@@ -10833,6 +11086,17 @@
     "altitude": null,
     "precision": null,
     "hardware_model": "TRACKER_T1000_E"
+  },
+  {
+    "id": "!db29d840",
+    "long_name": "Angrath d840 https://denvermesh.org",
+    "short_name": "d840",
+    "role": 0,
+    "latitude": 39.9245,
+    "longitude": -105.146,
+    "altitude": null,
+    "precision": null,
+    "hardware_model": "HELTEC_V4"
   },
   {
     "id": "!d36cf0a3",
@@ -11130,28 +11394,6 @@
     "altitude": null,
     "precision": null,
     "hardware_model": "SEEED_SOLAR_NODE"
-  },
-  {
-    "id": "!f6cad86c",
-    "long_name": "W0EPK-44",
-    "short_name": "EPK4",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "T_DECK"
-  },
-  {
-    "id": "!8fc42ca4",
-    "long_name": "🔗MeshCrossway (heltec v3 a)",
-    "short_name": "MX02",
-    "role": 0,
-    "latitude": null,
-    "longitude": null,
-    "altitude": null,
-    "precision": null,
-    "hardware_model": "HELTEC_V3"
   },
   {
     "id": "k5:Starlite Starbright",
