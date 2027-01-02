@@ -9,17 +9,17 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845141,
-    "data_age_seconds": 18,
-    "total_squares": 21286,
-    "point_count": 582628,
+    "generated_at": 1798864011,
+    "data_age_seconds": 59,
+    "total_squares": 21289,
+    "point_count": 582830,
     "coverage_type_counts": {
-      "BIDIR": 8252,
+      "BIDIR": 8260,
       "TX": 848,
       "RX": 1825,
-      "DISC": 4191,
+      "DISC": 4187,
       "DEAD": 224,
-      "DROP": 5946
+      "DROP": 5945
     },
     "type_bits": {
       "BIDIR": 1,
@@ -36,8 +36,8 @@
       "maxLon": -102.2016
     },
     "radio_configs": {
-      "910.525,62.5,7,5": 396276,
-      "910.525,62.5,7,8": 87001,
+      "910.525,62.5,7,5": 396473,
+      "910.525,62.5,7,8": 87006,
       "910.525,62.5,7,6": 1547,
       "918,62.5,5,6": 223,
       "906.4,500,11,8": 78,
@@ -46728,13 +46728,13 @@
         "border_color": "#117a8b",
         "snr": 1.6,
         "timestamp": 1791135878,
-        "count": 11,
+        "count": 12,
         "snr_min": -5.8,
         "snr_max": 9.5,
         "status_mask": 46,
         "first_seen": 1774303103,
-        "noise": 20.1,
-        "effective": 1.09
+        "noise": 18.7,
+        "effective": 1
       },
       {
         "grid_id": "14703_-27340",
@@ -46768,15 +46768,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 0.7,
+        "snr": 0.5,
         "timestamp": 1798759013,
-        "count": 44,
+        "count": 46,
         "snr_min": -8.8,
         "snr_max": 11.5,
         "status_mask": 46,
         "first_seen": 1774303121,
-        "noise": 7.5,
-        "effective": 1.73
+        "noise": 7.2,
+        "effective": 1.74
       },
       {
         "grid_id": "14703_-27341",
@@ -94776,12 +94776,12 @@
         "border_color": "#14522d",
         "snr": 5.4,
         "timestamp": 1798499029,
-        "count": 342,
+        "count": 344,
         "snr_min": -9,
         "snr_max": 12.3,
         "status_mask": 63,
         "first_seen": 1774738599,
-        "noise": 4.7,
+        "noise": 4.8,
         "effective": 1.79
       },
       {
@@ -147528,13 +147528,13 @@
         "border_color": "#14522d",
         "snr": 5,
         "timestamp": 1798481110,
-        "count": 27,
+        "count": 28,
         "snr_min": -6,
         "snr_max": 12,
         "status_mask": 45,
         "first_seen": 1776010109,
         "noise": -0.2,
-        "effective": 1.85
+        "effective": 1.86
       },
       {
         "grid_id": "14785_-27372",
@@ -177745,15 +177745,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.4,
+        "snr": 7.9,
         "timestamp": 1793482370,
-        "count": 19,
+        "count": 28,
         "snr_min": -3.5,
-        "snr_max": 11.8,
+        "snr_max": 12,
         "status_mask": 63,
         "first_seen": 1777081373,
-        "noise": 0.5,
-        "effective": 1.68
+        "noise": 0.4,
+        "effective": 1.79
       },
       {
         "grid_id": "14821_-27360",
@@ -177766,15 +177766,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 9.1,
-        "timestamp": 1781003495,
-        "count": 11,
-        "snr_min": 4.8,
+        "snr": 8,
+        "timestamp": 1798845859,
+        "count": 20,
+        "snr_min": 1.5,
         "snr_max": 11.8,
-        "status_mask": 60,
+        "status_mask": 62,
         "first_seen": 1777081406,
-        "noise": -3,
-        "effective": 1.18
+        "noise": -1.7,
+        "effective": 1.45
       },
       {
         "grid_id": "14821_-27361",
@@ -177784,18 +177784,18 @@
           "north": 40.0194,
           "east": -105.0624
         },
-        "coverage_type": "DISC",
-        "fill_color": "#17a2b8",
-        "border_color": "#117a8b",
-        "snr": 9.1,
-        "timestamp": 1781003462,
-        "count": 5,
-        "snr_min": 8,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 5.7,
+        "timestamp": 1798845715,
+        "count": 8,
+        "snr_min": -1.5,
         "snr_max": 10.3,
-        "status_mask": 40,
+        "status_mask": 45,
         "first_seen": 1777081440,
-        "noise": 0.4,
-        "effective": 0.8
+        "noise": 0.3,
+        "effective": 1.38
       },
       {
         "grid_id": "14740_-27328",
@@ -177847,18 +177847,18 @@
           "north": 40.0221,
           "east": -105.05856
         },
-        "coverage_type": "DISC",
-        "fill_color": "#17a2b8",
-        "border_color": "#117a8b",
-        "snr": 11.5,
-        "timestamp": 1779071421,
-        "count": 6,
-        "snr_min": 10.5,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 10.6,
+        "timestamp": 1798845784,
+        "count": 9,
+        "snr_min": 8.5,
         "snr_max": 12.3,
-        "status_mask": 56,
+        "status_mask": 61,
         "first_seen": 1777083296,
-        "noise": -5,
-        "effective": 1
+        "noise": -3.3,
+        "effective": 1.44
       },
       {
         "grid_id": "14813_-27354",
@@ -181420,15 +181420,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 0.9,
-        "timestamp": 1781003576,
-        "count": 11,
+        "snr": 1.1,
+        "timestamp": 1798845521,
+        "count": 14,
         "snr_min": -4,
         "snr_max": 7.8,
         "status_mask": 21,
         "first_seen": 1777170455,
-        "noise": 2.1,
-        "effective": 2.09
+        "noise": 1.6,
+        "effective": 2.14
       },
       {
         "grid_id": "14820_-27362",
@@ -181441,15 +181441,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 8.5,
-        "timestamp": 1797539872,
-        "count": 8,
-        "snr_min": 4,
+        "snr": 6.6,
+        "timestamp": 1798845544,
+        "count": 12,
+        "snr_min": -6.8,
         "snr_max": 12.3,
         "status_mask": 40,
         "first_seen": 1777170472,
-        "noise": 3.6,
-        "effective": 1.75
+        "noise": 2.4,
+        "effective": 1.83
       },
       {
         "grid_id": "14732_-27333",
@@ -181483,15 +181483,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6.5,
+        "snr": 5.4,
         "timestamp": 1777170521,
-        "count": 11,
-        "snr_min": 2.3,
+        "count": 12,
+        "snr_min": -1.8,
         "snr_max": 10,
         "status_mask": 43,
         "first_seen": 1777170521,
-        "noise": 0.5,
-        "effective": 1.36
+        "noise": 0.4,
+        "effective": 1.42
       },
       {
         "grid_id": "14820_-27361",
@@ -181501,18 +181501,18 @@
           "north": 40.0167,
           "east": -105.0624
         },
-        "coverage_type": "DISC",
-        "fill_color": "#17a2b8",
-        "border_color": "#117a8b",
-        "snr": 3.4,
-        "timestamp": 1781003562,
-        "count": 11,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 4.1,
+        "timestamp": 1798845560,
+        "count": 12,
         "snr_min": -2,
-        "snr_max": 9,
-        "status_mask": 60,
+        "snr_max": 10.8,
+        "status_mask": 61,
         "first_seen": 1777170585,
-        "noise": 1.9,
-        "effective": 1.55
+        "noise": 1.8,
+        "effective": 1.67
       },
       {
         "grid_id": "14728_-27333",
@@ -190723,15 +190723,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 9.8,
+        "snr": 9.6,
         "timestamp": 1778997345,
-        "count": 8,
+        "count": 13,
         "snr_min": -2.5,
         "snr_max": 12.5,
-        "status_mask": 53,
+        "status_mask": 61,
         "first_seen": 1777507021,
-        "noise": -2.1,
-        "effective": 1.13
+        "noise": -1.3,
+        "effective": 1.46
       },
       {
         "grid_id": "14814_-27347",
@@ -193875,7 +193875,7 @@
         "border_color": "#14522d",
         "snr": 2.5,
         "timestamp": 1796501578,
-        "count": 86,
+        "count": 88,
         "snr_min": -8.8,
         "snr_max": 10.8,
         "status_mask": 63,
@@ -196036,15 +196036,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 0.8,
-        "timestamp": 1795581156,
-        "count": 127,
+        "snr": 0.7,
+        "timestamp": 1798857396,
+        "count": 140,
         "snr_min": -11,
         "snr_max": 10.5,
         "status_mask": 47,
         "first_seen": 1777852661,
-        "noise": 2.5,
-        "effective": 1.59
+        "noise": 3.1,
+        "effective": 1.55
       },
       {
         "grid_id": "14788_-27347",
@@ -225625,15 +225625,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.7,
+        "snr": 4.8,
         "timestamp": 1796491818,
-        "count": 63,
+        "count": 66,
         "snr_min": -7.3,
         "snr_max": 11.3,
         "status_mask": 47,
         "first_seen": 1779407121,
-        "noise": 14.1,
-        "effective": 1.9
+        "noise": 13.5,
+        "effective": 1.91
       },
       {
         "grid_id": "14827_-27359",
@@ -225643,18 +225643,18 @@
           "north": 40.0356,
           "east": -105.05472
         },
-        "coverage_type": "DISC",
-        "fill_color": "#17a2b8",
-        "border_color": "#117a8b",
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
         "snr": 4.5,
-        "timestamp": 1798248693,
-        "count": 27,
+        "timestamp": 1798846008,
+        "count": 28,
         "snr_min": -2.8,
         "snr_max": 11,
-        "status_mask": 62,
+        "status_mask": 63,
         "first_seen": 1779407589,
-        "noise": 10.6,
-        "effective": 1.67
+        "noise": 10.3,
+        "effective": 1.71
       },
       {
         "grid_id": "14825_-27359",
@@ -225667,15 +225667,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.9,
-        "timestamp": 1798248638,
-        "count": 57,
+        "snr": 5.1,
+        "timestamp": 1798845970,
+        "count": 61,
         "snr_min": -5.5,
         "snr_max": 12.3,
         "status_mask": 29,
         "first_seen": 1779407625,
-        "noise": 5.9,
-        "effective": 2.05
+        "noise": 5.6,
+        "effective": 2.07
       },
       {
         "grid_id": "14823_-27359",
@@ -225688,15 +225688,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.1,
-        "timestamp": 1795655565,
-        "count": 88,
+        "snr": 7.2,
+        "timestamp": 1798845936,
+        "count": 93,
         "snr_min": -6,
         "snr_max": 12,
         "status_mask": 63,
         "first_seen": 1779407653,
-        "noise": 6.2,
-        "effective": 1.99
+        "noise": 5.8,
+        "effective": 2
       },
       {
         "grid_id": "14814_-27343",
@@ -244420,15 +244420,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.4,
+        "snr": 6.7,
         "timestamp": 1796420795,
-        "count": 13,
-        "snr_min": 0.3,
+        "count": 17,
+        "snr_min": -2.5,
         "snr_max": 12,
         "status_mask": 45,
         "first_seen": 1781738404,
         "noise": -0.2,
-        "effective": 1.92
+        "effective": 1.82
       },
       {
         "grid_id": "14816_-27364",
@@ -244438,18 +244438,18 @@
           "north": 40.0059,
           "east": -105.07392
         },
-        "coverage_type": "DISC",
-        "fill_color": "#17a2b8",
-        "border_color": "#117a8b",
-        "snr": 4.8,
-        "timestamp": 1797613254,
-        "count": 21,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 5.1,
+        "timestamp": 1798845357,
+        "count": 22,
         "snr_min": -4.8,
         "snr_max": 11.5,
-        "status_mask": 28,
+        "status_mask": 29,
         "first_seen": 1781738417,
-        "noise": 5,
-        "effective": 1.95
+        "noise": 4.8,
+        "effective": 2
       },
       {
         "grid_id": "14815_-27364",
@@ -244462,14 +244462,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.9,
+        "snr": 4.1,
         "timestamp": 1796420824,
-        "count": 49,
+        "count": 54,
         "snr_min": -6,
         "snr_max": 12.5,
         "status_mask": 29,
         "first_seen": 1781738438,
-        "noise": 2.4,
+        "noise": 2.2,
         "effective": 2.06
       },
       {
@@ -245241,13 +245241,13 @@
         "border_color": "#14522d",
         "snr": 3.7,
         "timestamp": 1798154050,
-        "count": 154,
+        "count": 158,
         "snr_min": -8.5,
         "snr_max": 11.8,
         "status_mask": 63,
         "first_seen": 1781824705,
-        "noise": 3,
-        "effective": 1.87
+        "noise": 3.2,
+        "effective": 1.86
       },
       {
         "grid_id": "14799_-27342",
@@ -245260,14 +245260,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.3,
+        "snr": 3.2,
         "timestamp": 1798134136,
-        "count": 128,
+        "count": 130,
         "snr_min": -7.5,
         "snr_max": 10.8,
         "status_mask": 47,
         "first_seen": 1781824790,
-        "noise": 1.8,
+        "noise": 1.9,
         "effective": 1.93
       },
       {
@@ -245283,13 +245283,13 @@
         "border_color": "#14522d",
         "snr": 3.9,
         "timestamp": 1798499059,
-        "count": 161,
+        "count": 162,
         "snr_min": -8,
         "snr_max": 11.3,
         "status_mask": 47,
         "first_seen": 1781824890,
         "noise": 13,
-        "effective": 1.76
+        "effective": 1.75
       },
       {
         "grid_id": "14799_-27338",
@@ -245304,13 +245304,13 @@
         "border_color": "#14522d",
         "snr": 4.4,
         "timestamp": 1798499088,
-        "count": 140,
+        "count": 142,
         "snr_min": -7.8,
         "snr_max": 12,
         "status_mask": 63,
         "first_seen": 1781824956,
-        "noise": 10.8,
-        "effective": 1.81
+        "noise": 10.9,
+        "effective": 1.8
       },
       {
         "grid_id": "14799_-27336",
@@ -245323,15 +245323,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.4,
+        "snr": 4.3,
         "timestamp": 1798588578,
-        "count": 140,
+        "count": 144,
         "snr_min": -6.3,
         "snr_max": 12,
         "status_mask": 63,
         "first_seen": 1781824989,
-        "noise": 3.2,
-        "effective": 1.87
+        "noise": 3.4,
+        "effective": 1.86
       },
       {
         "grid_id": "14799_-27335",
@@ -245344,14 +245344,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.5,
+        "snr": 5.3,
         "timestamp": 1798325814,
-        "count": 191,
+        "count": 196,
         "snr_min": -9,
         "snr_max": 12.3,
         "status_mask": 47,
         "first_seen": 1781825010,
-        "noise": 2.5,
+        "noise": 2.7,
         "effective": 1.95
       },
       {
@@ -245367,7 +245367,7 @@
         "border_color": "#14522d",
         "snr": 3.5,
         "timestamp": 1797694372,
-        "count": 353,
+        "count": 354,
         "snr_min": -7.3,
         "snr_max": 11.8,
         "status_mask": 47,
@@ -245387,14 +245387,14 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 3.2,
-        "timestamp": 1798325783,
-        "count": 284,
+        "timestamp": 1798856548,
+        "count": 285,
         "snr_min": -8.8,
         "snr_max": 10.8,
         "status_mask": 63,
         "first_seen": 1781825056,
         "noise": 3.5,
-        "effective": 1.95
+        "effective": 1.96
       },
       {
         "grid_id": "14799_-27331",
@@ -246478,15 +246478,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.3,
+        "snr": 2.3,
         "timestamp": 1796060337,
-        "count": 11,
+        "count": 13,
         "snr_min": -6.5,
         "snr_max": 11,
         "status_mask": 45,
         "first_seen": 1781900568,
         "noise": 8.5,
-        "effective": 1.82
+        "effective": 1.85
       },
       {
         "grid_id": "14799_-27347",
@@ -246501,13 +246501,13 @@
         "border_color": "#117a8b",
         "snr": 3,
         "timestamp": 1796060399,
-        "count": 24,
+        "count": 25,
         "snr_min": -7.8,
         "snr_max": 11,
         "status_mask": 46,
         "first_seen": 1781900603,
-        "noise": 6.5,
-        "effective": 1.75
+        "noise": 6.6,
+        "effective": 1.76
       },
       {
         "grid_id": "14799_-27349",
@@ -250237,15 +250237,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.3,
-        "timestamp": 1798169180,
-        "count": 44,
+        "snr": 5.4,
+        "timestamp": 1798845907,
+        "count": 48,
         "snr_min": -6,
         "snr_max": 11.8,
         "status_mask": 47,
         "first_seen": 1781905742,
-        "noise": 9.5,
-        "effective": 2.02
+        "noise": 8.7,
+        "effective": 2.04
       },
       {
         "grid_id": "14809_-27293",
@@ -250300,14 +250300,14 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 4.7,
-        "timestamp": 1798169227,
-        "count": 70,
+        "snr": 4.8,
+        "timestamp": 1798845956,
+        "count": 76,
         "snr_min": -6.8,
         "snr_max": 12.8,
         "status_mask": 46,
         "first_seen": 1781905772,
-        "noise": 7.6,
+        "noise": 7,
         "effective": 1.97
       },
       {
@@ -272625,13 +272625,13 @@
         "border_color": "#14522d",
         "snr": 3.9,
         "timestamp": 1798488968,
-        "count": 25,
+        "count": 27,
         "snr_min": -4.3,
         "snr_max": 10.3,
         "status_mask": 47,
         "first_seen": 1783953754,
-        "noise": 3,
-        "effective": 1.36
+        "noise": 3.4,
+        "effective": 1.33
       },
       {
         "grid_id": "14791_-27348",
@@ -272644,15 +272644,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4,
+        "snr": 4.2,
         "timestamp": 1798489028,
-        "count": 44,
+        "count": 47,
         "snr_min": -7,
         "snr_max": 10.8,
         "status_mask": 47,
         "first_seen": 1783953791,
-        "noise": 2.4,
-        "effective": 1.68
+        "noise": 2.8,
+        "effective": 1.7
       },
       {
         "grid_id": "14792_-27348",
@@ -272688,13 +272688,13 @@
         "border_color": "#14522d",
         "snr": 6.7,
         "timestamp": 1794176083,
-        "count": 43,
+        "count": 45,
         "snr_min": -2.8,
         "snr_max": 12.3,
         "status_mask": 47,
         "first_seen": 1783953940,
-        "noise": 2.8,
-        "effective": 1.93
+        "noise": 3.1,
+        "effective": 1.89
       },
       {
         "grid_id": "14798_-27348",
@@ -272709,13 +272709,13 @@
         "border_color": "#14522d",
         "snr": 4.3,
         "timestamp": 1794175882,
-        "count": 57,
+        "count": 58,
         "snr_min": -6.8,
         "snr_max": 11.8,
         "status_mask": 47,
         "first_seen": 1783953951,
-        "noise": 3.5,
-        "effective": 2.04
+        "noise": 3.8,
+        "effective": 2
       },
       {
         "grid_id": "14799_-27348",
@@ -272730,13 +272730,13 @@
         "border_color": "#14522d",
         "snr": 0.3,
         "timestamp": 1792109267,
-        "count": 16,
+        "count": 18,
         "snr_min": -5.5,
         "snr_max": 9.3,
         "status_mask": 47,
         "first_seen": 1783953977,
-        "noise": 5.2,
-        "effective": 1.63
+        "noise": 6.4,
+        "effective": 1.56
       },
       {
         "grid_id": "14801_-27339",
@@ -280920,13 +280920,13 @@
         "border_color": "#14522d",
         "snr": 5.5,
         "timestamp": 1798589506,
-        "count": 174,
+        "count": 177,
         "snr_min": -8.3,
         "snr_max": 12,
         "status_mask": 63,
         "first_seen": 1785124249,
-        "noise": 16,
-        "effective": 1.82
+        "noise": 15.9,
+        "effective": 1.8
       },
       {
         "grid_id": "14758_-27343",
@@ -288858,13 +288858,13 @@
         "border_color": "#59359a",
         "snr": 3,
         "timestamp": 1796064745,
-        "count": 8,
+        "count": 9,
         "snr_min": 1.8,
         "snr_max": 4.5,
         "status_mask": 36,
         "first_seen": 1785867367,
-        "noise": 8.5,
-        "effective": 0.75
+        "noise": 7.8,
+        "effective": 0.67
       },
       {
         "grid_id": "14809_-27377",
@@ -290011,15 +290011,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 1.7,
+        "snr": 2,
         "timestamp": 1798845080,
-        "count": 8,
+        "count": 9,
         "snr_min": -4,
         "snr_max": 8,
         "status_mask": 44,
         "first_seen": 1785930361,
-        "noise": 2.4,
-        "effective": 1.25
+        "noise": 2.1,
+        "effective": 1.33
       },
       {
         "grid_id": "14799_-27352",
@@ -290055,13 +290055,13 @@
         "border_color": "#117a8b",
         "snr": 2.5,
         "timestamp": 1796505527,
-        "count": 10,
+        "count": 11,
         "snr_min": -2.8,
         "snr_max": 7.8,
         "status_mask": 46,
         "first_seen": 1785931150,
-        "noise": 0.3,
-        "effective": 1.6
+        "noise": 1,
+        "effective": 1.45
       },
       {
         "grid_id": "14798_-27345",
@@ -303285,13 +303285,13 @@
         "border_color": "#d96b0c",
         "snr": null,
         "timestamp": 1796064776,
-        "count": 3,
+        "count": 4,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 34,
         "first_seen": 1787767076,
-        "noise": 13.7,
-        "effective": 0.67
+        "noise": 11.3,
+        "effective": 0.5
       },
       {
         "grid_id": "14808_-27378",
@@ -311494,15 +311494,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.6,
+        "snr": 3.8,
         "timestamp": 1797124797,
-        "count": 25,
+        "count": 26,
         "snr_min": -4,
         "snr_max": 10.8,
         "status_mask": 45,
         "first_seen": 1788470023,
-        "noise": 2.5,
-        "effective": 1.72
+        "noise": 2.7,
+        "effective": 1.73
       },
       {
         "grid_id": "14794_-27348",
@@ -311515,15 +311515,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.1,
+        "snr": 3.8,
         "timestamp": 1794179845,
-        "count": 29,
+        "count": 32,
         "snr_min": -5,
         "snr_max": 12.3,
         "status_mask": 47,
         "first_seen": 1788470150,
-        "noise": 6.4,
-        "effective": 1.97
+        "noise": 6.9,
+        "effective": 1.91
       },
       {
         "grid_id": "14795_-27348",
@@ -311536,15 +311536,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 2.7,
+        "snr": 1.8,
         "timestamp": 1794178757,
-        "count": 10,
-        "snr_min": -1.8,
+        "count": 12,
+        "snr_min": -2,
         "snr_max": 5,
         "status_mask": 46,
         "first_seen": 1788470184,
-        "noise": 16.8,
-        "effective": 1.2
+        "noise": 15.3,
+        "effective": 1.17
       },
       {
         "grid_id": "14796_-27349",
@@ -311559,13 +311559,13 @@
         "border_color": "#14522d",
         "snr": 3.8,
         "timestamp": 1794176149,
-        "count": 16,
+        "count": 17,
         "snr_min": -5.5,
         "snr_max": 10.5,
-        "status_mask": 45,
+        "status_mask": 47,
         "first_seen": 1788470213,
-        "noise": 5.5,
-        "effective": 1.81
+        "noise": 5.6,
+        "effective": 1.82
       },
       {
         "grid_id": "14798_-27349",
@@ -311578,15 +311578,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.3,
+        "snr": -0.3,
         "timestamp": 1797212426,
-        "count": 4,
-        "snr_min": -1,
+        "count": 5,
+        "snr_min": -9.5,
         "snr_max": 9.5,
         "status_mask": 37,
         "first_seen": 1788470276,
-        "noise": 21.3,
-        "effective": 1.25
+        "noise": 19,
+        "effective": 1.4
       },
       {
         "grid_id": "14798_-27350",
@@ -346104,13 +346104,13 @@
         "border_color": "#14522d",
         "snr": 3.7,
         "timestamp": 1796783490,
-        "count": 238,
+        "count": 239,
         "snr_min": -9.5,
         "snr_max": 12.3,
         "status_mask": 47,
         "first_seen": 1789858502,
         "noise": 2.2,
-        "effective": 1.87
+        "effective": 1.86
       },
       {
         "grid_id": "14800_-27326",
@@ -346356,13 +346356,13 @@
         "border_color": "#14522d",
         "snr": 3.5,
         "timestamp": 1798325845,
-        "count": 106,
+        "count": 107,
         "snr_min": -8.8,
         "snr_max": 11,
         "status_mask": 47,
         "first_seen": 1789866030,
         "noise": 6.7,
-        "effective": 1.77
+        "effective": 1.78
       },
       {
         "grid_id": "14781_-27346",
@@ -348938,13 +348938,13 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 8,
-        "timestamp": 1798743881,
-        "count": 952,
+        "timestamp": 1798856267,
+        "count": 961,
         "snr_min": -10,
         "snr_max": 13,
         "status_mask": 63,
         "first_seen": 1790004102,
-        "noise": 2.6,
+        "noise": 2.7,
         "effective": 2.03
       },
       {
@@ -350911,14 +350911,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.5,
-        "timestamp": 1798588481,
-        "count": 331,
-        "snr_min": -9.8,
+        "snr": 2.4,
+        "timestamp": 1798856464,
+        "count": 344,
+        "snr_min": -10,
         "snr_max": 12,
         "status_mask": 47,
         "first_seen": 1790210993,
-        "noise": 2.8,
+        "noise": 3,
         "effective": 1.81
       },
       {
@@ -350933,14 +350933,14 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 6,
-        "timestamp": 1798499212,
-        "count": 305,
+        "timestamp": 1798856402,
+        "count": 308,
         "snr_min": -7.3,
         "snr_max": 12.5,
         "status_mask": 63,
         "first_seen": 1790211021,
         "noise": 2.9,
-        "effective": 1.99
+        "effective": 1.98
       },
       {
         "grid_id": "14797_-27331",
@@ -350954,13 +350954,13 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 9.1,
-        "timestamp": 1798682318,
-        "count": 568,
+        "timestamp": 1798856351,
+        "count": 578,
         "snr_min": -8.3,
         "snr_max": 12.8,
         "status_mask": 63,
         "first_seen": 1790211056,
-        "noise": 3,
+        "noise": 3.1,
         "effective": 2.02
       },
       {
@@ -367629,13 +367629,13 @@
         "border_color": "#14522d",
         "snr": 1.9,
         "timestamp": 1796505511,
-        "count": 5,
+        "count": 6,
         "snr_min": -1.8,
         "snr_max": 4.5,
-        "status_mask": 37,
+        "status_mask": 39,
         "first_seen": 1791322476,
-        "noise": 2.6,
-        "effective": 1.8
+        "noise": 3.3,
+        "effective": 1.83
       },
       {
         "grid_id": "14797_-27339",
@@ -436756,18 +436756,18 @@
           "north": 40.0059,
           "east": -105.06624
         },
-        "coverage_type": "DROP",
-        "fill_color": "#bd2130",
-        "border_color": "#8b101b",
-        "snr": null,
-        "timestamp": 1797529960,
-        "count": 1,
-        "snr_min": null,
-        "snr_max": null,
-        "status_mask": 32,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 4.5,
+        "timestamp": 1798845187,
+        "count": 5,
+        "snr_min": 1.3,
+        "snr_max": 7.5,
+        "status_mask": 37,
         "first_seen": 1797529960,
-        "noise": 2,
-        "effective": 0
+        "noise": 0.4,
+        "effective": 1.8
       },
       {
         "grid_id": "14815_-27362",
@@ -436777,18 +436777,18 @@
           "north": 40.0032,
           "east": -105.06624
         },
-        "coverage_type": "RX",
-        "fill_color": "#6f42c1",
-        "border_color": "#59359a",
-        "snr": 3.3,
-        "timestamp": 1797530029,
-        "count": 4,
-        "snr_min": 3.3,
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": -0.1,
+        "timestamp": 1798845270,
+        "count": 7,
+        "snr_min": -5.3,
         "snr_max": 3.3,
-        "status_mask": 36,
+        "status_mask": 46,
         "first_seen": 1797529995,
-        "noise": 2.8,
-        "effective": 1
+        "noise": 1.6,
+        "effective": 1.43
       },
       {
         "grid_id": "14832_-27329",
@@ -447058,6 +447058,69 @@
         "first_seen": 1798845108,
         "noise": 0,
         "effective": 2
+      },
+      {
+        "grid_id": "14815_-27363",
+        "bounds": {
+          "south": 40.0005,
+          "west": -105.07392,
+          "north": 40.0032,
+          "east": -105.07008
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 7.3,
+        "timestamp": 1798845315,
+        "count": 6,
+        "snr_min": 3.3,
+        "snr_max": 9.8,
+        "status_mask": 39,
+        "first_seen": 1798845284,
+        "noise": 0,
+        "effective": 1.83
+      },
+      {
+        "grid_id": "14825_-27360",
+        "bounds": {
+          "south": 40.0275,
+          "west": -105.0624,
+          "north": 40.0302,
+          "east": -105.05856
+        },
+        "coverage_type": "RX",
+        "fill_color": "#6f42c1",
+        "border_color": "#59359a",
+        "snr": 6.9,
+        "timestamp": 1798846134,
+        "count": 2,
+        "snr_min": 4,
+        "snr_max": 9.8,
+        "status_mask": 4,
+        "first_seen": 1798846134,
+        "noise": 0,
+        "effective": 2
+      },
+      {
+        "grid_id": "14825_-27361",
+        "bounds": {
+          "south": 40.0275,
+          "west": -105.06624,
+          "north": 40.0302,
+          "east": -105.0624
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 4.9,
+        "timestamp": 1798846152,
+        "count": 9,
+        "snr_min": -3.5,
+        "snr_max": 11.5,
+        "status_mask": 5,
+        "first_seen": 1798846152,
+        "noise": 0,
+        "effective": 2.11
       }
     ]
   },
@@ -447070,8 +447133,8 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845142,
-    "data_age_seconds": 165474,
+    "generated_at": 1798864011,
+    "data_age_seconds": 184343,
     "total_squares": 819,
     "point_count": 1108,
     "coverage_type_counts": {
@@ -464310,8 +464373,8 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845142,
-    "data_age_seconds": 6797,
+    "generated_at": 1798864012,
+    "data_age_seconds": 25667,
     "total_squares": 7896,
     "point_count": 103289,
     "coverage_type_counts": {
@@ -630173,15 +630236,15 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845143,
-    "data_age_seconds": 173172,
-    "total_squares": 2309,
-    "point_count": 14287,
+    "generated_at": 1798864013,
+    "data_age_seconds": 9297,
+    "total_squares": 2312,
+    "point_count": 14338,
     "coverage_type_counts": {
       "BIDIR": 411,
       "TX": 58,
       "RX": 63,
-      "DISC": 284,
+      "DISC": 287,
       "DEAD": 34,
       "DROP": 1459
     },
@@ -630200,7 +630263,7 @@
       "maxLon": -105.74976
     },
     "radio_configs": {
-      "910.525,62.5,7,5": 8279,
+      "910.525,62.5,7,5": 8330,
       "910.525,62.5,7,8": 2856,
       "910.525,62.5,7,6": 1131,
       "910.525,500,7,5": 27
@@ -634774,14 +634837,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 8.1,
+        "snr": 8,
         "timestamp": 1796172437,
-        "count": 54,
+        "count": 56,
         "snr_min": -3.5,
         "snr_max": 12.3,
         "status_mask": 61,
         "first_seen": 1777495659,
-        "noise": 5.1,
+        "noise": 4.7,
         "effective": 1.89
       },
       {
@@ -647143,15 +647206,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.1,
+        "snr": 4.4,
         "timestamp": 1798066170,
-        "count": 106,
+        "count": 114,
         "snr_min": -8.8,
         "snr_max": 13.5,
         "status_mask": 63,
         "first_seen": 1781480423,
-        "noise": 1.5,
-        "effective": 1.48
+        "noise": 1,
+        "effective": 1.52
       },
       {
         "grid_id": "14677_-27618",
@@ -647166,13 +647229,13 @@
         "border_color": "#14522d",
         "snr": 5.5,
         "timestamp": 1798066528,
-        "count": 196,
+        "count": 207,
         "snr_min": -10.8,
         "snr_max": 14,
         "status_mask": 63,
         "first_seen": 1781480486,
-        "noise": 2.4,
-        "effective": 1.71
+        "noise": 2,
+        "effective": 1.72
       },
       {
         "grid_id": "14678_-27617",
@@ -647206,14 +647269,14 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 11,
-        "timestamp": 1781480585,
-        "count": 1,
-        "snr_min": 11,
+        "snr": 8.3,
+        "timestamp": 1798854537,
+        "count": 2,
+        "snr_min": 5.5,
         "snr_max": 11,
         "status_mask": 8,
         "first_seen": 1781480585,
-        "noise": 1,
+        "noise": -3,
         "effective": 2
       },
       {
@@ -647290,14 +647353,14 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 4.8,
-        "timestamp": 1781482957,
-        "count": 3,
+        "snr": 5.6,
+        "timestamp": 1798854426,
+        "count": 4,
         "snr_min": -1.8,
         "snr_max": 12.5,
         "status_mask": 12,
         "first_seen": 1781480700,
-        "noise": -2,
+        "noise": -3.3,
         "effective": 2
       },
       {
@@ -647332,15 +647395,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 8.6,
-        "timestamp": 1798404229,
-        "count": 8,
-        "snr_min": 0.5,
-        "snr_max": 11.3,
+        "snr": 6,
+        "timestamp": 1798854278,
+        "count": 14,
+        "snr_min": -8.8,
+        "snr_max": 12,
         "status_mask": 44,
         "first_seen": 1781480803,
-        "noise": 1.3,
-        "effective": 1.75
+        "noise": -1.9,
+        "effective": 1.86
       },
       {
         "grid_id": "14667_-27610",
@@ -647605,15 +647668,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 6.9,
-        "timestamp": 1798404266,
-        "count": 14,
-        "snr_min": -3.8,
+        "snr": 6.1,
+        "timestamp": 1798854352,
+        "count": 25,
+        "snr_min": -5,
         "snr_max": 11.8,
-        "status_mask": 28,
+        "status_mask": 60,
         "first_seen": 1781482858,
-        "noise": 1.7,
-        "effective": 1.93
+        "noise": -2.2,
+        "effective": 1.88
       },
       {
         "grid_id": "14668_-27607",
@@ -678694,6 +678757,69 @@
         "first_seen": 1798399163,
         "noise": 0,
         "effective": 0
+      },
+      {
+        "grid_id": "14668_-27608",
+        "bounds": {
+          "south": 39.6036,
+          "west": -106.01472,
+          "north": 39.6063,
+          "east": -106.01088
+        },
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": 12,
+        "timestamp": 1798854389,
+        "count": 1,
+        "snr_min": 12,
+        "snr_max": 12,
+        "status_mask": 8,
+        "first_seen": 1798854389,
+        "noise": -7,
+        "effective": 2
+      },
+      {
+        "grid_id": "14674_-27612",
+        "bounds": {
+          "south": 39.6198,
+          "west": -106.03008,
+          "north": 39.6225,
+          "east": -106.02624
+        },
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": 7.3,
+        "timestamp": 1798854463,
+        "count": 7,
+        "snr_min": 0.8,
+        "snr_max": 12.5,
+        "status_mask": 8,
+        "first_seen": 1798854463,
+        "noise": -8,
+        "effective": 2
+      },
+      {
+        "grid_id": "14676_-27614",
+        "bounds": {
+          "south": 39.6252,
+          "west": -106.03776,
+          "north": 39.6279,
+          "east": -106.03392
+        },
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": 7.3,
+        "timestamp": 1798854500,
+        "count": 3,
+        "snr_min": 3.5,
+        "snr_max": 11.3,
+        "status_mask": 8,
+        "first_seen": 1798854500,
+        "noise": -7,
+        "effective": 2
       }
     ]
   },
@@ -678706,17 +678832,17 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845145,
-    "data_age_seconds": 286,
-    "total_squares": 14515,
-    "point_count": 225753,
+    "generated_at": 1798864014,
+    "data_age_seconds": 9310,
+    "total_squares": 14527,
+    "point_count": 226200,
     "coverage_type_counts": {
-      "BIDIR": 5759,
-      "TX": 547,
-      "RX": 689,
-      "DISC": 2767,
+      "BIDIR": 5771,
+      "TX": 546,
+      "RX": 690,
+      "DISC": 2769,
       "DEAD": 134,
-      "DROP": 4619
+      "DROP": 4617
     },
     "type_bits": {
       "BIDIR": 1,
@@ -678733,8 +678859,8 @@
       "maxLon": -103.33056
     },
     "radio_configs": {
-      "910.525,62.5,7,5": 170745,
-      "910.525,62.5,7,8": 7010,
+      "910.525,62.5,7,5": 171087,
+      "910.525,62.5,7,8": 7115,
       "910.525,62.5,7,6": 450,
       "908,62.5,7,5": 35,
       "918,62.5,5,6": 28,
@@ -678964,15 +679090,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.1,
-        "timestamp": 1797373841,
-        "count": 73,
+        "snr": 6.5,
+        "timestamp": 1798854529,
+        "count": 83,
         "snr_min": -3.3,
         "snr_max": 13.3,
-        "status_mask": 61,
+        "status_mask": 63,
         "first_seen": 1774708196,
         "noise": 7.2,
-        "effective": 1.99
+        "effective": 1.98
       },
       {
         "grid_id": "15007_-27270",
@@ -678985,15 +679111,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 8.1,
-        "timestamp": 1796245672,
-        "count": 19,
+        "snr": 8.2,
+        "timestamp": 1798854464,
+        "count": 20,
         "snr_min": -3.8,
         "snr_max": 13.3,
         "status_mask": 29,
         "first_seen": 1774708295,
-        "noise": 9.6,
-        "effective": 2.16
+        "noise": 9.4,
+        "effective": 2.2
       },
       {
         "grid_id": "15007_-27269",
@@ -682830,12 +682956,12 @@
         "border_color": "#14522d",
         "snr": 4.6,
         "timestamp": 1797968950,
-        "count": 164,
+        "count": 166,
         "snr_min": -7,
         "snr_max": 11.8,
         "status_mask": 63,
         "first_seen": 1774727615,
-        "noise": 6.9,
+        "noise": 7,
         "effective": 2.06
       },
       {
@@ -682891,9 +683017,9 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6.1,
+        "snr": 6.2,
         "timestamp": 1796958525,
-        "count": 77,
+        "count": 81,
         "snr_min": -3,
         "snr_max": 11,
         "status_mask": 63,
@@ -682933,14 +683059,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.5,
+        "snr": 5.4,
         "timestamp": 1796741101,
-        "count": 146,
+        "count": 147,
         "snr_min": -6,
         "snr_max": 11.8,
         "status_mask": 63,
         "first_seen": 1774727697,
-        "noise": 8.1,
+        "noise": 8.2,
         "effective": 2.1
       },
       {
@@ -682956,7 +683082,7 @@
         "border_color": "#14522d",
         "snr": 4.5,
         "timestamp": 1797913052,
-        "count": 105,
+        "count": 106,
         "snr_min": -5.3,
         "snr_max": 12,
         "status_mask": 63,
@@ -683017,15 +683143,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6.9,
-        "timestamp": 1796958398,
-        "count": 100,
+        "snr": 6.8,
+        "timestamp": 1798854141,
+        "count": 101,
         "snr_min": -8.5,
         "snr_max": 12.3,
         "status_mask": 63,
         "first_seen": 1774727764,
-        "noise": 8.2,
-        "effective": 2.04
+        "noise": 8.3,
+        "effective": 2.05
       },
       {
         "grid_id": "14992_-27282",
@@ -683059,15 +683185,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.4,
+        "snr": 5.3,
         "timestamp": 1797901790,
-        "count": 90,
+        "count": 93,
         "snr_min": -5,
         "snr_max": 11.3,
         "status_mask": 47,
         "first_seen": 1774727797,
-        "noise": 8.3,
-        "effective": 2.17
+        "noise": 8.6,
+        "effective": 2.16
       },
       {
         "grid_id": "14993_-27285",
@@ -683082,7 +683208,7 @@
         "border_color": "#14522d",
         "snr": 5.1,
         "timestamp": 1798826504,
-        "count": 260,
+        "count": 261,
         "snr_min": -8.3,
         "snr_max": 11.5,
         "status_mask": 63,
@@ -683103,12 +683229,12 @@
         "border_color": "#14522d",
         "snr": 4.9,
         "timestamp": 1796053511,
-        "count": 127,
+        "count": 129,
         "snr_min": -9,
         "snr_max": 12.5,
         "status_mask": 63,
         "first_seen": 1774727830,
-        "noise": 7.9,
+        "noise": 8,
         "effective": 2.04
       },
       {
@@ -683122,14 +683248,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.8,
+        "snr": 4.6,
         "timestamp": 1798826534,
-        "count": 82,
+        "count": 85,
         "snr_min": -7,
         "snr_max": 10.8,
         "status_mask": 63,
         "first_seen": 1774727844,
-        "noise": 7.1,
+        "noise": 7.5,
         "effective": 1.96
       },
       {
@@ -683185,14 +683311,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.5,
+        "snr": 5.3,
         "timestamp": 1797968650,
-        "count": 90,
+        "count": 93,
         "snr_min": -7.3,
         "snr_max": 12,
         "status_mask": 63,
         "first_seen": 1774727871,
-        "noise": 8.5,
+        "noise": 8.8,
         "effective": 2
       },
       {
@@ -683229,13 +683355,13 @@
         "border_color": "#14522d",
         "snr": 6.2,
         "timestamp": 1796053613,
-        "count": 68,
+        "count": 69,
         "snr_min": -6.3,
         "snr_max": 11,
         "status_mask": 63,
         "first_seen": 1774727930,
         "noise": 6.3,
-        "effective": 1.93
+        "effective": 1.9
       },
       {
         "grid_id": "14992_-27295",
@@ -683250,12 +683376,12 @@
         "border_color": "#14522d",
         "snr": 4.1,
         "timestamp": 1797901944,
-        "count": 80,
+        "count": 81,
         "snr_min": -2.5,
         "snr_max": 11.3,
         "status_mask": 63,
         "first_seen": 1774727937,
-        "noise": 7.7,
+        "noise": 7.8,
         "effective": 1.81
       },
       {
@@ -691944,7 +692070,7 @@
         "border_color": "#14522d",
         "snr": 4.7,
         "timestamp": 1797110570,
-        "count": 98,
+        "count": 99,
         "snr_min": -7,
         "snr_max": 11.3,
         "status_mask": 63,
@@ -692049,13 +692175,13 @@
         "border_color": "#14522d",
         "snr": 6.7,
         "timestamp": 1797901750,
-        "count": 101,
+        "count": 104,
         "snr_min": -4.3,
         "snr_max": 12,
         "status_mask": 63,
         "first_seen": 1774876554,
-        "noise": 7.3,
-        "effective": 2.14
+        "noise": 7.4,
+        "effective": 2.13
       },
       {
         "grid_id": "14970_-27367",
@@ -692111,14 +692237,14 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 4.9,
-        "timestamp": 1796958368,
-        "count": 116,
+        "timestamp": 1798854110,
+        "count": 117,
         "snr_min": -7.3,
         "snr_max": 11,
         "status_mask": 47,
         "first_seen": 1774876594,
-        "noise": 6.4,
-        "effective": 2.04
+        "noise": 6.5,
+        "effective": 2.05
       },
       {
         "grid_id": "14970_-27365",
@@ -692280,13 +692406,13 @@
         "border_color": "#14522d",
         "snr": 4.8,
         "timestamp": 1797901883,
-        "count": 98,
+        "count": 99,
         "snr_min": -5.8,
         "snr_max": 11,
         "status_mask": 63,
         "first_seen": 1774876755,
         "noise": 8.7,
-        "effective": 1.98
+        "effective": 1.96
       },
       {
         "grid_id": "14992_-27293",
@@ -692299,14 +692425,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6.6,
+        "snr": 6.5,
         "timestamp": 1798826595,
-        "count": 85,
+        "count": 88,
         "snr_min": -8,
         "snr_max": 11.3,
         "status_mask": 47,
         "first_seen": 1774876763,
-        "noise": 7,
+        "noise": 7.5,
         "effective": 2.15
       },
       {
@@ -692341,14 +692467,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.5,
+        "snr": 2.4,
         "timestamp": 1797912792,
-        "count": 74,
+        "count": 75,
         "snr_min": -6.3,
         "snr_max": 9.3,
         "status_mask": 47,
         "first_seen": 1774876815,
-        "noise": 7.3,
+        "noise": 7.4,
         "effective": 2.11
       },
       {
@@ -692362,15 +692488,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.7,
-        "timestamp": 1797110906,
-        "count": 82,
+        "snr": 3.8,
+        "timestamp": 1798853917,
+        "count": 85,
         "snr_min": -6,
         "snr_max": 10.5,
         "status_mask": 45,
         "first_seen": 1774876824,
         "noise": 8.4,
-        "effective": 2.17
+        "effective": 2.18
       },
       {
         "grid_id": "14965_-27362",
@@ -692404,15 +692530,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.8,
-        "timestamp": 1797110938,
-        "count": 64,
+        "snr": 2.7,
+        "timestamp": 1798853886,
+        "count": 65,
         "snr_min": -7,
         "snr_max": 9.8,
         "status_mask": 63,
         "first_seen": 1774876855,
         "noise": 9.5,
-        "effective": 2.03
+        "effective": 2.05
       },
       {
         "grid_id": "14992_-27301",
@@ -692425,15 +692551,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.3,
+        "snr": 3.4,
         "timestamp": 1797912747,
-        "count": 69,
+        "count": 72,
         "snr_min": -7.3,
         "snr_max": 9.3,
         "status_mask": 47,
         "first_seen": 1774876863,
         "noise": 9.1,
-        "effective": 2.12
+        "effective": 2.08
       },
       {
         "grid_id": "14965_-27361",
@@ -692509,15 +692635,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.5,
+        "snr": 5.4,
         "timestamp": 1797912716,
-        "count": 72,
+        "count": 75,
         "snr_min": -9,
         "snr_max": 11,
         "status_mask": 31,
         "first_seen": 1774876895,
-        "noise": 7.8,
-        "effective": 2.17
+        "noise": 8,
+        "effective": 2.16
       },
       {
         "grid_id": "14992_-27304",
@@ -692530,15 +692656,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.5,
+        "snr": 3.4,
         "timestamp": 1797110981,
-        "count": 64,
+        "count": 67,
         "snr_min": -8,
         "snr_max": 10.8,
         "status_mask": 47,
         "first_seen": 1774876903,
         "noise": 7.8,
-        "effective": 2.14
+        "effective": 2.13
       },
       {
         "grid_id": "14965_-27359",
@@ -692572,14 +692698,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.3,
+        "snr": 2.2,
         "timestamp": 1791573057,
-        "count": 72,
+        "count": 73,
         "snr_min": -6.8,
         "snr_max": 9.5,
         "status_mask": 47,
         "first_seen": 1774876915,
-        "noise": 5.9,
+        "noise": 6,
         "effective": 2.01
       },
       {
@@ -692593,15 +692719,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.7,
-        "timestamp": 1797111011,
-        "count": 97,
+        "snr": 3.8,
+        "timestamp": 1798853811,
+        "count": 99,
         "snr_min": -5,
         "snr_max": 11.8,
         "status_mask": 63,
         "first_seen": 1774876928,
-        "noise": 7.9,
-        "effective": 2.09
+        "noise": 8,
+        "effective": 2.1
       },
       {
         "grid_id": "14965_-27358",
@@ -692616,7 +692742,7 @@
         "border_color": "#14522d",
         "snr": 2.3,
         "timestamp": 1798337451,
-        "count": 264,
+        "count": 265,
         "snr_min": -9,
         "snr_max": 11.5,
         "status_mask": 47,
@@ -692656,15 +692782,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.2,
+        "snr": 1.3,
         "timestamp": 1798337422,
-        "count": 148,
+        "count": 150,
         "snr_min": -6.8,
         "snr_max": 11,
         "status_mask": 47,
         "first_seen": 1774876965,
-        "noise": 5,
-        "effective": 1.28
+        "noise": 5.1,
+        "effective": 1.27
       },
       {
         "grid_id": "14965_-27356",
@@ -692677,15 +692803,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.1,
+        "snr": 2.4,
         "timestamp": 1798795618,
-        "count": 298,
+        "count": 310,
         "snr_min": -9.5,
         "snr_max": 11.8,
         "status_mask": 47,
         "first_seen": 1774876984,
-        "noise": 3.4,
-        "effective": 1.77
+        "noise": 3.5,
+        "effective": 1.78
       },
       {
         "grid_id": "14992_-27308",
@@ -692698,9 +692824,9 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.3,
+        "snr": 2.6,
         "timestamp": 1797912645,
-        "count": 67,
+        "count": 70,
         "snr_min": -4.8,
         "snr_max": 9,
         "status_mask": 47,
@@ -692742,12 +692868,12 @@
         "border_color": "#14522d",
         "snr": 3.4,
         "timestamp": 1798795586,
-        "count": 272,
+        "count": 276,
         "snr_min": -8.5,
         "snr_max": 12,
         "status_mask": 47,
         "first_seen": 1774877017,
-        "noise": 4.4,
+        "noise": 4.3,
         "effective": 1.97
       },
       {
@@ -692761,14 +692887,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.7,
+        "snr": 1.8,
         "timestamp": 1797968371,
-        "count": 61,
+        "count": 63,
         "snr_min": -4.5,
         "snr_max": 7,
         "status_mask": 47,
         "first_seen": 1774877021,
-        "noise": 8.1,
+        "noise": 8.3,
         "effective": 1.97
       },
       {
@@ -692784,7 +692910,7 @@
         "border_color": "#14522d",
         "snr": 3.4,
         "timestamp": 1798763485,
-        "count": 180,
+        "count": 184,
         "snr_min": -8,
         "snr_max": 11.8,
         "status_mask": 47,
@@ -692804,14 +692930,14 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 2.7,
-        "timestamp": 1797111096,
-        "count": 83,
+        "timestamp": 1798853750,
+        "count": 84,
         "snr_min": -6.5,
         "snr_max": 9.3,
         "status_mask": 47,
         "first_seen": 1774877036,
         "noise": 7.5,
-        "effective": 2.08
+        "effective": 2.1
       },
       {
         "grid_id": "14965_-27352",
@@ -692824,14 +692950,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.6,
+        "snr": 3.7,
         "timestamp": 1798795556,
-        "count": 235,
+        "count": 239,
         "snr_min": -7.5,
         "snr_max": 12,
         "status_mask": 47,
         "first_seen": 1774877050,
-        "noise": 5.1,
+        "noise": 5,
         "effective": 1.95
       },
       {
@@ -692847,13 +692973,13 @@
         "border_color": "#14522d",
         "snr": 1,
         "timestamp": 1797912603,
-        "count": 45,
+        "count": 47,
         "snr_min": -5,
         "snr_max": 6,
         "status_mask": 47,
         "first_seen": 1774877054,
-        "noise": 6.9,
-        "effective": 1.82
+        "noise": 6.8,
+        "effective": 1.83
       },
       {
         "grid_id": "14965_-27351",
@@ -692866,9 +692992,9 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.5,
+        "snr": 3.6,
         "timestamp": 1798763519,
-        "count": 212,
+        "count": 218,
         "snr_min": -9,
         "snr_max": 12,
         "status_mask": 47,
@@ -692910,7 +693036,7 @@
         "border_color": "#14522d",
         "snr": 4.6,
         "timestamp": 1798795525,
-        "count": 292,
+        "count": 293,
         "snr_min": -10,
         "snr_max": 12,
         "status_mask": 47,
@@ -692929,15 +693055,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 0.8,
+        "snr": 0.9,
         "timestamp": 1797912542,
-        "count": 130,
+        "count": 138,
         "snr_min": -8.3,
         "snr_max": 9.3,
         "status_mask": 63,
         "first_seen": 1774877088,
-        "noise": 5.4,
-        "effective": 1.75
+        "noise": 5.5,
+        "effective": 1.73
       },
       {
         "grid_id": "14965_-27348",
@@ -692952,7 +693078,7 @@
         "border_color": "#14522d",
         "snr": 3.8,
         "timestamp": 1798337237,
-        "count": 385,
+        "count": 386,
         "snr_min": -8,
         "snr_max": 11.8,
         "status_mask": 47,
@@ -692973,7 +693099,7 @@
         "border_color": "#14522d",
         "snr": 4.6,
         "timestamp": 1798795483,
-        "count": 513,
+        "count": 520,
         "snr_min": -7,
         "snr_max": 12.3,
         "status_mask": 47,
@@ -692994,13 +693120,13 @@
         "border_color": "#14522d",
         "snr": 5.7,
         "timestamp": 1798763663,
-        "count": 451,
+        "count": 455,
         "snr_min": -8,
         "snr_max": 12.3,
         "status_mask": 47,
         "first_seen": 1774877131,
         "noise": 4.4,
-        "effective": 2.06
+        "effective": 2.05
       },
       {
         "grid_id": "14992_-27316",
@@ -693036,7 +693162,7 @@
         "border_color": "#14522d",
         "snr": 5.1,
         "timestamp": 1798795453,
-        "count": 498,
+        "count": 502,
         "snr_min": -10,
         "snr_max": 12.5,
         "status_mask": 63,
@@ -693057,7 +693183,7 @@
         "border_color": "#14522d",
         "snr": 4.4,
         "timestamp": 1798734524,
-        "count": 370,
+        "count": 375,
         "snr_min": -8.8,
         "snr_max": 11.8,
         "status_mask": 47,
@@ -693141,12 +693267,12 @@
         "border_color": "#14522d",
         "snr": 5.2,
         "timestamp": 1798763734,
-        "count": 235,
+        "count": 240,
         "snr_min": -9,
         "snr_max": 11.8,
         "status_mask": 63,
         "first_seen": 1774877215,
-        "noise": 5.1,
+        "noise": 5,
         "effective": 2.06
       },
       {
@@ -693162,12 +693288,12 @@
         "border_color": "#14522d",
         "snr": 4.1,
         "timestamp": 1798337126,
-        "count": 632,
+        "count": 641,
         "snr_min": -9.3,
         "snr_max": 12,
         "status_mask": 47,
         "first_seen": 1774877230,
-        "noise": 4.9,
+        "noise": 4.8,
         "effective": 2.01
       },
       {
@@ -698244,13 +698370,13 @@
         "border_color": "#14522d",
         "snr": 3.8,
         "timestamp": 1797911456,
-        "count": 83,
+        "count": 84,
         "snr_min": -7.5,
         "snr_max": 11.3,
         "status_mask": 63,
         "first_seen": 1774908925,
         "noise": 5,
-        "effective": 1.87
+        "effective": 1.85
       },
       {
         "grid_id": "14976_-27339",
@@ -698263,15 +698389,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.4,
+        "snr": 3.5,
         "timestamp": 1797911502,
-        "count": 24,
+        "count": 25,
         "snr_min": -9,
         "snr_max": 12.5,
         "status_mask": 15,
         "first_seen": 1774908992,
-        "noise": 5,
-        "effective": 2.25
+        "noise": 4.9,
+        "effective": 2.24
       },
       {
         "grid_id": "14976_-27338",
@@ -698284,15 +698410,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.6,
+        "snr": 4.9,
         "timestamp": 1797911533,
-        "count": 16,
+        "count": 17,
         "snr_min": -7,
         "snr_max": 9,
         "status_mask": 47,
         "first_seen": 1774909011,
-        "noise": 7.8,
-        "effective": 2.25
+        "noise": 7.5,
+        "effective": 2.24
       },
       {
         "grid_id": "14976_-27337",
@@ -698305,15 +698431,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.3,
-        "timestamp": 1794873504,
-        "count": 21,
+        "snr": 4.9,
+        "timestamp": 1798850250,
+        "count": 26,
         "snr_min": -1.3,
         "snr_max": 12.8,
         "status_mask": 15,
         "first_seen": 1774909044,
-        "noise": 8.9,
-        "effective": 2.14
+        "noise": 8.7,
+        "effective": 2.15
       },
       {
         "grid_id": "14976_-27335",
@@ -698326,15 +698452,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.8,
+        "snr": 3.6,
         "timestamp": 1795197253,
-        "count": 14,
+        "count": 16,
         "snr_min": -1,
         "snr_max": 12.5,
         "status_mask": 15,
         "first_seen": 1774909059,
-        "noise": 9.9,
-        "effective": 2.14
+        "noise": 9.3,
+        "effective": 2.13
       },
       {
         "grid_id": "14976_-27334",
@@ -698349,12 +698475,12 @@
         "border_color": "#14522d",
         "snr": 3.5,
         "timestamp": 1775602829,
-        "count": 12,
+        "count": 13,
         "snr_min": -2,
         "snr_max": 9,
         "status_mask": 47,
         "first_seen": 1774909077,
-        "noise": 9.6,
+        "noise": 9.2,
         "effective": 2
       },
       {
@@ -698368,15 +698494,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.6,
+        "snr": 2.2,
         "timestamp": 1795197285,
-        "count": 12,
+        "count": 13,
         "snr_min": -3.3,
         "snr_max": 8.5,
         "status_mask": 15,
         "first_seen": 1774909092,
-        "noise": 9.8,
-        "effective": 2.33
+        "noise": 9.5,
+        "effective": 2.31
       },
       {
         "grid_id": "14976_-27332",
@@ -698410,15 +698536,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3,
+        "snr": 2.9,
         "timestamp": 1794873383,
-        "count": 37,
+        "count": 43,
         "snr_min": -3,
         "snr_max": 11,
-        "status_mask": 29,
+        "status_mask": 31,
         "first_seen": 1774909125,
-        "noise": 7.8,
-        "effective": 2.16
+        "noise": 7.3,
+        "effective": 2.14
       },
       {
         "grid_id": "14976_-27329",
@@ -698431,15 +698557,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.6,
+        "snr": 1.8,
         "timestamp": 1794011004,
-        "count": 18,
+        "count": 20,
         "snr_min": -7,
         "snr_max": 9,
         "status_mask": 13,
         "first_seen": 1774909144,
-        "noise": 10.2,
-        "effective": 2.17
+        "noise": 9.4,
+        "effective": 2.15
       },
       {
         "grid_id": "14976_-27328",
@@ -698452,15 +698578,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2,
+        "snr": 2.1,
         "timestamp": 1775602978,
-        "count": 23,
+        "count": 26,
         "snr_min": -4.8,
         "snr_max": 10.5,
         "status_mask": 15,
         "first_seen": 1774909159,
-        "noise": 9.2,
-        "effective": 2.13
+        "noise": 8.7,
+        "effective": 2.12
       },
       {
         "grid_id": "14976_-27327",
@@ -698475,13 +698601,13 @@
         "border_color": "#14522d",
         "snr": 6.6,
         "timestamp": 1775682842,
-        "count": 15,
+        "count": 16,
         "snr_min": -7,
         "snr_max": 11,
-        "status_mask": 15,
+        "status_mask": 47,
         "first_seen": 1774909177,
-        "noise": 7.2,
-        "effective": 2.27
+        "noise": 6.9,
+        "effective": 2.13
       },
       {
         "grid_id": "14976_-27326",
@@ -698494,15 +698620,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": -0.1,
+        "snr": 1,
         "timestamp": 1794010943,
-        "count": 10,
+        "count": 11,
         "snr_min": -5.3,
-        "snr_max": 8,
+        "snr_max": 10.8,
         "status_mask": 45,
         "first_seen": 1774909210,
-        "noise": 9.4,
-        "effective": 2.1
+        "noise": 8.7,
+        "effective": 2.09
       },
       {
         "grid_id": "14976_-27325",
@@ -698517,13 +698643,13 @@
         "border_color": "#14522d",
         "snr": 3.1,
         "timestamp": 1794873293,
-        "count": 8,
+        "count": 9,
         "snr_min": -1.5,
         "snr_max": 7.5,
         "status_mask": 45,
         "first_seen": 1774909225,
-        "noise": 9,
-        "effective": 2
+        "noise": 8.2,
+        "effective": 1.78
       },
       {
         "grid_id": "14976_-27324",
@@ -698536,15 +698662,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.4,
+        "snr": 2.8,
         "timestamp": 1794010913,
-        "count": 14,
+        "count": 16,
         "snr_min": -6,
         "snr_max": 9.3,
         "status_mask": 13,
         "first_seen": 1774909226,
-        "noise": 10.4,
-        "effective": 2.14
+        "noise": 9.6,
+        "effective": 2.13
       },
       {
         "grid_id": "14976_-27323",
@@ -698557,14 +698683,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.6,
-        "timestamp": 1794873261,
-        "count": 13,
+        "snr": 2.8,
+        "timestamp": 1798853074,
+        "count": 16,
         "snr_min": -6,
         "snr_max": 8.8,
         "status_mask": 13,
         "first_seen": 1774909244,
-        "noise": 8.8,
+        "noise": 8.1,
         "effective": 2.31
       },
       {
@@ -698578,15 +698704,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.2,
+        "snr": 3,
         "timestamp": 1794010883,
-        "count": 17,
+        "count": 21,
         "snr_min": -6,
         "snr_max": 10.3,
-        "status_mask": 13,
+        "status_mask": 45,
         "first_seen": 1774909258,
-        "noise": 12.8,
-        "effective": 2.18
+        "noise": 11.2,
+        "effective": 2.05
       },
       {
         "grid_id": "14976_-27321",
@@ -698599,15 +698725,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7,
+        "snr": 6.4,
         "timestamp": 1775682942,
-        "count": 10,
-        "snr_min": 4,
+        "count": 12,
+        "snr_min": 1.5,
         "snr_max": 10.8,
         "status_mask": 63,
         "first_seen": 1774909277,
-        "noise": 7.9,
-        "effective": 1.9
+        "noise": 7,
+        "effective": 1.92
       },
       {
         "grid_id": "14976_-27320",
@@ -698620,14 +698746,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.7,
+        "snr": 1.8,
         "timestamp": 1775603113,
-        "count": 18,
+        "count": 23,
         "snr_min": -10,
         "snr_max": 10.3,
         "status_mask": 63,
         "first_seen": 1774909292,
-        "noise": 8.1,
+        "noise": 7.3,
         "effective": 2
       },
       {
@@ -698643,13 +698769,13 @@
         "border_color": "#14522d",
         "snr": 2.6,
         "timestamp": 1794873168,
-        "count": 13,
+        "count": 14,
         "snr_min": -1,
         "snr_max": 9,
         "status_mask": 61,
         "first_seen": 1774909323,
-        "noise": 16.2,
-        "effective": 1.85
+        "noise": 15.3,
+        "effective": 1.71
       },
       {
         "grid_id": "14976_-27318",
@@ -698664,13 +698790,13 @@
         "border_color": "#14522d",
         "snr": 4.7,
         "timestamp": 1775085641,
-        "count": 8,
+        "count": 9,
         "snr_min": 2,
         "snr_max": 7.5,
         "status_mask": 59,
         "first_seen": 1774909344,
-        "noise": 9.1,
-        "effective": 1.5
+        "noise": 8.4,
+        "effective": 1.56
       },
       {
         "grid_id": "14976_-27317",
@@ -698683,15 +698809,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.9,
+        "snr": 4.1,
         "timestamp": 1794873138,
-        "count": 9,
+        "count": 12,
         "snr_min": 0,
         "snr_max": 8,
         "status_mask": 29,
         "first_seen": 1774909360,
-        "noise": 14.4,
-        "effective": 2.22
+        "noise": 12.6,
+        "effective": 2.17
       },
       {
         "grid_id": "14977_-27316",
@@ -698706,13 +698832,13 @@
         "border_color": "#14522d",
         "snr": 1.5,
         "timestamp": 1774909393,
-        "count": 16,
+        "count": 17,
         "snr_min": -4.8,
         "snr_max": 10.3,
         "status_mask": 47,
         "first_seen": 1774909377,
-        "noise": 5.8,
-        "effective": 1.31
+        "noise": 5.5,
+        "effective": 1.24
       },
       {
         "grid_id": "14978_-27316",
@@ -698746,15 +698872,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.7,
+        "snr": 1.3,
         "timestamp": 1794873079,
-        "count": 33,
+        "count": 36,
         "snr_min": -8.5,
         "snr_max": 10.5,
         "status_mask": 63,
         "first_seen": 1774909425,
-        "noise": 7.4,
-        "effective": 1.12
+        "noise": 7.1,
+        "effective": 1.11
       },
       {
         "grid_id": "14980_-27315",
@@ -698789,13 +698915,13 @@
         "fill_color": "#bd2130",
         "border_color": "#8b101b",
         "snr": null,
-        "timestamp": 1798084037,
-        "count": 12,
+        "timestamp": 1798853328,
+        "count": 13,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 32,
         "first_seen": 1774909490,
-        "noise": 3.5,
+        "noise": 3.4,
         "effective": 0
       },
       {
@@ -698830,15 +698956,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.6,
+        "snr": 4.7,
         "timestamp": 1775085809,
-        "count": 16,
+        "count": 17,
         "snr_min": -3.8,
         "snr_max": 8.8,
         "status_mask": 43,
         "first_seen": 1774909526,
-        "noise": 3.9,
-        "effective": 1.19
+        "noise": 3.8,
+        "effective": 1.24
       },
       {
         "grid_id": "14986_-27315",
@@ -698851,15 +698977,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": -0.3,
+        "snr": 0,
         "timestamp": 1777940020,
-        "count": 23,
+        "count": 25,
         "snr_min": -4.8,
         "snr_max": 7.8,
         "status_mask": 63,
         "first_seen": 1774909559,
-        "noise": 4.7,
-        "effective": 1.09
+        "noise": 4.8,
+        "effective": 1.16
       },
       {
         "grid_id": "14987_-27314",
@@ -699231,13 +699357,13 @@
         "border_color": "#14522d",
         "snr": 4.4,
         "timestamp": 1797968516,
-        "count": 67,
+        "count": 71,
         "snr_min": -6,
         "snr_max": 11.8,
         "status_mask": 31,
         "first_seen": 1774909951,
-        "noise": 10,
-        "effective": 2.21
+        "noise": 10.6,
+        "effective": 2.2
       },
       {
         "grid_id": "14882_-27385",
@@ -699314,14 +699440,14 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 5.1,
-        "timestamp": 1797117864,
-        "count": 38,
+        "timestamp": 1798854172,
+        "count": 40,
         "snr_min": -5,
         "snr_max": 11.3,
         "status_mask": 63,
         "first_seen": 1774910254,
-        "noise": 7.9,
-        "effective": 1.95
+        "noise": 8.1,
+        "effective": 1.98
       },
       {
         "grid_id": "14889_-27391",
@@ -699355,15 +699481,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.5,
+        "snr": 4.7,
         "timestamp": 1775493699,
-        "count": 15,
-        "snr_min": 1.3,
+        "count": 18,
+        "snr_min": -3.5,
         "snr_max": 9.8,
         "status_mask": 15,
         "first_seen": 1774910288,
-        "noise": 6.5,
-        "effective": 2.13
+        "noise": 7.9,
+        "effective": 2.11
       },
       {
         "grid_id": "14890_-27391",
@@ -709057,15 +709183,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.4,
+        "snr": 1.3,
         "timestamp": 1797912573,
-        "count": 50,
+        "count": 53,
         "snr_min": -5,
         "snr_max": 9,
         "status_mask": 63,
         "first_seen": 1774963080,
-        "noise": 6.3,
-        "effective": 1.7
+        "noise": 6.1,
+        "effective": 1.72
       },
       {
         "grid_id": "14992_-27326",
@@ -709582,15 +709708,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": -0.4,
-        "timestamp": 1785100858,
-        "count": 12,
+        "snr": 0.2,
+        "timestamp": 1798850171,
+        "count": 13,
         "snr_min": -8.3,
         "snr_max": 6.3,
         "status_mask": 46,
         "first_seen": 1774986713,
-        "noise": 3.4,
-        "effective": 1.5
+        "noise": 3.3,
+        "effective": 1.54
       },
       {
         "grid_id": "14845_-27371",
@@ -709603,15 +709729,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.2,
+        "snr": 2.6,
         "timestamp": 1778096646,
-        "count": 18,
+        "count": 19,
         "snr_min": -5.3,
         "snr_max": 7.8,
         "status_mask": 45,
         "first_seen": 1774986719,
-        "noise": 3,
-        "effective": 1.17
+        "noise": 2.9,
+        "effective": 1.21
       },
       {
         "grid_id": "14844_-27371",
@@ -709624,15 +709750,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": -2.6,
+        "snr": -3.1,
         "timestamp": 1779486471,
-        "count": 4,
+        "count": 7,
         "snr_min": -8.3,
         "snr_max": 3,
-        "status_mask": 5,
+        "status_mask": 37,
         "first_seen": 1774986732,
-        "noise": 3.8,
-        "effective": 2.25
+        "noise": 2.6,
+        "effective": 1.86
       },
       {
         "grid_id": "14843_-27371",
@@ -710065,15 +710191,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.9,
+        "snr": 2.4,
         "timestamp": 1797911564,
-        "count": 15,
+        "count": 20,
         "snr_min": -5,
-        "snr_max": 8.5,
+        "snr_max": 10.8,
         "status_mask": 29,
         "first_seen": 1774996837,
-        "noise": 9.3,
-        "effective": 2.07
+        "noise": 7.3,
+        "effective": 2.05
       },
       {
         "grid_id": "14976_-27331",
@@ -710087,14 +710213,14 @@
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
         "snr": 3.7,
-        "timestamp": 1794873413,
-        "count": 36,
+        "timestamp": 1798852921,
+        "count": 40,
         "snr_min": -7.5,
         "snr_max": 10.3,
         "status_mask": 13,
         "first_seen": 1774996923,
-        "noise": 8.3,
-        "effective": 2.17
+        "noise": 8,
+        "effective": 2.18
       },
       {
         "grid_id": "14979_-27315",
@@ -710104,18 +710230,18 @@
           "north": 40.446,
           "east": -104.88576
         },
-        "coverage_type": "TX",
-        "fill_color": "#fd7e14",
-        "border_color": "#d96b0c",
-        "snr": null,
-        "timestamp": 1795197883,
-        "count": 12,
-        "snr_min": null,
-        "snr_max": null,
-        "status_mask": 34,
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": 3.1,
+        "timestamp": 1798853297,
+        "count": 14,
+        "snr_min": -1.8,
+        "snr_max": 8,
+        "status_mask": 42,
         "first_seen": 1774997298,
         "noise": 3.3,
-        "effective": 0.33
+        "effective": 0.57
       },
       {
         "grid_id": "14987_-27315",
@@ -710128,15 +710254,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.6,
+        "snr": 1.9,
         "timestamp": 1775683209,
-        "count": 29,
+        "count": 31,
         "snr_min": -5.5,
         "snr_max": 6.5,
         "status_mask": 63,
         "first_seen": 1774997448,
-        "noise": 4.1,
-        "effective": 0.79
+        "noise": 4,
+        "effective": 0.87
       },
       {
         "grid_id": "14988_-27315",
@@ -710149,12 +710275,12 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": -4.1,
+        "snr": -2.4,
         "timestamp": 1782523413,
-        "count": 3,
+        "count": 6,
         "snr_min": -5.3,
-        "snr_max": -3,
-        "status_mask": 40,
+        "snr_max": 1,
+        "status_mask": 46,
         "first_seen": 1774997466,
         "noise": 2,
         "effective": 1.33
@@ -710192,13 +710318,13 @@
         "fill_color": "#bd2130",
         "border_color": "#8b101b",
         "snr": null,
-        "timestamp": 1788972090,
-        "count": 5,
+        "timestamp": 1798853452,
+        "count": 7,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 32,
         "first_seen": 1774997512,
-        "noise": 3.2,
+        "noise": 2.9,
         "effective": 0
       },
       {
@@ -710213,14 +710339,14 @@
         "fill_color": "#fd7e14",
         "border_color": "#d96b0c",
         "snr": null,
-        "timestamp": 1774997547,
-        "count": 4,
+        "timestamp": 1798853467,
+        "count": 6,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 34,
         "first_seen": 1774997547,
-        "noise": 5.3,
-        "effective": 0.5
+        "noise": 5.5,
+        "effective": 0.67
       },
       {
         "grid_id": "14987_-27296",
@@ -710443,15 +710569,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.3,
+        "snr": 4.9,
         "timestamp": 1797110751,
-        "count": 33,
+        "count": 35,
         "snr_min": -9,
         "snr_max": 11.5,
         "status_mask": 15,
         "first_seen": 1774998231,
-        "noise": 10.8,
-        "effective": 2.12
+        "noise": 11.4,
+        "effective": 2.11
       },
       {
         "grid_id": "14992_-27275",
@@ -710949,7 +711075,7 @@
         "border_color": "#14522d",
         "snr": 5.2,
         "timestamp": 1798763695,
-        "count": 436,
+        "count": 440,
         "snr_min": -8,
         "snr_max": 12.8,
         "status_mask": 63,
@@ -711220,14 +711346,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.7,
+        "snr": 4.8,
         "timestamp": 1796053420,
-        "count": 31,
+        "count": 32,
         "snr_min": -5,
         "snr_max": 10.5,
         "status_mask": 31,
         "first_seen": 1775049898,
-        "noise": 9.6,
+        "noise": 9.7,
         "effective": 2.19
       },
       {
@@ -718780,14 +718906,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.2,
+        "snr": 4.3,
         "timestamp": 1798763553,
-        "count": 301,
+        "count": 303,
         "snr_min": -10,
         "snr_max": 11.5,
         "status_mask": 63,
         "first_seen": 1775220714,
-        "noise": 4.8,
+        "noise": 4.7,
         "effective": 1.97
       },
       {
@@ -740155,18 +740281,18 @@
           "north": 40.4568,
           "east": -104.88576
         },
-        "coverage_type": "DROP",
-        "fill_color": "#bd2130",
-        "border_color": "#8b101b",
+        "coverage_type": "TX",
+        "fill_color": "#fd7e14",
+        "border_color": "#d96b0c",
         "snr": null,
-        "timestamp": 1796680094,
-        "count": 8,
+        "timestamp": 1798853343,
+        "count": 9,
         "snr_min": null,
         "snr_max": null,
-        "status_mask": 32,
+        "status_mask": 34,
         "first_seen": 1775603352,
-        "noise": 3.8,
-        "effective": 0
+        "noise": 3.7,
+        "effective": 0.22
       },
       {
         "grid_id": "14987_-27310",
@@ -740284,15 +740410,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6,
-        "timestamp": 1796745187,
-        "count": 9,
-        "snr_min": -1.3,
+        "snr": 4.5,
+        "timestamp": 1798854277,
+        "count": 13,
+        "snr_min": -9.3,
         "snr_max": 12.3,
-        "status_mask": 41,
+        "status_mask": 45,
         "first_seen": 1775604252,
-        "noise": 6.8,
-        "effective": 2
+        "noise": 8.3,
+        "effective": 2.08
       },
       {
         "grid_id": "14994_-27270",
@@ -740326,15 +740452,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.9,
+        "snr": 5.3,
         "timestamp": 1775604285,
-        "count": 4,
+        "count": 6,
         "snr_min": -1.5,
         "snr_max": 11.3,
-        "status_mask": 45,
+        "status_mask": 47,
         "first_seen": 1775604285,
-        "noise": 4.3,
-        "effective": 1.75
+        "noise": 6.8,
+        "effective": 1.83
       },
       {
         "grid_id": "14997_-27270",
@@ -740344,18 +740470,18 @@
           "north": 40.4946,
           "east": -104.71296
         },
-        "coverage_type": "DISC",
-        "fill_color": "#17a2b8",
-        "border_color": "#117a8b",
-        "snr": 6,
-        "timestamp": 1796745265,
-        "count": 17,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 6.3,
+        "timestamp": 1798854338,
+        "count": 18,
         "snr_min": -4.5,
         "snr_max": 11,
-        "status_mask": 14,
+        "status_mask": 15,
         "first_seen": 1775604304,
-        "noise": 8.3,
-        "effective": 2
+        "noise": 8.9,
+        "effective": 2.06
       },
       {
         "grid_id": "14998_-27270",
@@ -740370,13 +740496,13 @@
         "border_color": "#14522d",
         "snr": 8.1,
         "timestamp": 1796745279,
-        "count": 14,
+        "count": 15,
         "snr_min": 2.3,
         "snr_max": 10,
         "status_mask": 47,
         "first_seen": 1775604318,
-        "noise": 9.9,
-        "effective": 2
+        "noise": 9.5,
+        "effective": 1.87
       },
       {
         "grid_id": "15000_-27270",
@@ -740389,15 +740515,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.6,
-        "timestamp": 1794510051,
-        "count": 8,
+        "snr": 7.1,
+        "timestamp": 1798854370,
+        "count": 9,
         "snr_min": 2.8,
         "snr_max": 10.5,
         "status_mask": 45,
         "first_seen": 1775604337,
-        "noise": 7.4,
-        "effective": 2.13
+        "noise": 8.2,
+        "effective": 2.22
       },
       {
         "grid_id": "15001_-27270",
@@ -740412,13 +740538,13 @@
         "border_color": "#14522d",
         "snr": 8.8,
         "timestamp": 1775604352,
-        "count": 3,
+        "count": 4,
         "snr_min": 7.8,
         "snr_max": 10.8,
-        "status_mask": 13,
+        "status_mask": 45,
         "first_seen": 1775604352,
-        "noise": 8,
-        "effective": 2.33
+        "noise": 6,
+        "effective": 1.75
       },
       {
         "grid_id": "15003_-27270",
@@ -740431,15 +740557,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.8,
-        "timestamp": 1796245612,
-        "count": 24,
+        "snr": 7.7,
+        "timestamp": 1798854401,
+        "count": 27,
         "snr_min": -3.8,
         "snr_max": 12.5,
         "status_mask": 45,
         "first_seen": 1775604370,
-        "noise": 9.1,
-        "effective": 2
+        "noise": 8.9,
+        "effective": 2.04
       },
       {
         "grid_id": "15004_-27270",
@@ -740452,15 +740578,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.8,
+        "snr": 8.2,
         "timestamp": 1796671477,
-        "count": 13,
+        "count": 16,
         "snr_min": -0.8,
         "snr_max": 12.5,
         "status_mask": 45,
         "first_seen": 1775604385,
-        "noise": 7.6,
-        "effective": 2.08
+        "noise": 8.1,
+        "effective": 2.06
       },
       {
         "grid_id": "15006_-27270",
@@ -740473,14 +740599,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.7,
+        "snr": 7.5,
         "timestamp": 1796396422,
-        "count": 19,
-        "snr_min": -0.3,
+        "count": 21,
+        "snr_min": -0.8,
         "snr_max": 12.5,
         "status_mask": 45,
         "first_seen": 1775604404,
-        "noise": 8.9,
+        "noise": 9.2,
         "effective": 1.95
       },
       {
@@ -741147,13 +741273,13 @@
         "border_color": "#117a8b",
         "snr": -3.1,
         "timestamp": 1775683127,
-        "count": 14,
+        "count": 15,
         "snr_min": -4.5,
         "snr_max": -1.8,
         "status_mask": 46,
         "first_seen": 1775683127,
-        "noise": 4.9,
-        "effective": 0.57
+        "noise": 4.7,
+        "effective": 0.67
       },
       {
         "grid_id": "15024_-27354",
@@ -746250,13 +746376,13 @@
         "border_color": "#14522d",
         "snr": -3.2,
         "timestamp": 1793151678,
-        "count": 25,
+        "count": 26,
         "snr_min": -8.5,
         "snr_max": 9.5,
         "status_mask": 47,
         "first_seen": 1775938252,
         "noise": 2.2,
-        "effective": 1.08
+        "effective": 1.04
       },
       {
         "grid_id": "14809_-27389",
@@ -768697,15 +768823,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.2,
+        "snr": 2,
         "timestamp": 1781205359,
-        "count": 11,
-        "snr_min": -2.5,
+        "count": 15,
+        "snr_min": -6.8,
         "snr_max": 7.8,
         "status_mask": 45,
         "first_seen": 1778096694,
-        "noise": 2.7,
-        "effective": 1.82
+        "noise": 2.3,
+        "effective": 1.73
       },
       {
         "grid_id": "14839_-27371",
@@ -768741,13 +768867,13 @@
         "border_color": "#117a8b",
         "snr": -2.9,
         "timestamp": 1785100969,
-        "count": 10,
+        "count": 11,
         "snr_min": -7,
         "snr_max": 2.8,
         "status_mask": 44,
         "first_seen": 1778096736,
-        "noise": 2.2,
-        "effective": 1.2
+        "noise": 2.1,
+        "effective": 1.09
       },
       {
         "grid_id": "14835_-27371",
@@ -768804,13 +768930,13 @@
         "border_color": "#117a8b",
         "snr": -0.3,
         "timestamp": 1786560960,
-        "count": 6,
+        "count": 7,
         "snr_min": -6.3,
         "snr_max": 6,
         "status_mask": 40,
         "first_seen": 1778096800,
-        "noise": 6,
-        "effective": 1
+        "noise": 5.3,
+        "effective": 0.86
       },
       {
         "grid_id": "14826_-27371",
@@ -768844,15 +768970,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 7.3,
+        "snr": 5.3,
         "timestamp": 1796739719,
-        "count": 7,
-        "snr_min": 5.3,
+        "count": 8,
+        "snr_min": -2.8,
         "snr_max": 10,
         "status_mask": 47,
         "first_seen": 1778096900,
-        "noise": 6.1,
-        "effective": 1.71
+        "noise": 5.5,
+        "effective": 1.75
       },
       {
         "grid_id": "14821_-27371",
@@ -768865,15 +768991,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 1,
-        "timestamp": 1785625150,
-        "count": 9,
+        "snr": 2.4,
+        "timestamp": 1798850469,
+        "count": 10,
         "snr_min": -5.8,
-        "snr_max": 8,
+        "snr_max": 11,
         "status_mask": 46,
         "first_seen": 1778100071,
-        "noise": 5,
-        "effective": 1.56
+        "noise": 4.6,
+        "effective": 1.6
       },
       {
         "grid_id": "14822_-27371",
@@ -768907,15 +769033,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.8,
+        "snr": 1,
         "timestamp": 1797619463,
-        "count": 9,
-        "snr_min": -4.3,
+        "count": 12,
+        "snr_min": -6.3,
         "snr_max": 9.3,
         "status_mask": 45,
         "first_seen": 1778100106,
-        "noise": 6.7,
-        "effective": 1.89
+        "noise": 5.4,
+        "effective": 1.92
       },
       {
         "grid_id": "14827_-27371",
@@ -768928,15 +769054,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": -1.5,
+        "snr": -1.2,
         "timestamp": 1788978658,
-        "count": 13,
+        "count": 14,
         "snr_min": -5.8,
         "snr_max": 4,
         "status_mask": 47,
         "first_seen": 1778100134,
         "noise": 1.8,
-        "effective": 1.62
+        "effective": 1.64
       },
       {
         "grid_id": "14833_-27371",
@@ -768991,15 +769117,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.2,
+        "snr": 2,
         "timestamp": 1797615562,
-        "count": 67,
+        "count": 72,
         "snr_min": -7.5,
         "snr_max": 9.3,
         "status_mask": 47,
         "first_seen": 1778100359,
-        "noise": 3.8,
-        "effective": 1.75
+        "noise": 3.7,
+        "effective": 1.74
       },
       {
         "grid_id": "14864_-27366",
@@ -771471,13 +771597,13 @@
         "border_color": "#14522d",
         "snr": -0.3,
         "timestamp": 1793482704,
-        "count": 16,
+        "count": 17,
         "snr_min": -7.3,
         "snr_max": 6.5,
         "status_mask": 45,
         "first_seen": 1778427550,
-        "noise": 13.6,
-        "effective": 1.75
+        "noise": 12.9,
+        "effective": 1.65
       },
       {
         "grid_id": "14820_-27374",
@@ -772038,13 +772164,13 @@
         "border_color": "#14522d",
         "snr": 0.8,
         "timestamp": 1795299677,
-        "count": 24,
+        "count": 25,
         "snr_min": -8,
         "snr_max": 8.5,
         "status_mask": 63,
         "first_seen": 1778464862,
         "noise": 3.6,
-        "effective": 1.25
+        "effective": 1.2
       },
       {
         "grid_id": "14874_-27348",
@@ -772080,13 +772206,13 @@
         "border_color": "#14522d",
         "snr": 3.8,
         "timestamp": 1795057867,
-        "count": 14,
+        "count": 15,
         "snr_min": -4.3,
         "snr_max": 8,
         "status_mask": 45,
         "first_seen": 1778464883,
-        "noise": 6.2,
-        "effective": 1.21
+        "noise": 6,
+        "effective": 1.13
       },
       {
         "grid_id": "14874_-27351",
@@ -772122,13 +772248,13 @@
         "border_color": "#14522d",
         "snr": 4.1,
         "timestamp": 1791143400,
-        "count": 14,
+        "count": 15,
         "snr_min": -8.8,
         "snr_max": 9.3,
         "status_mask": 47,
         "first_seen": 1778464941,
         "noise": 2,
-        "effective": 2.07
+        "effective": 1.93
       },
       {
         "grid_id": "14874_-27356",
@@ -772164,13 +772290,13 @@
         "border_color": "#14522d",
         "snr": 8.8,
         "timestamp": 1779329400,
-        "count": 8,
+        "count": 9,
         "snr_min": 6,
         "snr_max": 10.8,
         "status_mask": 45,
         "first_seen": 1778465041,
         "noise": 1.6,
-        "effective": 1.25
+        "effective": 1.11
       },
       {
         "grid_id": "14874_-27358",
@@ -772183,15 +772309,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.7,
+        "snr": 3.5,
         "timestamp": 1796747873,
-        "count": 31,
+        "count": 32,
         "snr_min": -6,
         "snr_max": 11.3,
         "status_mask": 61,
         "first_seen": 1778465062,
-        "noise": 3.2,
-        "effective": 1.77
+        "noise": 3.1,
+        "effective": 1.78
       },
       {
         "grid_id": "14874_-27359",
@@ -772204,15 +772330,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 4.5,
+        "snr": 4.1,
         "timestamp": 1796347317,
-        "count": 60,
+        "count": 67,
         "snr_min": -8.8,
         "snr_max": 11,
         "status_mask": 45,
         "first_seen": 1778465108,
-        "noise": 8.3,
-        "effective": 2.07
+        "noise": 7.5,
+        "effective": 2.03
       },
       {
         "grid_id": "14874_-27361",
@@ -777183,13 +777309,13 @@
         "border_color": "#14522d",
         "snr": 5.7,
         "timestamp": 1794447356,
-        "count": 13,
+        "count": 14,
         "snr_min": -2.3,
         "snr_max": 11.3,
         "status_mask": 47,
         "first_seen": 1779145270,
-        "noise": 10.2,
-        "effective": 1.92
+        "noise": 9.5,
+        "effective": 1.79
       },
       {
         "grid_id": "14883_-27385",
@@ -778170,13 +778296,13 @@
         "border_color": "#14522d",
         "snr": 4,
         "timestamp": 1779336488,
-        "count": 18,
+        "count": 20,
         "snr_min": -2.5,
         "snr_max": 10,
         "status_mask": 61,
         "first_seen": 1779336488,
-        "noise": 2.8,
-        "effective": 1.22
+        "noise": 2.9,
+        "effective": 1.2
       },
       {
         "grid_id": "14874_-27350",
@@ -779365,15 +779491,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 5.2,
+        "snr": 3.6,
         "timestamp": 1797615420,
-        "count": 12,
-        "snr_min": -1.8,
+        "count": 13,
+        "snr_min": -7.8,
         "snr_max": 13.5,
         "status_mask": 46,
         "first_seen": 1779486280,
-        "noise": 3.8,
-        "effective": 1.33
+        "noise": 3.7,
+        "effective": 1.38
       },
       {
         "grid_id": "14847_-27365",
@@ -779409,13 +779535,13 @@
         "border_color": "#14522d",
         "snr": 3,
         "timestamp": 1797615530,
-        "count": 16,
+        "count": 17,
         "snr_min": -3.8,
         "snr_max": 9,
         "status_mask": 47,
         "first_seen": 1779486408,
-        "noise": 6.6,
-        "effective": 1.81
+        "noise": 6.4,
+        "effective": 1.71
       },
       {
         "grid_id": "14838_-27371",
@@ -779470,15 +779596,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": -0.9,
+        "snr": -2.2,
         "timestamp": 1781205244,
-        "count": 8,
-        "snr_min": -5,
+        "count": 10,
+        "snr_min": -9.5,
         "snr_max": 5.3,
         "status_mask": 62,
         "first_seen": 1779486659,
         "noise": 1,
-        "effective": 1.63
+        "effective": 1.7
       },
       {
         "grid_id": "14770_-27443",
@@ -787578,13 +787704,13 @@
         "border_color": "#117a8b",
         "snr": 10.3,
         "timestamp": 1779731760,
-        "count": 8,
+        "count": 9,
         "snr_min": 10.3,
         "snr_max": 10.3,
         "status_mask": 40,
         "first_seen": 1779731760,
-        "noise": 1.5,
-        "effective": 0.25
+        "noise": 1.4,
+        "effective": 0.22
       },
       {
         "grid_id": "14828_-27368",
@@ -794025,13 +794151,13 @@
         "border_color": "#14522d",
         "snr": 2.1,
         "timestamp": 1789856857,
-        "count": 11,
+        "count": 12,
         "snr_min": -2.5,
         "snr_max": 8.8,
         "status_mask": 45,
         "first_seen": 1781213746,
-        "noise": 8.6,
-        "effective": 1.36
+        "noise": 8.1,
+        "effective": 1.25
       },
       {
         "grid_id": "14855_-27359",
@@ -794065,15 +794191,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": -0.2,
+        "snr": 0,
         "timestamp": 1783123481,
-        "count": 11,
+        "count": 12,
         "snr_min": -7,
         "snr_max": 4.5,
         "status_mask": 47,
         "first_seen": 1781213833,
-        "noise": 6.9,
-        "effective": 1.36
+        "noise": 6.6,
+        "effective": 1.42
       },
       {
         "grid_id": "14853_-27359",
@@ -794086,15 +794212,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2,
+        "snr": 1.9,
         "timestamp": 1796347621,
-        "count": 12,
+        "count": 14,
         "snr_min": -5.8,
         "snr_max": 10,
         "status_mask": 45,
         "first_seen": 1781213846,
-        "noise": 2.1,
-        "effective": 1.75
+        "noise": 2.4,
+        "effective": 1.79
       },
       {
         "grid_id": "14850_-27359",
@@ -794149,15 +794275,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.4,
+        "snr": 2.3,
         "timestamp": 1796067669,
-        "count": 66,
+        "count": 69,
         "snr_min": -6.3,
         "snr_max": 10.3,
         "status_mask": 61,
         "first_seen": 1781213929,
-        "noise": 9.2,
-        "effective": 1.74
+        "noise": 8.9,
+        "effective": 1.72
       },
       {
         "grid_id": "14847_-27354",
@@ -795430,15 +795556,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.2,
+        "snr": 5,
         "timestamp": 1795299720,
-        "count": 23,
+        "count": 26,
         "snr_min": 0,
         "snr_max": 10.5,
         "status_mask": 47,
         "first_seen": 1781354881,
-        "noise": 4.5,
-        "effective": 1.26
+        "noise": 4.1,
+        "effective": 1.19
       },
       {
         "grid_id": "14874_-27352",
@@ -795453,13 +795579,13 @@
         "border_color": "#14522d",
         "snr": -0.8,
         "timestamp": 1781354995,
-        "count": 17,
+        "count": 18,
         "snr_min": -7.3,
         "snr_max": 6.3,
         "status_mask": 45,
         "first_seen": 1781354993,
         "noise": 3.3,
-        "effective": 1.59
+        "effective": 1.5
       },
       {
         "grid_id": "14874_-27360",
@@ -797028,13 +797154,13 @@
         "border_color": "#14522d",
         "snr": 4,
         "timestamp": 1797612878,
-        "count": 15,
+        "count": 16,
         "snr_min": -2.8,
         "snr_max": 11.3,
         "status_mask": 45,
         "first_seen": 1781738084,
-        "noise": 3.7,
-        "effective": 1.73
+        "noise": 3.6,
+        "effective": 1.63
       },
       {
         "grid_id": "14820_-27373",
@@ -807528,13 +807654,13 @@
         "border_color": "#14522d",
         "snr": 2.1,
         "timestamp": 1796347681,
-        "count": 17,
+        "count": 18,
         "snr_min": -6,
         "snr_max": 9.8,
         "status_mask": 45,
         "first_seen": 1783123414,
         "noise": 3.1,
-        "effective": 1.76
+        "effective": 1.67
       },
       {
         "grid_id": "14851_-27359",
@@ -807547,15 +807673,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 0.5,
+        "snr": 0.4,
         "timestamp": 1796347652,
-        "count": 14,
+        "count": 15,
         "snr_min": -5.8,
         "snr_max": 11,
         "status_mask": 45,
         "first_seen": 1783123448,
-        "noise": 1,
-        "effective": 1.21
+        "noise": 1.1,
+        "effective": 1.27
       },
       {
         "grid_id": "14856_-27359",
@@ -807591,13 +807717,13 @@
         "border_color": "#14522d",
         "snr": 3.1,
         "timestamp": 1783123548,
-        "count": 12,
+        "count": 13,
         "snr_min": -2.5,
         "snr_max": 8.3,
         "status_mask": 45,
         "first_seen": 1783123548,
-        "noise": 0.5,
-        "effective": 1.42
+        "noise": 0.6,
+        "effective": 1.31
       },
       {
         "grid_id": "14860_-27359",
@@ -807610,15 +807736,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.4,
+        "snr": 2.3,
         "timestamp": 1796347532,
-        "count": 7,
-        "snr_min": -1,
+        "count": 8,
+        "snr_min": -3.5,
         "snr_max": 6.8,
         "status_mask": 37,
         "first_seen": 1783123568,
-        "noise": 0.9,
-        "effective": 1.71
+        "noise": 1.1,
+        "effective": 1.75
       },
       {
         "grid_id": "14861_-27359",
@@ -807631,15 +807757,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 3.5,
+        "snr": 1.6,
         "timestamp": 1796347515,
-        "count": 9,
-        "snr_min": -2,
+        "count": 10,
+        "snr_min": -9.8,
         "snr_max": 8.5,
         "status_mask": 46,
         "first_seen": 1783123580,
-        "noise": 2.3,
-        "effective": 1.56
+        "noise": 2.4,
+        "effective": 1.6
       },
       {
         "grid_id": "14864_-27359",
@@ -807652,15 +807778,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.9,
+        "snr": 3.7,
         "timestamp": 1793483106,
-        "count": 14,
+        "count": 17,
         "snr_min": -12,
         "snr_max": 10.3,
         "status_mask": 47,
         "first_seen": 1783123613,
         "noise": 2.8,
-        "effective": 1.93
+        "effective": 1.94
       },
       {
         "grid_id": "14865_-27359",
@@ -807673,15 +807799,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.5,
+        "snr": 3.2,
         "timestamp": 1796347468,
-        "count": 10,
+        "count": 11,
         "snr_min": -2.8,
         "snr_max": 10,
         "status_mask": 13,
         "first_seen": 1783123635,
         "noise": 3.5,
-        "effective": 2.2
+        "effective": 2.18
       },
       {
         "grid_id": "14866_-27359",
@@ -807696,13 +807822,13 @@
         "border_color": "#14522d",
         "snr": 3.5,
         "timestamp": 1796829065,
-        "count": 28,
+        "count": 29,
         "snr_min": -5,
         "snr_max": 11.5,
         "status_mask": 15,
         "first_seen": 1783123648,
         "noise": 2,
-        "effective": 2.11
+        "effective": 2.1
       },
       {
         "grid_id": "14867_-27359",
@@ -807717,13 +807843,13 @@
         "border_color": "#14522d",
         "snr": 3.6,
         "timestamp": 1796347438,
-        "count": 21,
+        "count": 22,
         "snr_min": -6.8,
         "snr_max": 11.8,
         "status_mask": 45,
         "first_seen": 1783123669,
-        "noise": 2.4,
-        "effective": 1.9
+        "noise": 2.5,
+        "effective": 1.82
       },
       {
         "grid_id": "14868_-27359",
@@ -807736,14 +807862,14 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.2,
+        "snr": 2.4,
         "timestamp": 1792802437,
-        "count": 7,
-        "snr_min": -4,
+        "count": 10,
+        "snr_min": -5.3,
         "snr_max": 11.3,
         "status_mask": 37,
         "first_seen": 1783123680,
-        "noise": 8.4,
+        "noise": 6.8,
         "effective": 2
       },
       {
@@ -807799,15 +807925,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.7,
+        "snr": 4.6,
         "timestamp": 1796347343,
-        "count": 12,
+        "count": 15,
         "snr_min": -6.3,
         "snr_max": 11.5,
-        "status_mask": 13,
+        "status_mask": 45,
         "first_seen": 1783123748,
         "noise": 3.3,
-        "effective": 2.25
+        "effective": 2.07
       },
       {
         "grid_id": "14875_-27359",
@@ -828507,13 +828633,13 @@
         "border_color": "#117a8b",
         "snr": 6.2,
         "timestamp": 1794455972,
-        "count": 6,
+        "count": 7,
         "snr_min": 3.8,
         "snr_max": 8.8,
         "status_mask": 40,
         "first_seen": 1785867239,
-        "noise": 9.7,
-        "effective": 1.33
+        "noise": 8.7,
+        "effective": 1.14
       },
       {
         "grid_id": "14809_-27383",
@@ -831970,15 +832096,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.5,
+        "snr": 0.8,
         "timestamp": 1796764200,
-        "count": 15,
-        "snr_min": -5,
+        "count": 16,
+        "snr_min": -8.3,
         "snr_max": 6.8,
         "status_mask": 45,
         "first_seen": 1787269119,
-        "noise": 2.7,
-        "effective": 1.93
+        "noise": 2.4,
+        "effective": 1.94
       },
       {
         "grid_id": "14847_-27367",
@@ -832014,13 +832140,13 @@
         "border_color": "#117a8b",
         "snr": 2.9,
         "timestamp": 1797815321,
-        "count": 15,
+        "count": 16,
         "snr_min": -3.5,
         "snr_max": 8,
         "status_mask": 46,
         "first_seen": 1787269182,
-        "noise": 10.1,
-        "effective": 1.87
+        "noise": 9.8,
+        "effective": 1.75
       },
       {
         "grid_id": "14847_-27364",
@@ -832035,13 +832161,13 @@
         "border_color": "#14522d",
         "snr": -1.1,
         "timestamp": 1797615469,
-        "count": 9,
+        "count": 10,
         "snr_min": -8.8,
         "snr_max": 8.3,
         "status_mask": 37,
         "first_seen": 1787269336,
         "noise": 3.3,
-        "effective": 1.22
+        "effective": 1.1
       },
       {
         "grid_id": "14847_-27363",
@@ -832054,15 +832180,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6,
+        "snr": 5,
         "timestamp": 1796764262,
-        "count": 11,
-        "snr_min": -0.5,
+        "count": 12,
+        "snr_min": -3.3,
         "snr_max": 11,
         "status_mask": 45,
         "first_seen": 1787269400,
-        "noise": 11.8,
-        "effective": 1.55
+        "noise": 11.1,
+        "effective": 1.58
       },
       {
         "grid_id": "14847_-27362",
@@ -832098,13 +832224,13 @@
         "border_color": "#117a8b",
         "snr": 0.4,
         "timestamp": 1797815388,
-        "count": 17,
+        "count": 18,
         "snr_min": -9.3,
         "snr_max": 9.3,
         "status_mask": 44,
         "first_seen": 1787269526,
-        "noise": 10.2,
-        "effective": 1.53
+        "noise": 9.8,
+        "effective": 1.44
       },
       {
         "grid_id": "14846_-27340",
@@ -832810,14 +832936,14 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 1.3,
+        "snr": 1.1,
         "timestamp": 1797615548,
-        "count": 18,
+        "count": 21,
         "snr_min": -5.5,
         "snr_max": 8.8,
         "status_mask": 14,
         "first_seen": 1787508377,
-        "noise": 12.2,
+        "noise": 10.9,
         "effective": 2
       },
       {
@@ -833273,13 +833399,13 @@
         "fill_color": "#bd2130",
         "border_color": "#8b101b",
         "snr": null,
-        "timestamp": 1798837714,
-        "count": 7,
+        "timestamp": 1798850990,
+        "count": 8,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 32,
         "first_seen": 1787764330,
-        "noise": 5.9,
+        "noise": 5.5,
         "effective": 0
       },
       {
@@ -853749,13 +853875,13 @@
         "border_color": "#14522d",
         "snr": 3.6,
         "timestamp": 1792802471,
-        "count": 14,
+        "count": 15,
         "snr_min": -4.3,
         "snr_max": 9.5,
         "status_mask": 45,
         "first_seen": 1789856689,
-        "noise": 6.8,
-        "effective": 2
+        "noise": 6.7,
+        "effective": 1.87
       },
       {
         "grid_id": "14863_-27359",
@@ -853812,13 +853938,13 @@
         "border_color": "#117a8b",
         "snr": 2.1,
         "timestamp": 1797028169,
-        "count": 11,
+        "count": 12,
         "snr_min": -5.3,
         "snr_max": 10.3,
         "status_mask": 46,
         "first_seen": 1789856925,
-        "noise": 7.5,
-        "effective": 1.82
+        "noise": 7.2,
+        "effective": 1.67
       },
       {
         "grid_id": "14838_-27359",
@@ -867357,13 +867483,13 @@
         "border_color": "#117a8b",
         "snr": -4.8,
         "timestamp": 1796425301,
-        "count": 17,
+        "count": 18,
         "snr_min": -9.8,
         "snr_max": 1,
         "status_mask": 46,
         "first_seen": 1791135622,
-        "noise": 6,
-        "effective": 1.06
+        "noise": 5.7,
+        "effective": 1
       },
       {
         "grid_id": "14818_-27378",
@@ -867399,13 +867525,13 @@
         "border_color": "#59359a",
         "snr": -0.5,
         "timestamp": 1791135714,
-        "count": 5,
+        "count": 6,
         "snr_min": -4.5,
         "snr_max": 3.5,
         "status_mask": 36,
         "first_seen": 1791135703,
-        "noise": 7.4,
-        "effective": 1.6
+        "noise": 6.3,
+        "effective": 1.33
       },
       {
         "grid_id": "14816_-27378",
@@ -867439,15 +867565,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 0.1,
+        "snr": -3,
         "timestamp": 1794447602,
-        "count": 7,
-        "snr_min": -0.3,
+        "count": 10,
+        "snr_min": -8.3,
         "snr_max": 0.5,
         "status_mask": 46,
         "first_seen": 1791135739,
-        "noise": 6.3,
-        "effective": 0.86
+        "noise": 5.1,
+        "effective": 1
       },
       {
         "grid_id": "14814_-27378",
@@ -867462,13 +867588,13 @@
         "border_color": "#117a8b",
         "snr": 3,
         "timestamp": 1796066639,
-        "count": 14,
+        "count": 15,
         "snr_min": -7.8,
         "snr_max": 8.5,
         "status_mask": 46,
         "first_seen": 1791135786,
-        "noise": 12.7,
-        "effective": 1.29
+        "noise": 12.1,
+        "effective": 1.2
       },
       {
         "grid_id": "14813_-27378",
@@ -867504,13 +867630,13 @@
         "border_color": "#117a8b",
         "snr": -5.1,
         "timestamp": 1791135844,
-        "count": 8,
+        "count": 9,
         "snr_min": -11.5,
         "snr_max": 0.5,
         "status_mask": 44,
         "first_seen": 1791135824,
-        "noise": 0.3,
-        "effective": 1.5
+        "noise": 0.6,
+        "effective": 1.33
       },
       {
         "grid_id": "14970_-27307",
@@ -869037,13 +869163,13 @@
         "border_color": "#117a8b",
         "snr": 3,
         "timestamp": 1797112952,
-        "count": 9,
+        "count": 10,
         "snr_min": 0.3,
         "snr_max": 8.3,
         "status_mask": 46,
         "first_seen": 1791390211,
-        "noise": 4.4,
-        "effective": 1.33
+        "noise": 4.1,
+        "effective": 1.4
       },
       {
         "grid_id": "14973_-27340",
@@ -869053,18 +869179,18 @@
           "north": 40.4298,
           "east": -104.98176
         },
-        "coverage_type": "DISC",
-        "fill_color": "#17a2b8",
-        "border_color": "#117a8b",
-        "snr": 3.5,
-        "timestamp": 1797544472,
-        "count": 14,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 2.8,
+        "timestamp": 1798850164,
+        "count": 17,
         "snr_min": -7.3,
         "snr_max": 12,
-        "status_mask": 14,
+        "status_mask": 15,
         "first_seen": 1791390248,
-        "noise": 4.5,
-        "effective": 2
+        "noise": 4.4,
+        "effective": 2.06
       },
       {
         "grid_id": "14971_-27340",
@@ -869077,15 +869203,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 3.4,
-        "timestamp": 1797113013,
-        "count": 21,
+        "snr": 3.5,
+        "timestamp": 1798850133,
+        "count": 22,
         "snr_min": -6,
         "snr_max": 11.5,
         "status_mask": 13,
         "first_seen": 1791390285,
         "noise": 2.7,
-        "effective": 2.05
+        "effective": 2.09
       },
       {
         "grid_id": "14969_-27340",
@@ -869098,15 +869224,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.7,
+        "snr": 3,
         "timestamp": 1797355019,
-        "count": 13,
+        "count": 16,
         "snr_min": -5,
         "snr_max": 10.3,
-        "status_mask": 45,
+        "status_mask": 47,
         "first_seen": 1791390322,
-        "noise": 3,
-        "effective": 1.62
+        "noise": 2.9,
+        "effective": 1.69
       },
       {
         "grid_id": "14968_-27340",
@@ -869140,15 +869266,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": -0.5,
-        "timestamp": 1796145484,
-        "count": 12,
+        "snr": 2,
+        "timestamp": 1798850041,
+        "count": 18,
         "snr_min": -6.8,
-        "snr_max": 11,
+        "snr_max": 11.3,
         "status_mask": 45,
         "first_seen": 1791390359,
-        "noise": 6.9,
-        "effective": 1.58
+        "noise": 5.1,
+        "effective": 1.78
       },
       {
         "grid_id": "14966_-27340",
@@ -869161,15 +869287,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.1,
-        "timestamp": 1797354954,
-        "count": 21,
-        "snr_min": -1.5,
+        "snr": 4,
+        "timestamp": 1798850011,
+        "count": 27,
+        "snr_min": -2.3,
         "snr_max": 11.3,
         "status_mask": 47,
         "first_seen": 1791390365,
-        "noise": 4.8,
-        "effective": 1.67
+        "noise": 4.5,
+        "effective": 1.78
       },
       {
         "grid_id": "14964_-27266",
@@ -872140,18 +872266,18 @@
           "north": 40.4163,
           "east": -104.9856
         },
-        "coverage_type": "TX",
-        "fill_color": "#fd7e14",
-        "border_color": "#d96b0c",
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
         "snr": -1,
-        "timestamp": 1797354989,
-        "count": 9,
+        "timestamp": 1798850072,
+        "count": 10,
         "snr_min": -1,
         "snr_max": -1,
-        "status_mask": 38,
+        "status_mask": 39,
         "first_seen": 1791823845,
-        "noise": 21.3,
-        "effective": 0.44
+        "noise": 19.2,
+        "effective": 0.7
       },
       {
         "grid_id": "14970_-27340",
@@ -872164,15 +872290,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.5,
+        "snr": 2.7,
         "timestamp": 1797113045,
-        "count": 14,
-        "snr_min": -3.5,
-        "snr_max": 9.8,
+        "count": 25,
+        "snr_min": -6.3,
+        "snr_max": 10.5,
         "status_mask": 47,
         "first_seen": 1791823876,
-        "noise": 3.9,
-        "effective": 1.79
+        "noise": 3.5,
+        "effective": 1.88
       },
       {
         "grid_id": "14972_-27340",
@@ -872185,15 +872311,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6.7,
+        "snr": 6.6,
         "timestamp": 1797544487,
-        "count": 13,
+        "count": 17,
         "snr_min": -2.8,
         "snr_max": 11.5,
         "status_mask": 13,
         "first_seen": 1791823911,
-        "noise": 2,
-        "effective": 2.15
+        "noise": 1.3,
+        "effective": 2.12
       },
       {
         "grid_id": "14974_-27340",
@@ -872206,15 +872332,15 @@
         "coverage_type": "DISC",
         "fill_color": "#17a2b8",
         "border_color": "#117a8b",
-        "snr": 4.6,
+        "snr": 5,
         "timestamp": 1797355081,
-        "count": 9,
+        "count": 11,
         "snr_min": -4.8,
         "snr_max": 11,
         "status_mask": 44,
         "first_seen": 1791823938,
-        "noise": 4.6,
-        "effective": 1.11
+        "noise": 3.6,
+        "effective": 1.09
       },
       {
         "grid_id": "15016_-27260",
@@ -872962,15 +873088,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 6,
-        "timestamp": 1796245641,
-        "count": 6,
+        "snr": 6.6,
+        "timestamp": 1798854432,
+        "count": 7,
         "snr_min": -3.5,
         "snr_max": 11.5,
         "status_mask": 13,
         "first_seen": 1791907002,
-        "noise": 7.8,
-        "effective": 2.5
+        "noise": 8,
+        "effective": 2.57
       },
       {
         "grid_id": "14868_-27310",
@@ -898477,15 +898603,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.8,
+        "snr": 6.9,
         "timestamp": 1796745249,
-        "count": 5,
+        "count": 7,
         "snr_min": 1,
-        "snr_max": 10.5,
-        "status_mask": 39,
+        "snr_max": 11.5,
+        "status_mask": 47,
         "first_seen": 1793582424,
-        "noise": 7.6,
-        "effective": 1.8
+        "noise": 7.7,
+        "effective": 1.86
       },
       {
         "grid_id": "15002_-27270",
@@ -909373,18 +909499,18 @@
           "north": 40.4379,
           "east": -104.8896
         },
-        "coverage_type": "DROP",
-        "fill_color": "#bd2130",
-        "border_color": "#8b101b",
-        "snr": null,
-        "timestamp": 1794873125,
-        "count": 1,
-        "snr_min": null,
-        "snr_max": null,
-        "status_mask": 32,
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 1.3,
+        "timestamp": 1798853198,
+        "count": 2,
+        "snr_min": 1.3,
+        "snr_max": 1.3,
+        "status_mask": 33,
         "first_seen": 1794873125,
-        "noise": 21,
-        "effective": 0
+        "noise": 12,
+        "effective": 1.5
       },
       {
         "grid_id": "15043_-27255",
@@ -922417,15 +922543,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 2.5,
+        "snr": 2.3,
         "timestamp": 1798687527,
-        "count": 189,
+        "count": 192,
         "snr_min": -10,
         "snr_max": 12.3,
         "status_mask": 47,
         "first_seen": 1795631445,
-        "noise": 8.1,
-        "effective": 1.57
+        "noise": 7.9,
+        "effective": 1.58
       },
       {
         "grid_id": "14953_-27270",
@@ -928507,9 +928633,9 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 1.8,
+        "snr": 1.7,
         "timestamp": 1798840971,
-        "count": 55,
+        "count": 56,
         "snr_min": -9,
         "snr_max": 11,
         "status_mask": 45,
@@ -928572,13 +928698,13 @@
         "border_color": "#14522d",
         "snr": 1.3,
         "timestamp": 1797600807,
-        "count": 42,
+        "count": 43,
         "snr_min": -8.3,
         "snr_max": 11.8,
         "status_mask": 45,
         "first_seen": 1796078035,
         "noise": 0.2,
-        "effective": 1.26
+        "effective": 1.28
       },
       {
         "grid_id": "14837_-27362",
@@ -941382,13 +941508,13 @@
         "border_color": "#d96b0c",
         "snr": 4.8,
         "timestamp": 1796347499,
-        "count": 4,
+        "count": 5,
         "snr_min": 4.8,
         "snr_max": 4.8,
         "status_mask": 38,
         "first_seen": 1796347499,
-        "noise": 1.3,
-        "effective": 1
+        "noise": 1.6,
+        "effective": 0.8
       },
       {
         "grid_id": "14922_-27241",
@@ -950515,15 +950641,15 @@
         "coverage_type": "BIDIR",
         "fill_color": "#1e7e34",
         "border_color": "#14522d",
-        "snr": 5.3,
+        "snr": 5.4,
         "timestamp": 1798841000,
-        "count": 11,
+        "count": 12,
         "snr_min": 2.3,
         "snr_max": 8,
         "status_mask": 13,
         "first_seen": 1796684186,
         "noise": 0,
-        "effective": 2.18
+        "effective": 2.17
       },
       {
         "grid_id": "14938_-27337",
@@ -961936,18 +962062,18 @@
           "north": 40.1652,
           "east": -104.99712
         },
-        "coverage_type": "DROP",
-        "fill_color": "#bd2130",
-        "border_color": "#8b101b",
-        "snr": null,
-        "timestamp": 1798840513,
-        "count": 3,
-        "snr_min": null,
-        "snr_max": null,
-        "status_mask": 32,
+        "coverage_type": "RX",
+        "fill_color": "#6f42c1",
+        "border_color": "#59359a",
+        "snr": -6.8,
+        "timestamp": 1798849119,
+        "count": 4,
+        "snr_min": -6.8,
+        "snr_max": -6.8,
+        "status_mask": 36,
         "first_seen": 1797534420,
-        "noise": 4,
-        "effective": 0
+        "noise": 3.5,
+        "effective": 0.5
       },
       {
         "grid_id": "14876_-27344",
@@ -961961,13 +962087,13 @@
         "fill_color": "#bd2130",
         "border_color": "#8b101b",
         "snr": null,
-        "timestamp": 1798840550,
-        "count": 7,
+        "timestamp": 1798849115,
+        "count": 8,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 32,
         "first_seen": 1797534456,
-        "noise": 2.3,
+        "noise": 2.4,
         "effective": 0
       },
       {
@@ -961982,13 +962108,13 @@
         "fill_color": "#bd2130",
         "border_color": "#8b101b",
         "snr": null,
-        "timestamp": 1798840588,
-        "count": 5,
+        "timestamp": 1798849078,
+        "count": 6,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 32,
         "first_seen": 1797534516,
-        "noise": 2.4,
+        "noise": 2.5,
         "effective": 0
       },
       {
@@ -962002,15 +962128,15 @@
         "coverage_type": "RX",
         "fill_color": "#6f42c1",
         "border_color": "#59359a",
-        "snr": -6.1,
-        "timestamp": 1798840608,
-        "count": 8,
+        "snr": -4.3,
+        "timestamp": 1798849039,
+        "count": 11,
         "snr_min": -7.3,
-        "snr_max": -5.3,
+        "snr_max": -1.3,
         "status_mask": 36,
         "first_seen": 1797534541,
-        "noise": 2,
-        "effective": 0.75
+        "noise": 1.7,
+        "effective": 0.91
       },
       {
         "grid_id": "14876_-27341",
@@ -962109,13 +962235,13 @@
         "border_color": "#59359a",
         "snr": -3.4,
         "timestamp": 1798842152,
-        "count": 99,
+        "count": 100,
         "snr_min": -9.3,
         "snr_max": 3.3,
         "status_mask": 36,
         "first_seen": 1797535016,
-        "noise": 1.9,
-        "effective": 1.6
+        "noise": 1.8,
+        "effective": 1.58
       },
       {
         "grid_id": "14876_-27340",
@@ -962130,13 +962256,13 @@
         "border_color": "#59359a",
         "snr": -4.6,
         "timestamp": 1797535205,
-        "count": 14,
+        "count": 15,
         "snr_min": -6,
         "snr_max": -1,
         "status_mask": 36,
         "first_seen": 1797535054,
-        "noise": 2.1,
-        "effective": 0.71
+        "noise": 2.2,
+        "effective": 0.67
       },
       {
         "grid_id": "15012_-27296",
@@ -962529,13 +962655,13 @@
         "border_color": "#117a8b",
         "snr": -3.7,
         "timestamp": 1798842241,
-        "count": 47,
+        "count": 49,
         "snr_min": -7.5,
         "snr_max": 6.3,
         "status_mask": 44,
         "first_seen": 1797536874,
         "noise": 1.7,
-        "effective": 1.62
+        "effective": 1.63
       },
       {
         "grid_id": "14877_-27343",
@@ -981323,13 +981449,13 @@
         "fill_color": "#bd2130",
         "border_color": "#8b101b",
         "snr": null,
-        "timestamp": 1798837640,
-        "count": 2,
+        "timestamp": 1798851027,
+        "count": 3,
         "snr_min": null,
         "snr_max": null,
         "status_mask": 32,
         "first_seen": 1798760280,
-        "noise": 1,
+        "noise": 1.3,
         "effective": 0
       },
       {
@@ -983557,6 +983683,258 @@
         "first_seen": 1798838976,
         "noise": 0,
         "effective": 0
+      },
+      {
+        "grid_id": "14827_-27360",
+        "bounds": {
+          "south": 40.0329,
+          "west": -105.0624,
+          "north": 40.0356,
+          "east": -105.05856
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 5.5,
+        "timestamp": 1798846081,
+        "count": 2,
+        "snr_min": 3.8,
+        "snr_max": 7.3,
+        "status_mask": 5,
+        "first_seen": 1798846081,
+        "noise": 0,
+        "effective": 2.5
+      },
+      {
+        "grid_id": "14826_-27360",
+        "bounds": {
+          "south": 40.0302,
+          "west": -105.0624,
+          "north": 40.0329,
+          "east": -105.05856
+        },
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": 0.3,
+        "timestamp": 1798846097,
+        "count": 1,
+        "snr_min": 0.3,
+        "snr_max": 0.3,
+        "status_mask": 8,
+        "first_seen": 1798846097,
+        "noise": 0,
+        "effective": 2
+      },
+      {
+        "grid_id": "14825_-27360",
+        "bounds": {
+          "south": 40.0275,
+          "west": -105.0624,
+          "north": 40.0302,
+          "east": -105.05856
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 7.3,
+        "timestamp": 1798846119,
+        "count": 1,
+        "snr_min": 7.3,
+        "snr_max": 7.3,
+        "status_mask": 1,
+        "first_seen": 1798846119,
+        "noise": 0,
+        "effective": 3
+      },
+      {
+        "grid_id": "14825_-27362",
+        "bounds": {
+          "south": 40.0275,
+          "west": -105.07008,
+          "north": 40.0302,
+          "east": -105.06624
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 7.9,
+        "timestamp": 1798846194,
+        "count": 2,
+        "snr_min": 5.8,
+        "snr_max": 10,
+        "status_mask": 5,
+        "first_seen": 1798846194,
+        "noise": 0,
+        "effective": 2.5
+      },
+      {
+        "grid_id": "14825_-27363",
+        "bounds": {
+          "south": 40.0275,
+          "west": -105.07392,
+          "north": 40.0302,
+          "east": -105.07008
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 10,
+        "timestamp": 1798846224,
+        "count": 1,
+        "snr_min": 10,
+        "snr_max": 10,
+        "status_mask": 1,
+        "first_seen": 1798846224,
+        "noise": 0,
+        "effective": 3
+      },
+      {
+        "grid_id": "14826_-27363",
+        "bounds": {
+          "south": 40.0302,
+          "west": -105.07392,
+          "north": 40.0329,
+          "east": -105.07008
+        },
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": 12,
+        "timestamp": 1798846240,
+        "count": 1,
+        "snr_min": 12,
+        "snr_max": 12,
+        "status_mask": 8,
+        "first_seen": 1798846240,
+        "noise": 0,
+        "effective": 2
+      },
+      {
+        "grid_id": "14826_-27362",
+        "bounds": {
+          "south": 40.0302,
+          "west": -105.07008,
+          "north": 40.0329,
+          "east": -105.06624
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 11.3,
+        "timestamp": 1798846259,
+        "count": 1,
+        "snr_min": 11.3,
+        "snr_max": 11.3,
+        "status_mask": 1,
+        "first_seen": 1798846259,
+        "noise": 0,
+        "effective": 3
+      },
+      {
+        "grid_id": "14827_-27362",
+        "bounds": {
+          "south": 40.0329,
+          "west": -105.07008,
+          "north": 40.0356,
+          "east": -105.06624
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 7.9,
+        "timestamp": 1798846307,
+        "count": 2,
+        "snr_min": 4.3,
+        "snr_max": 11.5,
+        "status_mask": 5,
+        "first_seen": 1798846307,
+        "noise": 0,
+        "effective": 2.5
+      },
+      {
+        "grid_id": "14827_-27363",
+        "bounds": {
+          "south": 40.0329,
+          "west": -105.07392,
+          "north": 40.0356,
+          "east": -105.07008
+        },
+        "coverage_type": "DISC",
+        "fill_color": "#17a2b8",
+        "border_color": "#117a8b",
+        "snr": 10.8,
+        "timestamp": 1798846323,
+        "count": 1,
+        "snr_min": 10.8,
+        "snr_max": 10.8,
+        "status_mask": 8,
+        "first_seen": 1798846323,
+        "noise": 0,
+        "effective": 2
+      },
+      {
+        "grid_id": "14977_-27336",
+        "bounds": {
+          "south": 40.4379,
+          "west": -104.97024,
+          "north": 40.4406,
+          "east": -104.9664
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 2.6,
+        "timestamp": 1798850305,
+        "count": 12,
+        "snr_min": -4,
+        "snr_max": 9.8,
+        "status_mask": 13,
+        "first_seen": 1798850305,
+        "noise": 7.2,
+        "effective": 2.08
+      },
+      {
+        "grid_id": "14817_-27420",
+        "bounds": {
+          "south": 40.0059,
+          "west": -105.2928,
+          "north": 40.0086,
+          "east": -105.28896
+        },
+        "coverage_type": "BIDIR",
+        "fill_color": "#1e7e34",
+        "border_color": "#14522d",
+        "snr": 7.1,
+        "timestamp": 1798850364,
+        "count": 9,
+        "snr_min": 3.8,
+        "snr_max": 11.8,
+        "status_mask": 13,
+        "first_seen": 1798850364,
+        "noise": 0,
+        "effective": 2.11
+      },
+      {
+        "grid_id": "14810_-27382",
+        "bounds": {
+          "south": 39.987,
+          "west": -105.14688,
+          "north": 39.9897,
+          "east": -105.14304
+        },
+        "coverage_type": "DROP",
+        "fill_color": "#bd2130",
+        "border_color": "#8b101b",
+        "snr": null,
+        "timestamp": 1798850916,
+        "count": 1,
+        "snr_min": null,
+        "snr_max": null,
+        "status_mask": 32,
+        "first_seen": 1798850916,
+        "noise": 2,
+        "effective": 0
       }
     ]
   },
@@ -983569,8 +983947,8 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845146,
-    "data_age_seconds": 10833,
+    "generated_at": 1798864014,
+    "data_age_seconds": 29701,
     "total_squares": 2091,
     "point_count": 9597,
     "coverage_type_counts": {
@@ -1027522,8 +1027900,8 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845146,
-    "data_age_seconds": 262895,
+    "generated_at": 1798864015,
+    "data_age_seconds": 281764,
     "total_squares": 2143,
     "point_count": 9067,
     "coverage_type_counts": {
@@ -1072567,8 +1072945,8 @@
       "lon": 0.00384
     },
     "schema_version": 2,
-    "generated_at": 1798845147,
-    "data_age_seconds": 2063119,
+    "generated_at": 1798864015,
+    "data_age_seconds": 2081987,
     "total_squares": 2165,
     "point_count": 7115,
     "coverage_type_counts": {
